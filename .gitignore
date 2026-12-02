@@ -1,0 +1,9 @@
+# gros dossiers de construction
+wineprefix/
+build/
+dl/
+# version perso : contient des fichiers du jeu, ne jamais publier
+dist/
+# version à partager : publiée en « release », pas dans le dépôt
+dist-partage/
+__pycache__/

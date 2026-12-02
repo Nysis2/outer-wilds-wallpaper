@@ -1,0 +1,22 @@
+Fond d'écran animé Outer Wilds pour Windows 10 / 11
+====================================================
+
+Lancer : double-clic sur OuterWildsWallpaper.exe (garder le dossier entier : _internal et assets).
+Le fond se place derrière les icônes, sur tous les écrans (un seul panorama, de gauche à droite).
+Environ 8 s de noir au démarrage, puis la boucle de 22 min démarre au début.
+
+Souris sur le bureau (hors icônes) :
+  clic sur un astre = zoom ; clic dans le vide = vue d'ensemble
+  molette = zoom / dézoom ; glisser = tourner autour de l'astre
+  en suivant la Lune quantique : Espace deux fois = saut de la Lune
+
+Icône près de l'horloge (clic) : Pause, Son du Signalscope, Démarrer avec Windows,
+Revenir à la vue d'ensemble, Ouvrir le journal, Quitter.
+
+Un écran caché par un jeu ou une fenêtre agrandie n'est plus dessiné (économie de carte graphique).
+Écrans branchés / débranchés : le fond se relance seul en ~10 s.
+
+Essai dans une fenêtre normale :  OuterWildsWallpaper.exe --fenetre 1600x450
+Journal : %LOCALAPPDATA%\OuterWildsWallpaper\journal.txt
+
+Usage personnel : le dossier assets contient des modèles et sons extraits du jeu, ne pas le partager.

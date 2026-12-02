@@ -1,0 +1,40 @@
+Fond d'écran animé Outer Wilds pour Windows 10 / 11
+====================================================
+
+Il faut posséder Outer Wilds, installé sur ce PC (Steam ou Epic Games).
+Ce dossier ne contient aucun fichier du jeu : au premier lancement, le programme lit votre
+propre copie du jeu et en tire les modèles, textures et sons dont il a besoin (une à deux
+minutes, une seule fois, environ 250 Mo dans %LOCALAPPDATA%\OuterWildsWallpaper).
+La version Xbox / Game Pass ne convient pas (fichiers verrouillés).
+
+Lancer : double-clic sur OuterWildsWallpaper.exe (garder le dossier entier).
+  1. Le jeu est cherché tout seul ; s'il n'est pas trouvé, on vous demande son dossier.
+  2. Une question : avez-vous l'extension « Echoes of the Eye » ? Si non, le fond ne montre
+     que le jeu de base, sans rien dévoiler de l'extension.
+  3. Une barre de progression, puis le fond démarre.
+Windows peut afficher « Windows a protégé votre ordinateur » (programme non signé) :
+« Informations complémentaires » puis « Exécuter quand même ».
+Si la préparation échoue dès le début : installer « Microsoft Visual C++ Redistributable 2015-2022 (x64) »
+(https://aka.ms/vs/17/release/vc_redist.x64.exe), puis relancer.
+
+Le fond se place derrière les icônes, sur tous les écrans (un seul panorama, de gauche à droite).
+Environ 8 s de noir au démarrage, puis la boucle de 22 min démarre au début.
+
+Souris sur le bureau (hors icônes) :
+  clic sur un astre = zoom ; clic dans le vide = vue d'ensemble
+  molette = zoom / dézoom ; glisser = tourner autour de l'astre
+  en suivant la Lune quantique : Espace deux fois = saut de la Lune
+
+Icône près de l'horloge (clic) : Pause, Son du Signalscope, Démarrer avec Windows,
+Revenir à la vue d'ensemble, Ouvrir le journal, Quitter.
+
+Un écran caché par un jeu ou une fenêtre agrandie n'est plus dessiné (économie de carte graphique).
+Écrans branchés / débranchés : le fond se relance seul en ~10 s.
+
+Essai dans une fenêtre normale :  OuterWildsWallpaper.exe --fenetre 1600x450
+Journal : %LOCALAPPDATA%\OuterWildsWallpaper\journal.txt
+Refaire la préparation (extension achetée depuis, jeu mis à jour) : quitter le fond, supprimer
+le dossier %LOCALAPPDATA%\OuterWildsWallpaper\assets, relancer.
+Tout enlever : quitter le fond, supprimer ce dossier et %LOCALAPPDATA%\OuterWildsWallpaper.
+
+Projet de fan, sans lien avec Mobius Digital ni Annapurna Interactive. Outer Wilds leur appartient.

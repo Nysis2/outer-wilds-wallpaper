@@ -1,0 +1,4850 @@
+[
+{
+"out": "meshes/BackTank_2_5783.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5783,
+"name": "BackTank",
+"sha": "96845ba6e2fe058096569363d8622fc4a269e7e4aab09902e4863e174c349665"
+},
+{
+"out": "meshes/BakedTerrain_BakedTerrain_VM_Proxy3_0_6360.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6360,
+"name": "BakedTerrain_BakedTerrain_VM_Proxy3",
+"sha": "435b2a317714c96d1881051040a4b8a105f1e68d8e1b207f2a3524e995826c72"
+},
+{
+"out": "meshes/BakedTerrain_BakedTerrain_VM_Proxy3_2_6360.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6360,
+"name": "BakedTerrain_BakedTerrain_VM_Proxy3",
+"sha": "435b2a317714c96d1881051040a4b8a105f1e68d8e1b207f2a3524e995826c72"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_CannonPath1_Core_0_6062.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6062,
+"name": "BakedTerrain_Proxy_Baked_CannonPath1_Core",
+"sha": "4564e7065796ffb18e53cf93028734f4d3e0e665f9778701b20d96eee299294e"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_CannonPath1_Dest_0_6503.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6503,
+"name": "BakedTerrain_Proxy_Baked_CannonPath1_Dest",
+"sha": "8319524a4895cced6611256fa1f04f58c6a3394c36a01acf09dd273ebaf455e5"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_CannonPath2_Core_0_6076.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6076,
+"name": "BakedTerrain_Proxy_Baked_CannonPath2_Core",
+"sha": "64808054a361d081449d181b44051bb1b47feb3b45b744977b022838741314f2"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_CannonPath2_Dest_0_6199.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6199,
+"name": "BakedTerrain_Proxy_Baked_CannonPath2_Dest",
+"sha": "d8bea5bbfe6b4f82156dfbfc74b0b30d9b93628aca7687e80dc924967cd9215e"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_CannonPath3_Core_0_6431.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6431,
+"name": "BakedTerrain_Proxy_Baked_CannonPath3_Core",
+"sha": "45f4fd1f9c6f5f299eca784c502a943e2955135f7e862b836853b2810f9c6796"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_CannonPath3_Dest_0_6753.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6753,
+"name": "BakedTerrain_Proxy_Baked_CannonPath3_Dest",
+"sha": "85e859f4ecf6ead73ba58d42942df0db2bb276ffce1815bc155dce08c6021cb7"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_CannonPath4_Core_0_5892.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5892,
+"name": "BakedTerrain_Proxy_Baked_CannonPath4_Core",
+"sha": "bbbe1e4ae212e0fd6a01301b1c7d1449e6186ca9024b197baa8057b544222c5d"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_CannonPath4_Dest_0_6442.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6442,
+"name": "BakedTerrain_Proxy_Baked_CannonPath4_Dest",
+"sha": "037aeb799d45d0c613fde2a69814a08665699ab43e6c4b92f2d9970d0d0f2800"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_CannonPath5_Core_0_6232.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6232,
+"name": "BakedTerrain_Proxy_Baked_CannonPath5_Core",
+"sha": "a550d410d53f5e469b84d53178c6b747110ef4170f0f4501223727715de90639"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_CannonPath5_Dest_0_6465.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6465,
+"name": "BakedTerrain_Proxy_Baked_CannonPath5_Dest",
+"sha": "0935a679023322bc0d35ed12c115983a2ccc153fdccaaef0e8a928462cc4e9ee"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_CannonPath6_Core_0_6446.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6446,
+"name": "BakedTerrain_Proxy_Baked_CannonPath6_Core",
+"sha": "238ed68a3d0b953d0674f0c19135ede679ca7819908eb962af272111dc9f92eb"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_CannonPath6_Dest_0_6661.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6661,
+"name": "BakedTerrain_Proxy_Baked_CannonPath6_Dest",
+"sha": "181a46405d0d7d3df7768700f71e85436e68ef1f9188a2148e4ccc99fe313305"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_CannonPolePath_Left0_Core_0_6672.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6672,
+"name": "BakedTerrain_Proxy_Baked_CannonPolePath_Left0_Core",
+"sha": "ea622cf93abf7e3d509096f16db94457afa1a9d254f52735926ebde8268d6a82"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_CannonPolePath_Left0_Dest_0_6358.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6358,
+"name": "BakedTerrain_Proxy_Baked_CannonPolePath_Left0_Dest",
+"sha": "25fb52656500b339288854f4b2c7ec67ce47763d9ec8af38565365fb23a43171"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_CannonPolePath_Left1_Core_0_6193.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6193,
+"name": "BakedTerrain_Proxy_Baked_CannonPolePath_Left1_Core",
+"sha": "a658a25fc9dad7d0b93dd5ba0c0fe81485e8fabebe43d5f8ee6969a32300be16"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_CannonPolePath_Left1_DestRock_0_6539.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6539,
+"name": "BakedTerrain_Proxy_Baked_CannonPolePath_Left1_DestRock",
+"sha": "de9cd622a8c367fbdef1acb69d47b218963e36e084080153da61a0a3cfe1c63f"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_CannonPolePath_Mid0_Core_0_6494.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6494,
+"name": "BakedTerrain_Proxy_Baked_CannonPolePath_Mid0_Core",
+"sha": "e8bff0c15360cac879e2fb48ce2aa1cc204a96eca607897a17ce8cff0f246684"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_CannonPolePath_Mid0_Dest_0_6546.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6546,
+"name": "BakedTerrain_Proxy_Baked_CannonPolePath_Mid0_Dest",
+"sha": "443c39d2629b016aed6d8628dd54f1d06c6d4380d59fb4ff84da4ef52a0a7adb"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_CannonPolePath_Mid1_Core_0_6281.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6281,
+"name": "BakedTerrain_Proxy_Baked_CannonPolePath_Mid1_Core",
+"sha": "038438eb314f5a1d6986d782a18dd8798a8dee4ed62e43aa91c72e9dfa9fdcc6"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_CannonPolePath_Mid1_Dest_0_6602.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6602,
+"name": "BakedTerrain_Proxy_Baked_CannonPolePath_Mid1_Dest",
+"sha": "89c681a5bc10986374e13202f38cb7c3abaa7d809a062819972815f3c3b0de1d"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_CannonPolePath_Right0_Core_0_6135.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6135,
+"name": "BakedTerrain_Proxy_Baked_CannonPolePath_Right0_Core",
+"sha": "652cba30b0b7cd024752ae53da7276f460acf0ac12208dc2aac84ca4b2172c00"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_CannonPolePath_Right0_Dest_0_6284.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6284,
+"name": "BakedTerrain_Proxy_Baked_CannonPolePath_Right0_Dest",
+"sha": "3cc37d409a4eddf2314d727dc4372f275a8b05bd632de3ab54968f1a8cf6be2d"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_CannonPolePath_Right1_Core_0_6126.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6126,
+"name": "BakedTerrain_Proxy_Baked_CannonPolePath_Right1_Core",
+"sha": "13cd2ed71f993bf10f767021e17d847ec7198663bc236c95a93ecf83bf42cfb0"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_CannonPolePath_Right1_Dest_0_5972.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5972,
+"name": "BakedTerrain_Proxy_Baked_CannonPolePath_Right1_Dest",
+"sha": "b71105650ff71af0a4a9f6985f223b977e787343fb2bf63d547566b03efcd86a"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_CrashFragment_0_5939.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5939,
+"name": "BakedTerrain_Proxy_Baked_CrashFragment",
+"sha": "73b3a262b45bf24f02f6eac117e8e702448243e3e974543e1509885f32e0d177"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_CrossRoads_0_6591.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6591,
+"name": "BakedTerrain_Proxy_Baked_CrossRoads",
+"sha": "979ad409afc91ee00702ece93d7e8ad341ffc112e15649e57611a19f9c988b1e"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_Frag27_Core_0_5958.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5958,
+"name": "BakedTerrain_Proxy_Baked_Frag27_Core",
+"sha": "374fa537d92e091f23b89c04507a06276dc9cc9ad19252ed135e75897d039e0a"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_Frag27_Dest_0_5930.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5930,
+"name": "BakedTerrain_Proxy_Baked_Frag27_Dest",
+"sha": "338c715facb1026067cca9bdb890524c44e3765e31351e283d7b829acd937c09"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_Frag28_Core_0_6309.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6309,
+"name": "BakedTerrain_Proxy_Baked_Frag28_Core",
+"sha": "0252d719b5f9d5f48e19d91dbf106aab3c8abf294eeb7f4d13f729c993eebbc7"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_Frag28_Dest_0_6547.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6547,
+"name": "BakedTerrain_Proxy_Baked_Frag28_Dest",
+"sha": "f924fd2dfc8c4a5ebe7fa6064a4b8826501960c7c5f2975f70a7f0b139b58221"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_Frag35_0_6203.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6203,
+"name": "BakedTerrain_Proxy_Baked_Frag35",
+"sha": "24b1df9cb79329278d821e56e29c6423d4224c838b2b48aa2b61c1fdf9f75738"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_Frag36_0_6256.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6256,
+"name": "BakedTerrain_Proxy_Baked_Frag36",
+"sha": "422867baec717bd822d84bcc3b8c645bb960dc5b859824bbc09da7aba22bbc68"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_Frag39_0_6327.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6327,
+"name": "BakedTerrain_Proxy_Baked_Frag39",
+"sha": "2a9ea5be15a56fcc76cd783a33b4dc018f5d2be6327f1f6e8ceaf2830bb5b8e7"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_Frag40_0_6058.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6058,
+"name": "BakedTerrain_Proxy_Baked_Frag40",
+"sha": "9856cf7da18b38a087aac00630918b6724c54e9f2f91e9e392ab8a0ad9218b32"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_Frag42_Core_0_5925.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5925,
+"name": "BakedTerrain_Proxy_Baked_Frag42_Core",
+"sha": "ecdcd46d13ada2c9fd6095ae22c39d8a44f819cfe511bc02545bb74846f9834d"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_Frag59_0_6641.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6641,
+"name": "BakedTerrain_Proxy_Baked_Frag59",
+"sha": "0e225367ee03c5ec2a0e489a8eeee91f509cf2aa892457534ce5937c8a08440c"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_Frag68_CoreIce_0_6287.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6287,
+"name": "BakedTerrain_Proxy_Baked_Frag68_CoreIce",
+"sha": "f227d7d6a8b0be6b48c240f324a1c1cf2cc3f26d386c028fe6486e41b1d68111"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_Frag68_CoreRock_0_6485.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6485,
+"name": "BakedTerrain_Proxy_Baked_Frag68_CoreRock",
+"sha": "5539ff95d752167818ff507de46fdc6c6d4529543b9ad7ba011d360f8faf736c"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_Frag68_DestRock_0_5880.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5880,
+"name": "BakedTerrain_Proxy_Baked_Frag68_DestRock",
+"sha": "49602a6fd8fde231786a1acf67dcb5b382be95dd2f3ddeafd07d17db0352b127"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_Frag71_CoreIce_0_6469.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6469,
+"name": "BakedTerrain_Proxy_Baked_Frag71_CoreIce",
+"sha": "ec194c817533949e1835299af34a5e8c5d67d6d49b3ad8ba0afdf2a23047be29"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_Frag71_Core_0_6169.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6169,
+"name": "BakedTerrain_Proxy_Baked_Frag71_Core",
+"sha": "e88fa94949a2de77caa31e2ee693c0b8cbc342ddc22c3ba347303118f3f6e7f6"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_Frag71_DestIce_0_6127.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6127,
+"name": "BakedTerrain_Proxy_Baked_Frag71_DestIce",
+"sha": "2097c94f3fbbc7f14cfe69b116c4956bfbc5a4525e544b15e311aaea50965bdf"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_Frag71_DestRock_0_6191.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6191,
+"name": "BakedTerrain_Proxy_Baked_Frag71_DestRock",
+"sha": "9dae162979d5af0c2a32567c17099e50d55be18fbb00373b2f832d70c0c8410e"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_Frag72_Core_0_6491.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6491,
+"name": "BakedTerrain_Proxy_Baked_Frag72_Core",
+"sha": "2b4e5b16e4f3e0e7b88151e7cd8c2b910e0ff6f1eaf2714d03825637d36bea6a"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_Frag72_Dest_0_6378.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6378,
+"name": "BakedTerrain_Proxy_Baked_Frag72_Dest",
+"sha": "18354c3257b399255886fd4ee6694b608be31de2db9bfb84ec3364e85219eec1"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_Frag75_Core_0_6207.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6207,
+"name": "BakedTerrain_Proxy_Baked_Frag75_Core",
+"sha": "91e3b98a4768a2e0799a1bf75643ed931935d978faa40b6326262acc88914bb9"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_Frag75_Dest_0_6103.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6103,
+"name": "BakedTerrain_Proxy_Baked_Frag75_Dest",
+"sha": "f704f9f5abd3d445ebba27f74b592957265b425569c5476e9947ec7d4ea86189"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_Frag77_0_5874.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5874,
+"name": "BakedTerrain_Proxy_Baked_Frag77",
+"sha": "7c2cf0c1cb4377e9b209c952988d2df5de639fc9285879d7d26c42069a420136"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_FragB1_Core_0_6029.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6029,
+"name": "BakedTerrain_Proxy_Baked_FragB1_Core",
+"sha": "951fa06212c3d39c7d75e1145e376b5d5418c617ddcc115a86033102f75ac8b3"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_FragB1_DestIce_0_6703.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6703,
+"name": "BakedTerrain_Proxy_Baked_FragB1_DestIce",
+"sha": "d47ff61ca7e173fda586f7cc9cfda634835dd8935cee451b29c717fd2e7058b5"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_FragB1_DestRock_0_6166.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6166,
+"name": "BakedTerrain_Proxy_Baked_FragB1_DestRock",
+"sha": "cb7378cf81bd2ff5e56277479d3699edb4323dbb894d0b2eb974213fdb4c8387"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_FragB2_Core_0_6212.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6212,
+"name": "BakedTerrain_Proxy_Baked_FragB2_Core",
+"sha": "e305958c870dbfab7ee17a61ec263faad211b7b218758d83afa836f1dfc7ef6f"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_FragB2_DestIce_0_6428.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6428,
+"name": "BakedTerrain_Proxy_Baked_FragB2_DestIce",
+"sha": "2806e50c8f8f49a5bdcd93ec3f29d5f99efb0c4a08700fe5667d5a709d7414f6"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_FragB2_DestRock_0_6612.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6612,
+"name": "BakedTerrain_Proxy_Baked_FragB2_DestRock",
+"sha": "31d97a35a6ed86836afe3aa368096e501323368d79b25c3d2f30f80158ae9b14"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_FragB3_Core_0_6130.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6130,
+"name": "BakedTerrain_Proxy_Baked_FragB3_Core",
+"sha": "ed74c746e009bc80a315a7c5718019b5d70193e1b57b9f61003e85f15663237d"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_FragB3_Dest_0_6635.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6635,
+"name": "BakedTerrain_Proxy_Baked_FragB3_Dest",
+"sha": "6c41020e804512c1a62176fa15a5b4b74121039aa4708fdd562313fe8113953b"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_FragB4_Core_0_5937.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5937,
+"name": "BakedTerrain_Proxy_Baked_FragB4_Core",
+"sha": "aba589fbe78e6f77d751d854452fe8779cfba2aee6883d7055af3084b0cca307"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_FragB4_Dest_0_6680.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6680,
+"name": "BakedTerrain_Proxy_Baked_FragB4_Dest",
+"sha": "fafbe9362884dc58e45d3ab763e70021b9e8536d1a20f2c1b20275170888beb2"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_FragB5_Core_0_6162.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6162,
+"name": "BakedTerrain_Proxy_Baked_FragB5_Core",
+"sha": "116fb0ba1c426393818ef217a5fc1bfa54dbedb559d2d9de55b3b1b3e47112ad"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_FragB5_Dest_0_6097.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6097,
+"name": "BakedTerrain_Proxy_Baked_FragB5_Dest",
+"sha": "0cd459d329d1fc244fcb2f33400c995cd17a2e729d11dca02069071a3cc90af2"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_FragB6_Core_0_6437.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6437,
+"name": "BakedTerrain_Proxy_Baked_FragB6_Core",
+"sha": "9036de894507fef2ab3eba266625d4524c18424df0660fea78d199d9989dcd27"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_FragB6_Dest_0_6427.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6427,
+"name": "BakedTerrain_Proxy_Baked_FragB6_Dest",
+"sha": "7fb7c30609fc9252c9d78941b0aa298d632c6d3fe71fd67502f53153bf67dece"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_FragB7_Core_0_6361.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6361,
+"name": "BakedTerrain_Proxy_Baked_FragB7_Core",
+"sha": "79538b3709d32666bc49a86872de215ba2bb4fd6fd3d1551dc7f5ea6f3ddf966"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_FragB7_Dest_0_6108.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6108,
+"name": "BakedTerrain_Proxy_Baked_FragB7_Dest",
+"sha": "5a4566ac9c20d7bf00f90f39dcc27d31bcf8e6da8c0eb1fc8efdf3f3ef4d51f9"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_FragB8_Core_0_5904.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5904,
+"name": "BakedTerrain_Proxy_Baked_FragB8_Core",
+"sha": "1fc7770e6ceedb9f5b3e336a5ccf2df4b071fe7a8f1cde977d8aa0eb1e617a49"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_FragB8_Dest_0_6415.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6415,
+"name": "BakedTerrain_Proxy_Baked_FragB8_Dest",
+"sha": "098901448b11796c3cc8a534111a5ed1dff4a443f749966a0dda75268f7dd795"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_GravityCannon_0_6746.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6746,
+"name": "BakedTerrain_Proxy_Baked_GravityCannon",
+"sha": "22d1448c284f600ac0a9c21fb8637a1c3d1ebe022b688e89f924144830970c2f"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_MP0_0_6274.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6274,
+"name": "BakedTerrain_Proxy_Baked_MP0",
+"sha": "bbee2934dc610b2d0a57698628f9142310ceb9f54df151c6cf9687adf469b249"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_MP1_0_5936.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5936,
+"name": "BakedTerrain_Proxy_Baked_MP1",
+"sha": "7dbd98a43e21f0fee974a82f85c2a921c9b2e780ebbe2186619ebc2e9b59d3db"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_MP2_0_6474.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6474,
+"name": "BakedTerrain_Proxy_Baked_MP2",
+"sha": "892d4478f4da4912b53595f39a119d7338604167553dbc1db8af4fe796760f19"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_MP3_0_6298.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6298,
+"name": "BakedTerrain_Proxy_Baked_MP3",
+"sha": "81f5866bf45ac19294bd66d7234b6f7f9e378b845580997d30dff21ff925fa4b"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_MP4_0_6460.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6460,
+"name": "BakedTerrain_Proxy_Baked_MP4",
+"sha": "23e53fcd0abd6312648bf4e5c316792b5181e12c41d14a90e4552dd32b1d65ec"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_MP5_0_6320.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6320,
+"name": "BakedTerrain_Proxy_Baked_MP5",
+"sha": "9bf9575e433bd5c813125a7048e081595cbed25840c54b4d67e3f9a8fd4460a8"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_MP6_Core_0_5997.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5997,
+"name": "BakedTerrain_Proxy_Baked_MP6_Core",
+"sha": "f7a38d7868181f8988871701c71c9e1a38cdc72a23929b42dba5e644aae8db9e"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_MP6_Destructible_0_5884.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5884,
+"name": "BakedTerrain_Proxy_Baked_MP6_Destructible",
+"sha": "c98d71b54d7cac4fcfa1907bb9d0d0613e9187c8c6b429ec49be589b126d6a93"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_MP7_0_6756.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6756,
+"name": "BakedTerrain_Proxy_Baked_MP7",
+"sha": "61e9fac554103daa3845f66a918032c8f665dd6b77189dfb526c8a7d7f38ec48"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_NorthFragment_0_6221.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6221,
+"name": "BakedTerrain_Proxy_Baked_NorthFragment",
+"sha": "42d60336a38474c6498436a27ffd998763464ca67d2e8cad8d55c179dc591170"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_NorthPole_CenterMountain_0_6637.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6637,
+"name": "BakedTerrain_Proxy_Baked_NorthPole_CenterMountain",
+"sha": "c41594d635352590756703042869061133a0e339bc6c3d509149e2c91a907f7e"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_NorthPole_Ice_0_6150.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6150,
+"name": "BakedTerrain_Proxy_Baked_NorthPole_Ice",
+"sha": "1b1069866e3df035a4256434a2342c06f488f2f1a6c899c9a04963807d078bc5"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_NorthPole_LakeEntrance_0_6345.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6345,
+"name": "BakedTerrain_Proxy_Baked_NorthPole_LakeEntrance",
+"sha": "018e68b7fd4927f699eacb4315f59bdbf9bd783192b148e3e31b52c07568148c"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_NorthPole_Rocks_0_6569.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6569,
+"name": "BakedTerrain_Proxy_Baked_NorthPole_Rocks",
+"sha": "37be4eadccbae934f16901909d9c62909fcd535f67e640e934a8c95101ba25f1"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_NorthPole_UnderCrust_Geo_1_0_6603.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6603,
+"name": "BakedTerrain_Proxy_Baked_NorthPole_UnderCrust_Geo_1",
+"sha": "b2c72ce4b98b0d6ed1ca24895bb777a2a3eb961d59f5d5a76033b8f67703cbe2"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_NorthPole_UnderCrust_Geo_2_0_6559.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6559,
+"name": "BakedTerrain_Proxy_Baked_NorthPole_UnderCrust_Geo_2",
+"sha": "e342e8cd48180c9fb7ada9f9050df9e304400e44dd5caeb2db3bc55146b36914"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_NorthPole_UnderCrust_Geo_3_0_6514.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6514,
+"name": "BakedTerrain_Proxy_Baked_NorthPole_UnderCrust_Geo_3",
+"sha": "8081ffe6b1f2355329d0c30c8c31f84614013f96bf796ac1e06f2dfc19150400"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_NorthPole_UnderCrust_Geo_4_0_6734.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6734,
+"name": "BakedTerrain_Proxy_Baked_NorthPole_UnderCrust_Geo_4",
+"sha": "3c4dba6e504d6c23965d80f9ab11d3f4fe3f9f02044ba97331a7d69ac24574a9"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_NorthPole_UnderCrust_Geo_5_0_6012.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6012,
+"name": "BakedTerrain_Proxy_Baked_NorthPole_UnderCrust_Geo_5",
+"sha": "e5e7a87ceb7826e0d270525b9ed1b9392d72fc2f384a243cdce279c092550441"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_NorthPole_UnderCrust_Geo_6_0_6179.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6179,
+"name": "BakedTerrain_Proxy_Baked_NorthPole_UnderCrust_Geo_6",
+"sha": "7829a9ce4cc6ae782c6e3cdc62032f36b660d0a2b8b6c473cd36ef8f278397bd"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_NorthPole_UnderCrust_Geo_7_0_6499.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6499,
+"name": "BakedTerrain_Proxy_Baked_NorthPole_UnderCrust_Geo_7",
+"sha": "0a54964acecc9f943f9fe446fda66b6c983399eade9f21e950e81625dbad52f4"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_NorthPole_UnderCrust_Geo_8_0_6747.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6747,
+"name": "BakedTerrain_Proxy_Baked_NorthPole_UnderCrust_Geo_8",
+"sha": "6cc0debe9c22fc4ea5a37f8e654420d9025ea4e10b47f22089295c9afd04cddc"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_NorthPole_UnderCrust_Geo_9_0_6271.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6271,
+"name": "BakedTerrain_Proxy_Baked_NorthPole_UnderCrust_Geo_9",
+"sha": "8e9a9da6b66506c8df22fcec6d002a3d16758ada72b017ba8ced47a52e6aa592"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_OldSettlement0_Core_0_6092.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6092,
+"name": "BakedTerrain_Proxy_Baked_OldSettlement0_Core",
+"sha": "787ccc85b5c114fbd7b4bf40ddac4a5bb370fe68794fe1dcaf8cc2f11af6956b"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_OldSettlement0_Dest_0_6217.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6217,
+"name": "BakedTerrain_Proxy_Baked_OldSettlement0_Dest",
+"sha": "2c73f8ce999d9fd26f794882378908189ca7e8540e983980890dc98990ba0bc8"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_OldSettlement1_Core_0_6118.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6118,
+"name": "BakedTerrain_Proxy_Baked_OldSettlement1_Core",
+"sha": "db33086a3c3532e4991393befa0085cbe5b07f777b04b2ae1003427b02a9878a"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_OldSettlement1_Dest_0_6452.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6452,
+"name": "BakedTerrain_Proxy_Baked_OldSettlement1_Dest",
+"sha": "5518d978a050b029558d3161e29d66f3447cdaf5fbf7de6c5bb56416c2686d86"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_OldSettlement2_Core_0_6706.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6706,
+"name": "BakedTerrain_Proxy_Baked_OldSettlement2_Core",
+"sha": "815e7049c6c4a66bbc4ff02430ba49a6fca7c00151037a9d006e90cead81d43f"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_OldSettlement2_Dest_0_6060.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6060,
+"name": "BakedTerrain_Proxy_Baked_OldSettlement2_Dest",
+"sha": "c3e83cc906c1551f2b2e3a5e901ea3876e61a6ef22c65230e410e0499bd61c44"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_OldSettlement3_Core_0_6609.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6609,
+"name": "BakedTerrain_Proxy_Baked_OldSettlement3_Core",
+"sha": "a4aaabd738908acda515469041e1daae8f28724005b3b87f131dde92e68141f9"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_OldSettlement3_Dest_0_6356.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6356,
+"name": "BakedTerrain_Proxy_Baked_OldSettlement3_Dest",
+"sha": "a3910d9b8871aab45ad3d6ff3fb38b61f074bf4361946fdaeee4a1bef8c12d3d"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_OldSettlement4_Core_0_6557.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6557,
+"name": "BakedTerrain_Proxy_Baked_OldSettlement4_Core",
+"sha": "e5084066cf7eacb602a2249eba62b0c627b109819b16bd5e97c16e452c5ec000"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_OldSettlement4_Dest_0_5919.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5919,
+"name": "BakedTerrain_Proxy_Baked_OldSettlement4_Dest",
+"sha": "fc427dc29ce5462fdcc2d54d53a73ca5bcf0e57f0691f098b2f8db7a40be744a"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_OldSettlement5_Core_0_6027.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6027,
+"name": "BakedTerrain_Proxy_Baked_OldSettlement5_Core",
+"sha": "33d55930b77fb874f835280894d8a233e0c8a3ba13be6ee85d545661771193a7"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_OldSettlement5_Dest_0_5902.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5902,
+"name": "BakedTerrain_Proxy_Baked_OldSettlement5_Dest",
+"sha": "c63ebc068deb119ad096619bccb826d5ead3335642d138ffad54dd8d2d48d058"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_QPP10_Core_0_6497.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6497,
+"name": "BakedTerrain_Proxy_Baked_QPP10_Core",
+"sha": "9291d00e46b56ca8024a76b61a7dc5fa2d043ae70726d1e62da786395425bfc7"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_QPP10_DestIce_0_5883.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5883,
+"name": "BakedTerrain_Proxy_Baked_QPP10_DestIce",
+"sha": "e1c6692e12a8df01743646f54598e0d2ec67ea6cde029dbb0981070276a5ca81"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_QPP10_DestRock_0_6646.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6646,
+"name": "BakedTerrain_Proxy_Baked_QPP10_DestRock",
+"sha": "82ec4abbef2a1e2e4242be1e69c82ea1c502ec3c68fd935f923fbd40db7e0f86"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_QPP11_0_6292.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6292,
+"name": "BakedTerrain_Proxy_Baked_QPP11",
+"sha": "b56d0f4967cd3553be2c37e47dd9415dd1b8793d78dab3d1bc78b3c2b320a223"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_QPP12_0_6736.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6736,
+"name": "BakedTerrain_Proxy_Baked_QPP12",
+"sha": "de5dff3d6c34d3e84f6fcbf49a715f7484b0e691c88d6dbe82de3a3a5cbb6520"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_QPP1_Core_0_6367.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6367,
+"name": "BakedTerrain_Proxy_Baked_QPP1_Core",
+"sha": "dbec9d5251373b75fbe767bad5ea38c4df1eb838989407122b2b629fed25784c"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_QPP1_Dest_0_6717.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6717,
+"name": "BakedTerrain_Proxy_Baked_QPP1_Dest",
+"sha": "0852ba41775a979d69fec82b9a977bdcfcd0cbc0045b802089f9fad1646b3803"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_QPP2_0_6114.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6114,
+"name": "BakedTerrain_Proxy_Baked_QPP2",
+"sha": "6c4b28ab6c8851104b168040497af08fdf232b8c58ad010702fdcbb2897b6cff"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_QPP3_Core_0_6044.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6044,
+"name": "BakedTerrain_Proxy_Baked_QPP3_Core",
+"sha": "17c2354bca30140c44d45f1c1c167265e0fc4eee90606782a5c2a47e60901d04"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_QPP3_Dest_0_6366.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6366,
+"name": "BakedTerrain_Proxy_Baked_QPP3_Dest",
+"sha": "a91f9b0f70ced1b3872badad278c6ba82e80b9bb93bc763de0473e67d0c03d37"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_QPP4_Core_0_6551.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6551,
+"name": "BakedTerrain_Proxy_Baked_QPP4_Core",
+"sha": "c21f06c364b2cf70aadc636892dbe9e5f9d9899fd0976cde499879dfa41631fd"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_QPP4_Dest_0_6132.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6132,
+"name": "BakedTerrain_Proxy_Baked_QPP4_Dest",
+"sha": "c6e425d5b79a71cc38196abacce04fec1fb4e900a232b4cde2494909edeaf4a3"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_QPP5_0_5985.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5985,
+"name": "BakedTerrain_Proxy_Baked_QPP5",
+"sha": "b308c35599cab023911beb1e2fe5862d7ae35c57c916aedf9077aaf6c2127656"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_QPP6_Core_0_6597.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6597,
+"name": "BakedTerrain_Proxy_Baked_QPP6_Core",
+"sha": "54595666e146ae84a0610f067d00a1cb57fbf76d4cfdbe8f91dc787052785887"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_QPP6_Dest_0_6063.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6063,
+"name": "BakedTerrain_Proxy_Baked_QPP6_Dest",
+"sha": "ed678f002b90c5f4dc36d997c5887e0958f3846a10718692a7dad6624d56b4e8"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_QPP7_0_6657.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6657,
+"name": "BakedTerrain_Proxy_Baked_QPP7",
+"sha": "43ba7a6f1be6949fcd0e3177a34bf5e13bea64509fe0d763b5edf437cd5dc584"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_QPP8_0_6480.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6480,
+"name": "BakedTerrain_Proxy_Baked_QPP8",
+"sha": "1d87ce99ae93cdced56d52c594d0d066899d074274fe98c4b67b06db18d5841e"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_QPP9_Core_0_6177.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6177,
+"name": "BakedTerrain_Proxy_Baked_QPP9_Core",
+"sha": "aeb734f281e596b7c54fcb1543522cf830da07cbb3707b9d0a36bddaf44eeb7b"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_QPP9_DestIce_0_6620.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6620,
+"name": "BakedTerrain_Proxy_Baked_QPP9_DestIce",
+"sha": "15f17fa2cc019c8b471bf46c9345d5c866218ea463c1f187ee5cb8188c5993d3"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_QPP9_DestRock_0_6332.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6332,
+"name": "BakedTerrain_Proxy_Baked_QPP9_DestRock",
+"sha": "ae5b407165af0ffaf3f011a0fdc0eab98ceeb43499dd8ff3539329a4e787e7a2"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_QuantumFragment_ElevatorRocks_0_6090.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6090,
+"name": "BakedTerrain_Proxy_Baked_QuantumFragment_ElevatorRocks",
+"sha": "22161a1f3dc6c604f8fed8a0cae1c482920bbdb2cae8805dc1ce0677bf74cc31"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_QuantumFragment_FragmentRocks_0_6523.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6523,
+"name": "BakedTerrain_Proxy_Baked_QuantumFragment_FragmentRocks",
+"sha": "ed1c9b1324f6cdbf125b0b9de9af1a4b70516b5acffbca50ac3179866453e0d8"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_QuantumFragment_SurfaceRocks_0_5885.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5885,
+"name": "BakedTerrain_Proxy_Baked_QuantumFragment_SurfaceRocks",
+"sha": "433d1f711ca2b64667da30e97c51bd938f417a4c1661d51371e8d0e21fe87716"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_QuantumFragment_UpperLanding_0_6363.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6363,
+"name": "BakedTerrain_Proxy_Baked_QuantumFragment_UpperLanding",
+"sha": "c5ad70526260f8402a6543aeebd5476eab8428391b3d4c64f0c051c39ba73201"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Baked_SouthFragment_0_6454.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6454,
+"name": "BakedTerrain_Proxy_Baked_SouthFragment",
+"sha": "331a483d53a152315eb7a964e734348bb75e58ed43498aa06bfc04cf68ca17c8"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Frag_10_Baked_0_6630.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6630,
+"name": "BakedTerrain_Proxy_Frag_10_Baked",
+"sha": "dad5574ac7aa3afc8950af340d0ec30e7cdff08f89505f2133dc7b31ccffaff1"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Frag_19_Baked_0_5984.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5984,
+"name": "BakedTerrain_Proxy_Frag_19_Baked",
+"sha": "53db590681fae063628351245892b522b88b1a203557808fbbc9e730b8dba883"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Frag_20_Baked_0_6687.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6687,
+"name": "BakedTerrain_Proxy_Frag_20_Baked",
+"sha": "339a51d1a8602634ee199b3e634253a13dd2966981c7a556309e9df275b342e5"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Frag_23_Baked_0_5976.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5976,
+"name": "BakedTerrain_Proxy_Frag_23_Baked",
+"sha": "1355fc3ec8f95e5abe53ca29a7ec834e75aaeae62eaf7d7b4adaa497362e54df"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Frag_24_Baked_0_6685.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6685,
+"name": "BakedTerrain_Proxy_Frag_24_Baked",
+"sha": "c372a07a604075c51d73feda6ee4ae69dcf6baaf6c502c8a1adc324fd30736a4"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Frag_26_Baked_0_6251.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6251,
+"name": "BakedTerrain_Proxy_Frag_26_Baked",
+"sha": "b34406c4e52f6c6a6a6d4385fec60762758af9023143a2a023ed35cfed673e65"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Frag_33_Baked_0_6698.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6698,
+"name": "BakedTerrain_Proxy_Frag_33_Baked",
+"sha": "bf05f66da29910b03b98bea6771206978e01e5771a80fb58d205593058039860"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Frag_3_Baked_0_6725.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6725,
+"name": "BakedTerrain_Proxy_Frag_3_Baked",
+"sha": "48cea8ccf533b454ec5e1df9fc3a26a96869d70eb2111653d9ec8a9e489b3fd6"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Frag_41_Baked_0_5877.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5877,
+"name": "BakedTerrain_Proxy_Frag_41_Baked",
+"sha": "ed628e3baaa09ba987eaf1f50c505aaa84a6a21f195c4b50184545c9e3d0ff28"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Frag_48_Baked_0_6057.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6057,
+"name": "BakedTerrain_Proxy_Frag_48_Baked",
+"sha": "630ef6fab05da134be13ded8c40441d536899e2648213c1a19f47012461d95a7"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Frag_49_Baked_0_6714.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6714,
+"name": "BakedTerrain_Proxy_Frag_49_Baked",
+"sha": "a2573c49a24ac78ef820742126129da035ab445878467cc04b36e1c05c01f40f"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Frag_4_Baked_0_6741.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6741,
+"name": "BakedTerrain_Proxy_Frag_4_Baked",
+"sha": "2779babb1a3fa4e07cf5d32f3fc77716c2b13b38bad27d543f19c2ee598aefb7"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Frag_54_Baked_0_6261.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6261,
+"name": "BakedTerrain_Proxy_Frag_54_Baked",
+"sha": "2c55580491072c8b6b5a878e20a401bc45057d840703ee4ae065b80813eb8c3a"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Frag_55_Baked_0_6543.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6543,
+"name": "BakedTerrain_Proxy_Frag_55_Baked",
+"sha": "23d25985d5d96c40d6335460b475dfa6bc37fd7b4f128a9252492f8172c678bd"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Frag_57_Baked_0_6521.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6521,
+"name": "BakedTerrain_Proxy_Frag_57_Baked",
+"sha": "beb56d9bb4f1cc2c16bdee197688cc73c62c5d23ac52549d7af485ef480126b8"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Frag_76_Baked_0_6046.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6046,
+"name": "BakedTerrain_Proxy_Frag_76_Baked",
+"sha": "0415066b920fc5918b46e70b30f551154201804f73557f8ee6fa28c23367d409"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Frag_8_Baked_0_6601.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6601,
+"name": "BakedTerrain_Proxy_Frag_8_Baked",
+"sha": "b8fd597a3ad2a72bc5c72adc6c5bdcf5cf0beb3da1059b9686a677c9df8018c7"
+},
+{
+"out": "meshes/BakedTerrain_Proxy_Frag_9_Baked_0_6376.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6376,
+"name": "BakedTerrain_Proxy_Frag_9_Baked",
+"sha": "3b3ff64c91fcd93fbe800dc1656413f357c9e7185f6b12965d38521ed6506bda"
+},
+{
+"out": "meshes/BakedTerrain_TH_Proxy_Base_0_6250.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6250,
+"name": "BakedTerrain_TH_Proxy_Base",
+"sha": "af8d62d1a90871de14ac477b6f87e1b50881423b65cdf31b6edd0b0491c6010d"
+},
+{
+"out": "meshes/BottomLantern_2_5780.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5780,
+"name": "BottomLantern",
+"sha": "98d5509e26d139fbdf32f74a8066b1363aea2d073a50e36e48bdde810967e019"
+},
+{
+"out": "meshes/Bridge_1_Proxy_0_4998.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4998,
+"name": "Bridge_1_Proxy",
+"sha": "e111ab9976c806cc49a0673248d70400999b7d9d7d4fedabafd72c81b054eae8"
+},
+{
+"out": "meshes/Bridge_2_Proxy_0_4938.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4938,
+"name": "Bridge_2_Proxy",
+"sha": "8bea5820fdf50a787037d306e10f6f14a9c3b79a1dc213fef6090f4fac5ad3bb"
+},
+{
+"out": "meshes/Bridge_3_Proxy_0_4880.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4880,
+"name": "Bridge_3_Proxy",
+"sha": "ed7933a3dba679f282a1c9a6819c06e233cdb78501ab3731a3ca5b575fe5d5ce"
+},
+{
+"out": "meshes/Bridge_4_Proxy_0_4798.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4798,
+"name": "Bridge_4_Proxy",
+"sha": "1f941e5634a41cce81779dd58dcaa40683712acd6b561fb9dbccbb51710f2d50"
+},
+{
+"out": "meshes/Bridge_5_Proxy_0_4701.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4701,
+"name": "Bridge_5_Proxy",
+"sha": "c584b64f64c4066867573e9f03431109468e23059c96f14a7acceff404048354"
+},
+{
+"out": "meshes/Bridge_6_Proxy_0_4581.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4581,
+"name": "Bridge_6_Proxy",
+"sha": "a8ffbd30c229bb22175caf99dbb09c6535ee577a1111d9ba82d04985e5ae99e1"
+},
+{
+"out": "meshes/Bridge_7_Proxy_0_4436.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4436,
+"name": "Bridge_7_Proxy",
+"sha": "b531fc00539a2373814c4ca7dbf891e6a817e31bd283446b79222ceeb78a7341"
+},
+{
+"out": "meshes/Bridge_8_Proxy_0_4251.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4251,
+"name": "Bridge_8_Proxy",
+"sha": "78756bab66fac3cb6ecd831e90b608ecc59df84034f43b98ff3d77f32b5e7a07"
+},
+{
+"out": "meshes/Cabin_Exterior_2_5799.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5799,
+"name": "Cabin_Exterior",
+"sha": "42acf78a54804260fce2c41284103cf6afd1e803ed9a5f7afa5772d2f45711d5"
+},
+{
+"out": "meshes/Cabin_Lever_2_5801.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5801,
+"name": "Cabin_Lever",
+"sha": "479bab375d0cef83861a32a185018d933b96a5f370f15c43146140f365622762"
+},
+{
+"out": "meshes/CloudLayer_4_300.npz",
+"kind": "mesh",
+"file": "sharedassets2.assets",
+"pid": 300,
+"name": "CloudLayer",
+"sha": "020c3ce2a748fd8d0c854f4ac45f05498ad3d256ab4901311b12f1afa4afa251"
+},
+{
+"out": "meshes/CloudLayer_VortexTunnel_4_524.npz",
+"kind": "mesh",
+"file": "sharedassets2.assets",
+"pid": 524,
+"name": "CloudLayer_VortexTunnel",
+"sha": "7940a07168274dfd54320787b07211a25077ca123da60d0844b869f794fc4fea"
+},
+{
+"out": "meshes/CockpitExterior_Chassis_2_5794.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5794,
+"name": "CockpitExterior_Chassis",
+"sha": "af023fc0260e7207cd48fbbb9ab108ba2002f4b37115a16a32496072d1719bfd"
+},
+{
+"out": "meshes/CockpitExterior_GoldGlass_2_5721.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5721,
+"name": "CockpitExterior_GoldGlass",
+"sha": "7eb7dbfd8e1ef5938dc5b034d08a7ab807240ab6a7f1cb306b3cddcd4a1ce29a"
+},
+{
+"out": "meshes/ComputerWires_Damaged_FrayedWires_2_5832.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5832,
+"name": "ComputerWires_Damaged_FrayedWires",
+"sha": "fd2fcfc143682c0b18f6e5ded9ba8cc9262f9a8b80f4709190fe9856b94162f3"
+},
+{
+"out": "meshes/ComputerWires_Intact_2_5833.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5833,
+"name": "ComputerWires_Intact",
+"sha": "9e23975c9541325512205f47ffa2ec15a6f969e392dc0c1dd87c07c519b75306"
+},
+{
+"out": "meshes/ComputerWires_Tape_2_5831.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5831,
+"name": "ComputerWires_Tape",
+"sha": "8fca0acfe53028ee6ccac7eaa1923217403ec6d53696d84741f4508d5729efe1"
+},
+{
+"out": "meshes/DB_Proxy_0_3950.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 3950,
+"name": "DB_Proxy",
+"sha": "0a4f514c59c037d4c2424d406e3916f37c42ce7651711374160df008545d0193"
+},
+{
+"out": "meshes/DamageIndicatorLight_AutoPilot_2_5811.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5811,
+"name": "DamageIndicatorLight_AutoPilot",
+"sha": "a338777384bb82a5f526322daec78e54b7394b654bce410e5da599bf3780ebe7"
+},
+{
+"out": "meshes/DamageIndicatorLight_Computer_2_5834.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5834,
+"name": "DamageIndicatorLight_Computer",
+"sha": "a90eb22a2c9fcd7e3d87768e5cf071bb9b0380aed1ebf765e09139a11f3b232a"
+},
+{
+"out": "meshes/DamageIndicatorLight_Fuel_2_5835.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5835,
+"name": "DamageIndicatorLight_Fuel",
+"sha": "48c5039502f25b3e93b638b21a81a4d8c1f16b24752bf0eb076f4f05dc399e33"
+},
+{
+"out": "meshes/DamageIndicatorLight_SignalScope_2_5810.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5810,
+"name": "DamageIndicatorLight_SignalScope",
+"sha": "f0b4f006dc6df2ce0917ca53239812c40cbdfe65feebc0d97650cd56b9dd615d"
+},
+{
+"out": "meshes/DamageIndicatorLight_o2_2_5836.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5836,
+"name": "DamageIndicatorLight_o2",
+"sha": "1c805d809b796fdb8129341f31c2a0264164b8251b9470b401e7c3e951863a53"
+},
+{
+"out": "meshes/Effects_CO_DustTail_0_3921.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 3921,
+"name": "Effects_CO_DustTail",
+"sha": "5f6889253eb926553a9e03ffd0deef2971d64d7c0af5d4378e21308a83473a44"
+},
+{
+"out": "meshes/Effects_CO_GasTail_0_4241.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4241,
+"name": "Effects_CO_GasTail",
+"sha": "7139fed96bc83ebd76b48e0a945cb99654d7c10d4f05591c09e22def784ae8a4"
+},
+{
+"out": "meshes/Effects_DB_VolumetricFog_LOD_0_4045.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4045,
+"name": "Effects_DB_VolumetricFog_LOD",
+"sha": "e93693d493f02e367886ff8e15f2fbbab423619e355552375d45c610c8dd53ff"
+},
+{
+"out": "meshes/Effects_EYE_BlackStop_4_539.npz",
+"kind": "mesh",
+"file": "sharedassets2.assets",
+"pid": 539,
+"name": "Effects_EYE_BlackStop",
+"sha": "a250e1f2ff15b4cfebb7497ec6ae11ca1d333d89f3923be54d02815d62c53f2a"
+},
+{
+"out": "meshes/Effects_EYE_Symbol_4_371.npz",
+"kind": "mesh",
+"file": "sharedassets2.assets",
+"pid": 371,
+"name": "Effects_EYE_Symbol",
+"sha": "cbc2f21f1778fd767bc21e662d6394d31011977dce708fdc624aab2435ac9add"
+},
+{
+"out": "meshes/Effects_HEA_ProbeLightVolume_2_3920.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 3920,
+"name": "Effects_HEA_ProbeLightVolume",
+"sha": "6cbf12bd6fa85dc4614654db3116ca63acff908597a793cc77780cb3ba7d1507"
+},
+{
+"out": "meshes/Effects_HEA_ThrusterFlame3_2_4352.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4352,
+"name": "Effects_HEA_ThrusterFlame3",
+"sha": "9d95a5d754659f2ee99e9a431f2ae7e8ce1dd89b6c0cc717e0fe8edcdbd9e598"
+},
+{
+"out": "meshes/Engine_Exterior_2_5796.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5796,
+"name": "Engine_Exterior",
+"sha": "b43508f20cbf3b3486914dda3b2ff2130d9d02bd1b5f0d428864997aecedc504"
+},
+{
+"out": "meshes/Front_Proxy_0_5049.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5049,
+"name": "Front_Proxy",
+"sha": "ab3c728000cdfa5c0af8ad0ae06d9632ab31fe6afc5bd33bf51853341703b250"
+},
+{
+"out": "meshes/FuelTanks_2_5781.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5781,
+"name": "FuelTanks",
+"sha": "2f2c51d0cb32502d50601bd796ad76321b5feffa1a8c9d991310c8e7b0f8077a"
+},
+{
+"out": "meshes/FuelTanks_Decals_2_5830.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5830,
+"name": "FuelTanks_Decals",
+"sha": "299984e22d5ba794736be7b6e5f6e2e2ba2e5076d987efcfcfa7fc5c91433349"
+},
+{
+"out": "meshes/GeodesicSphere12k_0_4153.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4153,
+"name": "GeodesicSphere12k",
+"sha": "9865aebef3a8641740d082f767a7f0c9fa8c3d3f64d371f81d296356e71b3750"
+},
+{
+"out": "meshes/GeodesicSphere12k_sphereUV_0_3953.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 3953,
+"name": "GeodesicSphere12k_sphereUV",
+"sha": "5edbf6bc46ce0b64e10553ada3f96bd514d5be48f5359baa99bb0042c096d44c"
+},
+{
+"out": "meshes/GeodesicSphere12k_sphereUV_2_3953.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 3953,
+"name": "GeodesicSphere12k_sphereUV",
+"sha": "5edbf6bc46ce0b64e10553ada3f96bd514d5be48f5359baa99bb0042c096d44c"
+},
+{
+"out": "meshes/Hatch_Chassis_2_5800.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5800,
+"name": "Hatch_Chassis",
+"sha": "174d2c6cf3c2561866f043d11e80a61884abf974f1a9cbd71f27688bce2ed99b"
+},
+{
+"out": "meshes/Hatch_GoldGlass_2_5778.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5778,
+"name": "Hatch_GoldGlass",
+"sha": "20ea5c14b61c934299ad52913fe1fc8c17120a89f686bc804dfa15bcafec67a6"
+},
+{
+"out": "meshes/Hatch_TransparentGlass_2_5777.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5777,
+"name": "Hatch_TransparentGlass",
+"sha": "76ab01cf81a104cb577f0d0f28387a1ed5e215948ab9e4f52708007b7bb1ef0d"
+},
+{
+"out": "meshes/LandingGear_FrontFoot_2_5802.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5802,
+"name": "LandingGear_FrontFoot",
+"sha": "4e68a540be23f2a083462528d65f6dae268d60333c161e2eca020bd6164ed0b1"
+},
+{
+"out": "meshes/LandingGear_FrontLeg_2_5844.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5844,
+"name": "LandingGear_FrontLeg",
+"sha": "cda3609256e9c62ca468b537910cfb393121fe578915ae791ad58d332a1eca19"
+},
+{
+"out": "meshes/LandingGear_LeftFoot_2_5849.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5849,
+"name": "LandingGear_LeftFoot",
+"sha": "9899c55d7bde48f7a0a9f6b80481949b6d00d88b801c39e3acdcf2ce91316d2d"
+},
+{
+"out": "meshes/LandingGear_LeftLeg_2_5805.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5805,
+"name": "LandingGear_LeftLeg",
+"sha": "7c3c549d274360f3629048c0b7dcbc1a1c2f6249ef18ffbd54df9256d589921b"
+},
+{
+"out": "meshes/LandingGear_RightFoot_2_5804.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5804,
+"name": "LandingGear_RightFoot",
+"sha": "78a154e903df986431617cdc160eb6bb95855e97cdbbaf3c54ffe80e52ebf7e7"
+},
+{
+"out": "meshes/LandingGear_RightLeg_2_5803.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5803,
+"name": "LandingGear_RightLeg",
+"sha": "d3293083a189fa21040c4dc9639bbc0e0c4f43c2914cc46e17f69bf88c0489aa"
+},
+{
+"out": "meshes/LeftTank_2_5785.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5785,
+"name": "LeftTank",
+"sha": "facbce197e9709b10abe593e701d254a3e8e60d006bb50704b040d25790931c8"
+},
+{
+"out": "meshes/Meteor_Whole_0_4125.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4125,
+"name": "Meteor_Whole",
+"sha": "13cb1d1aac15ff431c9ef36ddc2bbab4d3aad0554ed584842df4ee62dfd213d0"
+},
+{
+"out": "meshes/OPC_Base_Proxy_0_4005.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4005,
+"name": "OPC_Base_Proxy",
+"sha": "36609afc53974345e215e953c752b5abec55a782d295a3f448179b8acdd62572"
+},
+{
+"out": "meshes/OPC_Base_Proxy_2_4005.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4005,
+"name": "OPC_Base_Proxy",
+"sha": "36609afc53974345e215e953c752b5abec55a782d295a3f448179b8acdd62572"
+},
+{
+"out": "meshes/OPC_Cannon_Mid_Proxy_0_4287.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4287,
+"name": "OPC_Cannon_Mid_Proxy",
+"sha": "26170fe433abb91ed995b6a15ba3b361b2406ffe7520fbfd5bea27746292f9fa"
+},
+{
+"out": "meshes/OPC_Cannon_Tip_Proxy_0_4462.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4462,
+"name": "OPC_Cannon_Tip_Proxy",
+"sha": "17ef7e0c034207f362cb06e22da645b23b4e3bcf8828de6c95e2b8f5bb9d131a"
+},
+{
+"out": "meshes/PROXY_NOM_SharedPedestal_side01_2_4190.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4190,
+"name": "PROXY_NOM_SharedPedestal_side01",
+"sha": "d8fb213b42f8c81700282af1f03b23a2877536387ff05d175e817386368f0be2"
+},
+{
+"out": "meshes/PROXY_NOM_SharedPedestal_side02_2_4401.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4401,
+"name": "PROXY_NOM_SharedPedestal_side02",
+"sha": "df2000ead95450aff89ea1e37c4f3abf3ae501f99a859e11adb3699cc733c405"
+},
+{
+"out": "meshes/Props_HEA_MapSatellite_2_3946.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 3946,
+"name": "Props_HEA_MapSatellite",
+"sha": "d7896d334e16400a4aa0cd7a295e5dc416ea2091d446a294384ab3d1e7c391fa"
+},
+{
+"out": "meshes/Props_HEA_MapSatellite_Bulb_2_3973.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 3973,
+"name": "Props_HEA_MapSatellite_Bulb",
+"sha": "4629dc81c726f764b7a14df7fa0397720be4160c26eb74121774fe8232a45bb5"
+},
+{
+"out": "meshes/Proxy_BH_BlackHoleForge_0_4345.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4345,
+"name": "Proxy_BH_BlackHoleForge",
+"sha": "e752068182126bf7194fb02db1f2ba2a736252ea05756efeca7e3dbca3630b2a"
+},
+{
+"out": "meshes/Proxy_BH_BlackHoleForge_railing_0_4105.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4105,
+"name": "Proxy_BH_BlackHoleForge_railing",
+"sha": "17e77864c9ca4b3ced4e37723f6ae9e8e9206c4fda6e8835105b552169194125"
+},
+{
+"out": "meshes/Proxy_BH_HangingCity_0_3970.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 3970,
+"name": "Proxy_BH_HangingCity",
+"sha": "2fa966390fb35ed2bbc1e83d7135d1cd5ef4d4ff1a41e43fd5777a55eb7a59a7"
+},
+{
+"out": "meshes/Proxy_BH_NOM_CrossroadsBuildings_0_4137.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4137,
+"name": "Proxy_BH_NOM_CrossroadsBuildings",
+"sha": "490a894d84281d27c0ecde199f06cef5ba1ca02c10b680894ca16e3759dfb668"
+},
+{
+"out": "meshes/Proxy_BH_NOM_EscapePod_0_4044.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4044,
+"name": "Proxy_BH_NOM_EscapePod",
+"sha": "dbc67bec07ab7818b3679f6ae3464274f2f090f53939ce4a30ea482a26507188"
+},
+{
+"out": "meshes/Proxy_BH_NOM_OPCBuilding_0_3980.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 3980,
+"name": "Proxy_BH_NOM_OPCBuilding",
+"sha": "9d2cf358490268116ad8721cea659193308264877e8b945334dd8e7048c5d018"
+},
+{
+"out": "meshes/Proxy_BH_NorthPole_IceRoof_0_3923.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 3923,
+"name": "Proxy_BH_NorthPole_IceRoof",
+"sha": "6ffe3886b82fd6e007a55dd429e13cc01b2a8610f465118cfa78c853a884daf7"
+},
+{
+"out": "meshes/Proxy_CO_Melting_Ice_General_0_4908.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4908,
+"name": "Proxy_CO_Melting_Ice_General",
+"sha": "4c299def4b67fae42467dd9f2b8bc40483ca1b135f5f7775e12a97024e8ae8dd"
+},
+{
+"out": "meshes/Proxy_CO_Surface_NotIce_Baked_0_3916.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 3916,
+"name": "Proxy_CO_Surface_NotIce_Baked",
+"sha": "c5b19c4d02f07a0bec16ee819e17d490bc8029fc40a90b9ead5e4985b09e14e3"
+},
+{
+"out": "meshes/Proxy_CT_Arch_0_4194.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4194,
+"name": "Proxy_CT_Arch",
+"sha": "d7d2ad674239827f24247fef256b966f00a76239ca31cc5d15ea50b7cf0e02ef"
+},
+{
+"out": "meshes/Proxy_CT_Base_0_3983.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 3983,
+"name": "Proxy_CT_Base",
+"sha": "434ab63a5fcf4dd61d6ae4f1b65360226cb84e5e18f43af39c7dbbff37849f5e"
+},
+{
+"out": "meshes/Proxy_Dest_CapL_ICE_1_0_3936.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 3936,
+"name": "Proxy_Dest_CapL_ICE_1",
+"sha": "260e8ac010f70b5495eeae13f725ff87befac4a15df7759ce20735ff4b013ae5"
+},
+{
+"out": "meshes/Proxy_Dest_CapR_ICE_1_0_3996.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 3996,
+"name": "Proxy_Dest_CapR_ICE_1",
+"sha": "577c58416a16bb4251ab2996e4404716c4d7f259f3a332f2373701573704f295"
+},
+{
+"out": "meshes/Proxy_Dest_Frag_Ice_42_0_4212.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4212,
+"name": "Proxy_Dest_Frag_Ice_42",
+"sha": "4076a6fc35263b54111153e8665ad001259f220f01527925b9831c236598fc70"
+},
+{
+"out": "meshes/Proxy_Dest_Frag_Ice_68_0_4048.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4048,
+"name": "Proxy_Dest_Frag_Ice_68",
+"sha": "ebac6d1da6919153ba0b333f362257aca70eab2f45ee805acba18590d5b02af9"
+},
+{
+"out": "meshes/Proxy_IP_Ringworld_Exterior_2_3428.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 3428,
+"name": "Proxy_IP_Ringworld_Exterior",
+"sha": "303454198e46d6907bdba80a33456f494ea2aa895be5b6c19c87dd56c6577642"
+},
+{
+"out": "meshes/Proxy_NOM_BH_NorthPoleBuildings_0_4207.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4207,
+"name": "Proxy_NOM_BH_NorthPoleBuildings",
+"sha": "8ee903a4c148691bf0660464aded7d8abbc62c518a5ae28f1c62aae41faec75d"
+},
+{
+"out": "meshes/Proxy_NOM_GravityCannon_Building_0_3968.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 3968,
+"name": "Proxy_NOM_GravityCannon_Building",
+"sha": "96910370bd761558b7a5346b2853610423634f01b3498862f0c3c0aa89b0a63a"
+},
+{
+"out": "meshes/Proxy_NOM_WarpReceiver_BrittleHollowSurface_0_3948.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 3948,
+"name": "Proxy_NOM_WarpReceiver_BrittleHollowSurface",
+"sha": "d56ed212aabbefc8dadcc7d875c4d4359ba0823d3db68e87529290301c37e41a"
+},
+{
+"out": "meshes/Proxy_NOM_WarpReceiver_BrittleHollowUndercrust_0_4219.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4219,
+"name": "Proxy_NOM_WarpReceiver_BrittleHollowUndercrust",
+"sha": "b3639b8a4d3396a112ea8be36c45bf8a3e34847b5165f74061076f528f842744"
+},
+{
+"out": "meshes/Proxy_NOM_WarpReceiver_TimberHearth_0_4112.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4112,
+"name": "Proxy_NOM_WarpReceiver_TimberHearth",
+"sha": "f54e2ce7c8e7b4f3920550696bdb15269ef41ee0975c9b5069e35023629f4ac1"
+},
+{
+"out": "meshes/Proxy_NOM_Whiteboard_2_4148.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4148,
+"name": "Proxy_NOM_Whiteboard",
+"sha": "8896adbadda0255f09960296fc3898c4f0bf251f54ed830b2bb51a93769c5030"
+},
+{
+"out": "meshes/Proxy_OPC_ModuleIntact_2_4145.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4145,
+"name": "Proxy_OPC_ModuleIntact",
+"sha": "594c6290c613f3b929e48d70315189666c3853c226fb56eff41305a1f005a6bd"
+},
+{
+"out": "meshes/Proxy_SolarSails_Closed_2_3731.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 3731,
+"name": "Proxy_SolarSails_Closed",
+"sha": "978b7d4eae4a50123e4d4f87ca589b6ff7ba64c10113595149bd5779873288c8"
+},
+{
+"out": "meshes/Proxy_SolarSails_Open_2_7014.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 7014,
+"name": "Proxy_SolarSails_Open",
+"sha": "af7c40a5f6d02933822dd14a5b2d21187a6e20e1f9f42b989ab4a8068d1844ce"
+},
+{
+"out": "meshes/Proxy_StaticStructure_2_6779.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 6779,
+"name": "Proxy_StaticStructure",
+"sha": "e679723ba1f09783455b411bab8fed532d76c4c9f3c99d7f61852f2780bec64c"
+},
+{
+"out": "meshes/Proxy_Structure_BH_WarpPathUpside_0_3929.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 3929,
+"name": "Proxy_Structure_BH_WarpPathUpside",
+"sha": "b97469b1334d19d1fd53e472bd7604eefa377d79e8208e48b12fe3f031e0a454"
+},
+{
+"out": "meshes/Proxy_TT_Archi_0_4328.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4328,
+"name": "Proxy_TT_Archi",
+"sha": "3344f6b9241469c648811a758430d344e4884eb3183da8cfa1e04698c16d362a"
+},
+{
+"out": "meshes/Proxy_TT_Base_0_4155.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4155,
+"name": "Proxy_TT_Base",
+"sha": "e81742a88928a6dede7ff478ba3655aab871d4ec7be933df99905e750aee93c3"
+},
+{
+"out": "meshes/Proxy_TimberMoon_0_3932.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 3932,
+"name": "Proxy_TimberMoon",
+"sha": "2e53be0c9f33e86a450dcf9afb1a258383c832bcaf067d5cf97a29da5be9342b"
+},
+{
+"out": "meshes/Proxy_Transponder_Base_0_4518.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4518,
+"name": "Proxy_Transponder_Base",
+"sha": "4182a0fcde86fb5dec9cefaa7e28c6bd1f44d521f8ae6aef9771431e4946f2b5"
+},
+{
+"out": "meshes/Proxy_Transponder_Light_0_4655.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4655,
+"name": "Proxy_Transponder_Light",
+"sha": "6eacc48f1a924125457bfe295b2bcc1e4f1d2a7f49c1165ec4310f8b075dd0ba"
+},
+{
+"out": "meshes/Proxy_warp_int_2_3927.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 3927,
+"name": "Proxy_warp_int",
+"sha": "dbe660644b589ace80ab07080c2421e120ab4f3e85df4d3da19e76efcaa09384"
+},
+{
+"out": "meshes/QuadSphere_4_430.npz",
+"kind": "mesh",
+"file": "sharedassets2.assets",
+"pid": 430,
+"name": "QuadSphere",
+"sha": "fd512d70058f72b36a3055b5b85af55508e7366d2a3ef980ac893a8febd25531"
+},
+{
+"out": "meshes/RightTank_2_5782.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5782,
+"name": "RightTank",
+"sha": "702ef10ba9ce502483a8deb8ce1dd38966ec7f8a5439cc7825333c0bc972c5a8"
+},
+{
+"out": "meshes/S_InnerCover_L_1_ringworld_meshes_structures_33.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/innercover_l 1.asset",
+"name": "InnerCover_L 1",
+"sha": "cc98be3f0eaf3f15c9c1582ebca24e56ce7969465e5b4cafa8d1c845d0006049"
+},
+{
+"out": "meshes/S_InnerCover_L_2_ringworld_meshes_structures_51.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/innercover_l 2.asset",
+"name": "InnerCover_L 2",
+"sha": "dd327d72359aae4a7fa8763ffdc151df6cad6f2b178d44b13536a09c17c7342c"
+},
+{
+"out": "meshes/S_InnerCover_L_3_ringworld_meshes_structures_69.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/innercover_l 3.asset",
+"name": "InnerCover_L 3",
+"sha": "326fe7f0aadec7d566166ce26e85728c17328434bee34b45b02555ce8006306e"
+},
+{
+"out": "meshes/S_InnerCover_L_4_ringworld_meshes_structures_87.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/innercover_l 4.asset",
+"name": "InnerCover_L 4",
+"sha": "eab0f5ca3c19a1af6883edb20e6b1b4eaefc8a4020028f7a0ec85fe89d74992f"
+},
+{
+"out": "meshes/S_InnerCover_L_ringworld_meshes_structures_15.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/innercover_l.asset",
+"name": "InnerCover_L",
+"sha": "554b2dac00b3cac82a18752c7e305f50b5c772d0346cfbe93a7538613533cb95"
+},
+{
+"out": "meshes/S_InnerCover_R_1_ringworld_meshes_structures_36.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/innercover_r 1.asset",
+"name": "InnerCover_R 1",
+"sha": "6772563c111d0ebcb69664f0c2432f9457305bc75dc8f7daa3a77130769cf1b7"
+},
+{
+"out": "meshes/S_InnerCover_R_2_ringworld_meshes_structures_54.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/innercover_r 2.asset",
+"name": "InnerCover_R 2",
+"sha": "6772563c111d0ebcb69664f0c2432f9457305bc75dc8f7daa3a77130769cf1b7"
+},
+{
+"out": "meshes/S_InnerCover_R_3_ringworld_meshes_structures_72.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/innercover_r 3.asset",
+"name": "InnerCover_R 3",
+"sha": "14e47abda546d29c4976011da3ba86de9c0b594938f446909bc9e3e43fd0a9ed"
+},
+{
+"out": "meshes/S_InnerCover_R_4_ringworld_meshes_structures_90.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/innercover_r 4.asset",
+"name": "InnerCover_R 4",
+"sha": "cd6220c73c1eb413fba010319f8d5dcc01b32217c6a6c5188c4a8cdffe337716"
+},
+{
+"out": "meshes/S_InnerCover_R_ringworld_meshes_structures_18.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/innercover_r.asset",
+"name": "InnerCover_R",
+"sha": "824b4cd8ac89e4759b5d159aaf7631a8a3316bb7d8d72d64f1a4d54c28a6b70a"
+},
+{
+"out": "meshes/S_OuterCover_L_1_ringworld_meshes_structures_32.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/outercover_l 1.asset",
+"name": "OuterCover_L 1",
+"sha": "0f101bbe84a0d158958b150d8e3e64bf00d4453b2874d43020bf43334b53f211"
+},
+{
+"out": "meshes/S_OuterCover_L_2_ringworld_meshes_structures_50.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/outercover_l 2.asset",
+"name": "OuterCover_L 2",
+"sha": "cd7e0bc35f57ececb1ca71a052c2628baedd70b1554bf4df2a26be1ab1841a7b"
+},
+{
+"out": "meshes/S_OuterCover_L_3_ringworld_meshes_structures_86.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/outercover_l 3.asset",
+"name": "OuterCover_L 3",
+"sha": "6e223530eb0cca0101e0e3a47ab533b09ca75e0fe6b7cb4495c692f2feaace50"
+},
+{
+"out": "meshes/S_OuterCover_L_ringworld_meshes_structures_14.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/outercover_l.asset",
+"name": "OuterCover_L",
+"sha": "066eef0c11b9d216743269ca4ddbbb228056c68cb8882654d1a142ff6e8d9167"
+},
+{
+"out": "meshes/S_OuterCover_R_1_ringworld_meshes_structures_35.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/outercover_r 1.asset",
+"name": "OuterCover_R 1",
+"sha": "f9ea869da841c4b22d172784f7f2da224ca424e0e245406bd6478ccbf20da6e5"
+},
+{
+"out": "meshes/S_OuterCover_R_2_ringworld_meshes_structures_53.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/outercover_r 2.asset",
+"name": "OuterCover_R 2",
+"sha": "fa8e8dc9bfe707e40925c2e2c9badbc8be1dda9d117ca066c9130bf158af5fc3"
+},
+{
+"out": "meshes/S_OuterCover_R_3_ringworld_meshes_structures_68.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/outercover_r 3.asset",
+"name": "OuterCover_R 3",
+"sha": "fdd5877489dde5b54e5ba1d95af997baa0b2cb9c20ba0a4a4da605820a8ad0a2"
+},
+{
+"out": "meshes/S_OuterCover_R_4_ringworld_meshes_structures_71.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/outercover_r 4.asset",
+"name": "OuterCover_R 4",
+"sha": "c4f9cc5a34c2812beca1ddb9065f41b1b4d276764fc82f77afe797b39726672f"
+},
+{
+"out": "meshes/S_OuterCover_R_5_ringworld_meshes_structures_89.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/outercover_r 5.asset",
+"name": "OuterCover_R 5",
+"sha": "f03561d4b04f607ef55e82d7e32ed178be90873f7d855ba47082e18d2287e6bb"
+},
+{
+"out": "meshes/S_OuterCover_R_ringworld_meshes_structures_17.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/outercover_r.asset",
+"name": "OuterCover_R",
+"sha": "a807526d544d7dd034c8d59822e5e25739efbe9fe7bf8829785df9a082b00d03"
+},
+{
+"out": "meshes/S_SailArm_L_1_ringworld_meshes_structures_31.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sailarm_l 1.asset",
+"name": "SailArm_L 1",
+"sha": "1954b14058938dbf04afe9c98710805d5b71fccfa68e0b5755737f670e28aa6f"
+},
+{
+"out": "meshes/S_SailArm_L_2_ringworld_meshes_structures_49.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sailarm_l 2.asset",
+"name": "SailArm_L 2",
+"sha": "975721ee6771dbe2f8471d2640a45abd3dc62f7a314d3d5f4b450d167aac6c7d"
+},
+{
+"out": "meshes/S_SailArm_L_3_ringworld_meshes_structures_67.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sailarm_l 3.asset",
+"name": "SailArm_L 3",
+"sha": "d9153451b66bfccd5ec3afee9dffc194736c54a70dfdff2327a12b098452674f"
+},
+{
+"out": "meshes/S_SailArm_L_4_ringworld_meshes_structures_85.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sailarm_l 4.asset",
+"name": "SailArm_L 4",
+"sha": "64dceefa8eeaf7c5d56b2b6ad9ba77361e91903ddd744c483122123c9e5daed9"
+},
+{
+"out": "meshes/S_SailArm_L_ringworld_meshes_structures_13.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sailarm_l.asset",
+"name": "SailArm_L",
+"sha": "b78aaf5459400c06861dadab78b88439c2fff6841485a7566eee3e1581a2dc70"
+},
+{
+"out": "meshes/S_SailArm_R_1_ringworld_meshes_structures_34.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sailarm_r 1.asset",
+"name": "SailArm_R 1",
+"sha": "e66f22cd8853c5fd4be57780fe6222c83ccbe21e82825d4e66e35c3f449bb8ab"
+},
+{
+"out": "meshes/S_SailArm_R_2_ringworld_meshes_structures_52.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sailarm_r 2.asset",
+"name": "SailArm_R 2",
+"sha": "7bee0ef8f93882d67bfc2db71ff65e1c9adb9dcd46333684daed21da3604d542"
+},
+{
+"out": "meshes/S_SailArm_R_3_ringworld_meshes_structures_70.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sailarm_r 3.asset",
+"name": "SailArm_R 3",
+"sha": "6281d8b679f69efde8aef79203be24cc0831a5ab3fe70141d24c50b139b211bb"
+},
+{
+"out": "meshes/S_SailArm_R_4_ringworld_meshes_structures_88.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sailarm_r 4.asset",
+"name": "SailArm_R 4",
+"sha": "2edc46ebf128b3ddcf23aa0d1761552bd8bf9942487a7bf2b3db6ac989e87500"
+},
+{
+"out": "meshes/S_SailArm_R_ringworld_meshes_structures_16.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sailarm_r.asset",
+"name": "SailArm_R",
+"sha": "0f2994a165535c1fe54dcd18c969082f697655e07ede323db521d8147d9c189a"
+},
+{
+"out": "meshes/S_Sail_L10_ringworld_meshes_structures_22.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_l10.asset",
+"name": "Sail_L10",
+"sha": "7c3a9a01b69b6246bc29729959f8526f85c61b363b39770b1a946a7c1202ce8e"
+},
+{
+"out": "meshes/S_Sail_L11_ringworld_meshes_structures_23.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_l11.asset",
+"name": "Sail_L11",
+"sha": "d399ddf521153398cc17a6b1de68eeaa8f6526b29a0c8f34570b1cbea1bf9d78"
+},
+{
+"out": "meshes/S_Sail_L12_ringworld_meshes_structures_24.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_l12.asset",
+"name": "Sail_L12",
+"sha": "e228594d0bf5b787aed9fae668776c4a0ff06ee91989d77471e18ff945046bc5"
+},
+{
+"out": "meshes/S_Sail_L13_ringworld_meshes_structures_37.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_l13.asset",
+"name": "Sail_L13",
+"sha": "4d050bd2be487d0e19f0612d5cdeb1292654d5f3730ae4a974a011ee28d7db2a"
+},
+{
+"out": "meshes/S_Sail_L14_ringworld_meshes_structures_38.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_l14.asset",
+"name": "Sail_L14",
+"sha": "b43b8e6870b1625a4369e2a4d7a5b89e55757387a1751a4e09819af501a2fb34"
+},
+{
+"out": "meshes/S_Sail_L15_ringworld_meshes_structures_39.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_l15.asset",
+"name": "Sail_L15",
+"sha": "5ffb39e8d4f752c0a223fb5116daa2c9303e0a94da785600ba62f6e6b4f97376"
+},
+{
+"out": "meshes/S_Sail_L16_ringworld_meshes_structures_40.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_l16.asset",
+"name": "Sail_L16",
+"sha": "b1a973ffd78fb6aa1cc63bbd52a5ea1880cd63028abe2a35dc5c24fe459fc836"
+},
+{
+"out": "meshes/S_Sail_L17_ringworld_meshes_structures_41.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_l17.asset",
+"name": "Sail_L17",
+"sha": "a641ed7987fb7435a2a21ff66db8472ade33972d0cd053ca47753f397a3d6bde"
+},
+{
+"out": "meshes/S_Sail_L18_ringworld_meshes_structures_42.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_l18.asset",
+"name": "Sail_L18",
+"sha": "970c920fc012733bebd0f34ada285f4cd1ec09ce212e79179d7cbef7e162da3b"
+},
+{
+"out": "meshes/S_Sail_L19_ringworld_meshes_structures_55.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_l19.asset",
+"name": "Sail_L19",
+"sha": "8320365e9c38971acf4fcd30147f1a16fac075970f7df9126efc4b5572176491"
+},
+{
+"out": "meshes/S_Sail_L1_ringworld_meshes_structures_1.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_l1.asset",
+"name": "Sail_L1",
+"sha": "7942ecfd0c44aba77bbc0f95e04213af661fe1a7d14f68e20dc1e3407a894211"
+},
+{
+"out": "meshes/S_Sail_L20_ringworld_meshes_structures_56.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_l20.asset",
+"name": "Sail_L20",
+"sha": "ebe61e3919101b034090b248d487f7abb5df8720c2585ae3ea1127a3ef1de50b"
+},
+{
+"out": "meshes/S_Sail_L21_ringworld_meshes_structures_57.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_l21.asset",
+"name": "Sail_L21",
+"sha": "67e23b8b29afce5b4c32ed40edec9ff60cb2b3c4428fc5697e9d2a13189ee142"
+},
+{
+"out": "meshes/S_Sail_L22_ringworld_meshes_structures_58.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_l22.asset",
+"name": "Sail_L22",
+"sha": "4076bcf100f7492a0c3666d0b7bd10e38352c65c91ce70bdf2a34c504de15be0"
+},
+{
+"out": "meshes/S_Sail_L23_ringworld_meshes_structures_59.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_l23.asset",
+"name": "Sail_L23",
+"sha": "d84851976f1bfbd5a489cc4acbebfbee686b3fe875f329895d9ed0c476fe6952"
+},
+{
+"out": "meshes/S_Sail_L24_ringworld_meshes_structures_60.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_l24.asset",
+"name": "Sail_L24",
+"sha": "678c803172ed67e927345574f79abe64a391b8c0df084ca6c6aa7811584b85e2"
+},
+{
+"out": "meshes/S_Sail_L25_ringworld_meshes_structures_73.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_l25.asset",
+"name": "Sail_L25",
+"sha": "be50edf909361e79116e26798d656beef869b390fdd1ac76faacbe4587cdd1fc"
+},
+{
+"out": "meshes/S_Sail_L26_ringworld_meshes_structures_74.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_l26.asset",
+"name": "Sail_L26",
+"sha": "a14fcd294dc188778944e49ea9c7f9025dab032ddb090737ccf070f37d52c7c1"
+},
+{
+"out": "meshes/S_Sail_L27_ringworld_meshes_structures_75.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_l27.asset",
+"name": "Sail_L27",
+"sha": "ba49abd8e598072e64f5b7c09d9e9643a4aa432fa9445d944ec17fec21a8ce15"
+},
+{
+"out": "meshes/S_Sail_L28_ringworld_meshes_structures_76.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_l28.asset",
+"name": "Sail_L28",
+"sha": "8228dbaf09f460e9752dad7b4c0d2c578ce48ff1b605e8d1603bbc4e5a3d5afd"
+},
+{
+"out": "meshes/S_Sail_L29_ringworld_meshes_structures_77.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_l29.asset",
+"name": "Sail_L29",
+"sha": "4cf56b736b39a44059387539a5720ce7bf12380b4acbe675690a65cccb29f381"
+},
+{
+"out": "meshes/S_Sail_L2_ringworld_meshes_structures_2.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_l2.asset",
+"name": "Sail_L2",
+"sha": "eee65972913b6fa082f72e052b13e9f80ff7293a853e049c5053b016545017ec"
+},
+{
+"out": "meshes/S_Sail_L30_ringworld_meshes_structures_78.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_l30.asset",
+"name": "Sail_L30",
+"sha": "c9b0b28ade1722cb97aaecde6e07708b5e1219aeda8b88c7175c54eebf35544e"
+},
+{
+"out": "meshes/S_Sail_L3_ringworld_meshes_structures_3.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_l3.asset",
+"name": "Sail_L3",
+"sha": "34c7974c83c3b4b35d9b82362dc64dbffda6a6241b058bd8ba1f19940d8b589f"
+},
+{
+"out": "meshes/S_Sail_L4_ringworld_meshes_structures_4.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_l4.asset",
+"name": "Sail_L4",
+"sha": "d7bb845d5a081bc889afcc56dfc0c19ec84cec4ab41c2c2189d579932c030e50"
+},
+{
+"out": "meshes/S_Sail_L5_ringworld_meshes_structures_5.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_l5.asset",
+"name": "Sail_L5",
+"sha": "9a4a3e351cd99b6d53fc01d657803b4ac9502ed9f8cfbc4b9c74d809d5d8719e"
+},
+{
+"out": "meshes/S_Sail_L6_ringworld_meshes_structures_6.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_l6.asset",
+"name": "Sail_L6",
+"sha": "5c83bcd383b3f701ebf17648a8147584bf30ab5bfabb0958316ec56f6359da42"
+},
+{
+"out": "meshes/S_Sail_L7_ringworld_meshes_structures_19.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_l7.asset",
+"name": "Sail_L7",
+"sha": "c920f0a27a6ad736f01b5530a65be9ae2b5dc8b25e44b7cc5dd19056967f8ef9"
+},
+{
+"out": "meshes/S_Sail_L8_ringworld_meshes_structures_20.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_l8.asset",
+"name": "Sail_L8",
+"sha": "375a6ecc83d200caa1f7b53b95b10518df80b7e104c97a1c86c1f9108d7fb1de"
+},
+{
+"out": "meshes/S_Sail_L9_ringworld_meshes_structures_21.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_l9.asset",
+"name": "Sail_L9",
+"sha": "2feda2174bd6b44dc4587381bb129423dd70fa069c6626b6ba2968a935aa37ad"
+},
+{
+"out": "meshes/S_Sail_R10_ringworld_meshes_structures_28.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_r10.asset",
+"name": "Sail_R10",
+"sha": "cc893cca2699dc009f325ec832b1c230d13f31100eb116bde290fafe0c0919fe"
+},
+{
+"out": "meshes/S_Sail_R11_ringworld_meshes_structures_29.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_r11.asset",
+"name": "Sail_R11",
+"sha": "f8bdd53d0defa1a33fb0de6906daee02e408f288f83231bf8dde22f25e0a2227"
+},
+{
+"out": "meshes/S_Sail_R12_ringworld_meshes_structures_30.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_r12.asset",
+"name": "Sail_R12",
+"sha": "5a2056712a8b46696b650b005f2d05b4ecd3959415ecef5237af0603890a6652"
+},
+{
+"out": "meshes/S_Sail_R13_ringworld_meshes_structures_43.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_r13.asset",
+"name": "Sail_R13",
+"sha": "4890e13be5668615527e0d7b3b34135de4733ab1d3ee63b9a14a3cfa1177dcf9"
+},
+{
+"out": "meshes/S_Sail_R14_ringworld_meshes_structures_44.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_r14.asset",
+"name": "Sail_R14",
+"sha": "20da7487d22fb0d57fdfd52282692ce66143f74efe0f42411f86073e9adb1115"
+},
+{
+"out": "meshes/S_Sail_R15_ringworld_meshes_structures_45.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_r15.asset",
+"name": "Sail_R15",
+"sha": "822aa09f163f94e1238178a63a548a41b2bf2ab29cd09a6d1530ad6c82544c9d"
+},
+{
+"out": "meshes/S_Sail_R16_ringworld_meshes_structures_46.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_r16.asset",
+"name": "Sail_R16",
+"sha": "cff377256d880eaabc7fe4129029ad5611803f4e05c89bbb3d733a34ad3662ea"
+},
+{
+"out": "meshes/S_Sail_R17_ringworld_meshes_structures_47.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_r17.asset",
+"name": "Sail_R17",
+"sha": "693040d92147da39c7b3c390e7619f2526a711fcdd3a5eebc4c6f1e3c7f81995"
+},
+{
+"out": "meshes/S_Sail_R18_ringworld_meshes_structures_48.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_r18.asset",
+"name": "Sail_R18",
+"sha": "0c78d5c55584faf6d7237a771293759bb2bc19ce7e730ad51a08bcf356a2f87b"
+},
+{
+"out": "meshes/S_Sail_R19_ringworld_meshes_structures_61.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_r19.asset",
+"name": "Sail_R19",
+"sha": "37e8fa274788567b1e143bb3402fb347175840269c5bfab94d3328caf2f02d62"
+},
+{
+"out": "meshes/S_Sail_R1_ringworld_meshes_structures_7.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_r1.asset",
+"name": "Sail_R1",
+"sha": "69155b5fabc57176dc7ab5b58f93bd2ff72f8a7acb99113134ae8b4b352aba2a"
+},
+{
+"out": "meshes/S_Sail_R20_ringworld_meshes_structures_62.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_r20.asset",
+"name": "Sail_R20",
+"sha": "69ba35129f356896a8da04b9bb6464da6a0308483d70d815f56f1038c0b2a1ed"
+},
+{
+"out": "meshes/S_Sail_R21_ringworld_meshes_structures_63.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_r21.asset",
+"name": "Sail_R21",
+"sha": "c59346455e474433255c6c8e92e85f6d3387c0f7180132dfa8697162ecbf4352"
+},
+{
+"out": "meshes/S_Sail_R22_ringworld_meshes_structures_64.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_r22.asset",
+"name": "Sail_R22",
+"sha": "0dd68ccd079e0f9cd19dcfc1b4da8054bc5c1f01a5ebd839dc8c20fba22c127f"
+},
+{
+"out": "meshes/S_Sail_R23_ringworld_meshes_structures_65.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_r23.asset",
+"name": "Sail_R23",
+"sha": "312613397a947e6f13eca4efe2291a7162acbea50ee0788fe2cc6fc559985be3"
+},
+{
+"out": "meshes/S_Sail_R24_ringworld_meshes_structures_66.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_r24.asset",
+"name": "Sail_R24",
+"sha": "2dcd36331eec6700d256f36d4d82bdbcabc5dab4731cc6353d1333158ef4112d"
+},
+{
+"out": "meshes/S_Sail_R25_ringworld_meshes_structures_79.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_r25.asset",
+"name": "Sail_R25",
+"sha": "60e58f305394669e81405c48e635a2418c57a540c945ba2c1131c3e25a27edae"
+},
+{
+"out": "meshes/S_Sail_R26_ringworld_meshes_structures_80.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_r26.asset",
+"name": "Sail_R26",
+"sha": "a9baf201a31cecadda176de452e5a29258941b3e4b59833f468d32943ee7194b"
+},
+{
+"out": "meshes/S_Sail_R27_ringworld_meshes_structures_81.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_r27.asset",
+"name": "Sail_R27",
+"sha": "dc03047374cecaa2f26f2bc6c279ab5b3bda843c7f6f9a0f4ed297cdc55279e9"
+},
+{
+"out": "meshes/S_Sail_R28_ringworld_meshes_structures_82.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_r28.asset",
+"name": "Sail_R28",
+"sha": "d7cc98fa508da2daad4f2bedd66f0201d51e50b4ce4751e0e1bae4822326d4df"
+},
+{
+"out": "meshes/S_Sail_R29_ringworld_meshes_structures_83.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_r29.asset",
+"name": "Sail_R29",
+"sha": "b13d86605446ca0d95a0673c22845bfa153c347fbdc16da66a72f8525d894970"
+},
+{
+"out": "meshes/S_Sail_R2_ringworld_meshes_structures_8.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_r2.asset",
+"name": "Sail_R2",
+"sha": "28d5e8aeb55a8c7673e1e3a32c75d22bc7f44ab6612f34737ee27a26ac1abefc"
+},
+{
+"out": "meshes/S_Sail_R30_ringworld_meshes_structures_84.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_r30.asset",
+"name": "Sail_R30",
+"sha": "a7032be1eb7720dcbd4ad979c57d9ff9fbd74f9380345fa01b11d3b518baa929"
+},
+{
+"out": "meshes/S_Sail_R3_ringworld_meshes_structures_9.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_r3.asset",
+"name": "Sail_R3",
+"sha": "f2c95ce803b6388f7a02d80c12a45c24eb6f5b8e297ff1ee0aba4c603e08b2f3"
+},
+{
+"out": "meshes/S_Sail_R4_ringworld_meshes_structures_10.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_r4.asset",
+"name": "Sail_R4",
+"sha": "6c5477ea4813b80fd8a760bf431608e12ca9de0c14a8fe9280b199bd9e60f8cf"
+},
+{
+"out": "meshes/S_Sail_R5_ringworld_meshes_structures_11.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_r5.asset",
+"name": "Sail_R5",
+"sha": "fc28f02fb6683c8757a398325974fdbcb03da071463e7e93667ab8dbf08bd024"
+},
+{
+"out": "meshes/S_Sail_R6_ringworld_meshes_structures_12.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_r6.asset",
+"name": "Sail_R6",
+"sha": "424c3f30f7f16d8f7d5a7cb871736cb3574fdcdb062d2bf54fcabd8cf1e63ec1"
+},
+{
+"out": "meshes/S_Sail_R7_ringworld_meshes_structures_25.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_r7.asset",
+"name": "Sail_R7",
+"sha": "8c70b56edfd553034426e217e4b47c3a2eda077d486029412e901a66cfdd8dee"
+},
+{
+"out": "meshes/S_Sail_R8_ringworld_meshes_structures_26.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_r8.asset",
+"name": "Sail_R8",
+"sha": "fc387e4702a0b34017743733eaa4971d5ff3fb0b8b640399de37d62e26a298d7"
+},
+{
+"out": "meshes/S_Sail_R9_ringworld_meshes_structures_27.npz",
+"kind": "mesh",
+"bundle": "ringworld/meshes/structures",
+"container": "assets/scenes/ringworld/streamingmeshes_structures/sail_r9.asset",
+"name": "Sail_R9",
+"sha": "31253392d6d847c348aa793b36d6b4cc2a25a3a02734bd0df4e5d9fbcbbe0357"
+},
+{
+"out": "meshes/SandColumn_Exterior_0_5381.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5381,
+"name": "SandColumn_Exterior",
+"sha": "094c4b4d8efcd91d345813ccf2dc0d7aefd8f72531ddb31b518115b335a5bace"
+},
+{
+"out": "meshes/ShadowCaster_Hatch_2_5829.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5829,
+"name": "ShadowCaster_Hatch",
+"sha": "0fd406e9128b69aa4b21ad4e0d611562ceea87633e5135c525db364ceed6a154"
+},
+{
+"out": "meshes/ShadowCaster_SignalDish_2_5809.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5809,
+"name": "ShadowCaster_SignalDish",
+"sha": "e2b6815cd4324532075c5ad363626f578db06a05e10846050627cf0e4ac0e33b"
+},
+{
+"out": "meshes/SignalDish_2_5723.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5723,
+"name": "SignalDish",
+"sha": "9666d3fde979cae935a1ecafeb57c9785e3923a0a7d5325f42fa5e6a076e4498"
+},
+{
+"out": "meshes/SignalDish_Collision_2_5722.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5722,
+"name": "SignalDish_Collision",
+"sha": "6ab2ca0e50b6b0f02cf23af89d527a4106bcc38428817cf01275c44e29208c9d"
+},
+{
+"out": "meshes/SouthPole_Proxy_0_4210.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4210,
+"name": "SouthPole_Proxy",
+"sha": "d1c891a08a353b53c91a9b74ab765d6f35ec64f82e3b97ef73f8b1c05930c577"
+},
+{
+"out": "meshes/SouthPole_Structures_Proxy_0_4413.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4413,
+"name": "SouthPole_Structures_Proxy",
+"sha": "e6f1f524dafc230d6489b799f0b4761e9ac757a0d60de27b3b502331d21817b4"
+},
+{
+"out": "meshes/Sphere_3_10207.npz",
+"kind": "mesh",
+"file": "Resources/unity default resources",
+"pid": 10207,
+"name": "Sphere",
+"sha": "e7ba3e3c17924a8cb1ddfad90b36100fa538a5b97bb29e60a6fb993e80541db2"
+},
+{
+"out": "meshes/Structure_NOM_SS_Proxy_2_4024.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4024,
+"name": "Structure_NOM_SS_Proxy",
+"sha": "ec7d33bb46f8f522dd16b734bcd46936bb360ebdd9c35ce71dd522f3c77b32ec"
+},
+{
+"out": "meshes/Structure_NOM_WhiteHoleStation_Proxy_2_4101.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4101,
+"name": "Structure_NOM_WhiteHoleStation_Proxy",
+"sha": "56e495b589a7df4b5a0edc485e2a89ddb488b27722f53b2df497d650d4234f47"
+},
+{
+"out": "meshes/Structure_QTower_Proxy_0_4107.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4107,
+"name": "Structure_QTower_Proxy",
+"sha": "b5743c50087136cbb32133ad062fb4d5619c4046e74823d1b11c88afe9bf78b5"
+},
+{
+"out": "meshes/Supernova_LightShaft1_0_4054.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4054,
+"name": "Supernova_LightShaft1",
+"sha": "6b2271d74e4fb8da59e99d92637c487ca13120a8d941f80895c8779e34709115"
+},
+{
+"out": "meshes/Supernova_LightShaft2_0_4313.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4313,
+"name": "Supernova_LightShaft2",
+"sha": "defb2d78aae5290a1f0ca899ba7efb679f42f3bbf20b37d62c7beaa4bd9e5b41"
+},
+{
+"out": "meshes/Supernova_LightShaft3_0_4479.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4479,
+"name": "Supernova_LightShaft3",
+"sha": "8643c65f7acc860cf05e64d3aa9fd0c95cd93a2a5011d4db0aa9d2112ca076b9"
+},
+{
+"out": "meshes/Supernova_LightShaft4_0_4625.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4625,
+"name": "Supernova_LightShaft4",
+"sha": "7b7f34a1c3d020ce8517b0c2c0be18d90ad205c67e2fcf8a6ef72d23b6f90617"
+},
+{
+"out": "meshes/Supernova_LightShaft5_0_4732.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4732,
+"name": "Supernova_LightShaft5",
+"sha": "03dbb6e5172b4fb1905373b8761aa4c91d3fc40078bb46899cf6c30e60bcac7c"
+},
+{
+"out": "meshes/Supernova_LightShaft6_0_4822.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4822,
+"name": "Supernova_LightShaft6",
+"sha": "c12e17f1e299f5c9f547294a68b10b8cfcc54aacf1d607dfc70503f55e204cd4"
+},
+{
+"out": "meshes/Supplies_Exterior_2_5797.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5797,
+"name": "Supplies_Exterior",
+"sha": "e0bf78771453caa5b1248aeace6f67c6d5697074ce5f2d0bf9d6358eafd62e85"
+},
+{
+"out": "meshes/TH_Alpine_Proxy_0_4100.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4100,
+"name": "TH_Alpine_Proxy",
+"sha": "39ddc0f421ba04dbeadfc6e201bc6e367820affac4f6a5780b29c653d82f7f88"
+},
+{
+"out": "meshes/TH_Proxy_Structure_0_4016.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4016,
+"name": "TH_Proxy_Structure",
+"sha": "70b437971950a9e46168018b85d34693e2e31617231ee4f98f8e77946209643a"
+},
+{
+"out": "meshes/TH_Proxy_Terrain_0_4560.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4560,
+"name": "TH_Proxy_Terrain",
+"sha": "6b6ad5a021c293ff9e9a5ab532a888ea50784cc618e9a0d923f65a13afbb7456"
+},
+{
+"out": "meshes/Terrain_THM_Proxy_Structures_0_3956.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 3956,
+"name": "Terrain_THM_Proxy_Structures",
+"sha": "b9fcd3306211016f862838d7d5a7de03e3c820eaf842696b60545d144b6e35bf"
+},
+{
+"out": "meshes/Terrain_WH_StationIce_Proxy_2_4165.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4165,
+"name": "Terrain_WH_StationIce_Proxy",
+"sha": "72bd29e5a608e91975521565296da27292ef30cdebd3016abfcf7ea9915ea1f8"
+},
+{
+"out": "meshes/TopBackTank_2_5784.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5784,
+"name": "TopBackTank",
+"sha": "a7dc4147561235ff54fed24d84c2f72f8e42023d767c8e8031486a8e0cdfd267"
+},
+{
+"out": "meshes/TopLantern_2_5779.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5779,
+"name": "TopLantern",
+"sha": "5e7e164b684876371d38aff220eba104753d8d95cd117aca4d46f8be78a7f2c5"
+},
+{
+"out": "meshes/Tower_Body_0_4059.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4059,
+"name": "Tower_Body",
+"sha": "07d6dc8b1c1b34e9d645729a51fa6b43a26371fc02add5618c42518337bdb32c"
+},
+{
+"out": "meshes/invertedSphere_0_4079.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4079,
+"name": "invertedSphere",
+"sha": "e3de448dbd808e88900964bafec1d0dfba4b689a6fd570f285eb01712402d772"
+},
+{
+"out": "meshes/invertedSphere_2_4079.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4079,
+"name": "invertedSphere",
+"sha": "e3de448dbd808e88900964bafec1d0dfba4b689a6fd570f285eb01712402d772"
+},
+{
+"out": "meshes/probe_2_4041.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4041,
+"name": "probe",
+"sha": "a067bc58f56965d952634d8604ef2b009e4ebfc8089d68b90559d429a686e329"
+},
+{
+"out": "meshes/proxy_BH_OPC_body_0_4099.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4099,
+"name": "proxy_BH_OPC_body",
+"sha": "73335d027f9b465ada1ee168211f5795277e9805e1818fdc377aaded4bb4cd66"
+},
+{
+"out": "meshes/proxy_bh_northpole_iceperimeter_0_4147.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4147,
+"name": "proxy_bh_northpole_iceperimeter",
+"sha": "fbe95a34b5933ac6380c3947871009d3fa0ef2eef7dac825972f5e027f27b30d"
+},
+{
+"out": "meshes/proxy_northpole_centermountain_0_4433.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4433,
+"name": "proxy_northpole_centermountain",
+"sha": "b8834034a18b4212221b5efd06e8379533ed1e2bda29fff6bc9768af6af88664"
+},
+{
+"out": "meshes/proxy_northpole_icefloes_0_4574.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4574,
+"name": "proxy_northpole_icefloes",
+"sha": "5fb1f6558befe6c6d0dba0c6db2449f31050f335ac747686a42761a0930028a9"
+},
+{
+"out": "meshes/proxy_northpole_surfacesnow_0_3924.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 3924,
+"name": "proxy_northpole_surfacesnow",
+"sha": "6b2a9c15e9e096ddacaadcc7bd08efdccee26a32d2e4dd4af3a03aeebb1c5888"
+},
+{
+"out": "meshes/sandSphere_0_5149.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5149,
+"name": "sandSphere",
+"sha": "f0bafb638fca11d254c64d88d82f7e4e4fdc650971b6f066be83934f9239e34b"
+},
+{
+"out": "extra/sun/meshes/GeodesicSphere12k_2_4153.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4153,
+"name": "GeodesicSphere12k",
+"sha": "9865aebef3a8641740d082f767a7f0c9fa8c3d3f64d371f81d296356e71b3750"
+},
+{
+"out": "extra/sun/meshes/GeodesicSphere_2_3952.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 3952,
+"name": "GeodesicSphere",
+"sha": "4c31750f0373578a53d8dab70cc87f8da0a94ea68a5168f33b8aa66bbdcb8b72"
+},
+{
+"out": "extra/sun/meshes/Shocklayer_TH_2_4627.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4627,
+"name": "Shocklayer_TH",
+"sha": "d5f541688f41f248f83fdd3b17bb28c08fe47d248942a2ac0a89902b46540f33"
+},
+{
+"out": "extra/sun/meshes/SolarFlareDome_0_4533.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4533,
+"name": "SolarFlareDome",
+"sha": "1b045d4ae042a71dcfecb26ebc1cb2e915c58a88e2950e04d6e849dd59d077f0"
+},
+{
+"out": "extra/sun/meshes/SolarFlareLoop_0_4767.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4767,
+"name": "SolarFlareLoop",
+"sha": "2d3d70c0b3296368e897df11d78b5547e85a14187794d5ac59c7d45458cb775b"
+},
+{
+"out": "extra/sun/meshes/SolarFlareStreamer_0_5027.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5027,
+"name": "SolarFlareStreamer",
+"sha": "8fef90bffaecbc065d28a37d8f821efc354777254ed9da5bd3be85003c1bf732"
+},
+{
+"out": "extra/sun/meshes/Sphere_4_10207.npz",
+"kind": "mesh",
+"file": "Resources/unity default resources",
+"pid": 10207,
+"name": "Sphere",
+"sha": "e7ba3e3c17924a8cb1ddfad90b36100fa538a5b97bb29e60a6fb993e80541db2"
+},
+{
+"out": "extra/sun/meshes/Supernova_LightShaft1_2_4054.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4054,
+"name": "Supernova_LightShaft1",
+"sha": "6b2271d74e4fb8da59e99d92637c487ca13120a8d941f80895c8779e34709115"
+},
+{
+"out": "extra/sun/meshes/Supernova_LightShaft2_2_4313.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4313,
+"name": "Supernova_LightShaft2",
+"sha": "defb2d78aae5290a1f0ca899ba7efb679f42f3bbf20b37d62c7beaa4bd9e5b41"
+},
+{
+"out": "extra/sun/meshes/Supernova_LightShaft3_2_4479.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4479,
+"name": "Supernova_LightShaft3",
+"sha": "8643c65f7acc860cf05e64d3aa9fd0c95cd93a2a5011d4db0aa9d2112ca076b9"
+},
+{
+"out": "extra/sun/meshes/Supernova_LightShaft4_2_4625.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4625,
+"name": "Supernova_LightShaft4",
+"sha": "7b7f34a1c3d020ce8517b0c2c0be18d90ad205c67e2fcf8a6ef72d23b6f90617"
+},
+{
+"out": "extra/sun/meshes/Supernova_LightShaft5_2_4732.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4732,
+"name": "Supernova_LightShaft5",
+"sha": "03dbb6e5172b4fb1905373b8761aa4c91d3fc40078bb46899cf6c30e60bcac7c"
+},
+{
+"out": "extra/sun/meshes/Supernova_LightShaft6_2_4822.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 4822,
+"name": "Supernova_LightShaft6",
+"sha": "c12e17f1e299f5c9f547294a68b10b8cfcc54aacf1d607dfc70503f55e204cd4"
+},
+{
+"out": "extra/sun/meshes/sandSphere_2_5149.npz",
+"kind": "mesh",
+"file": "sharedassets1.assets",
+"pid": 5149,
+"name": "sandSphere",
+"sha": "f0bafb638fca11d254c64d88d82f7e4e4fdc650971b6f066be83934f9239e34b"
+},
+{
+"out": "textures/Black_d_833.png",
+"kind": "tex",
+"file": "resources.assets",
+"pid": 833,
+"name": "Black_d",
+"sha": "67a7ddfff2e3779a21e456c8a9f54ebcf2cf15598785ef22bcd074b660ac9dc6"
+},
+{
+"out": "textures/Clouds_GD_TopCap_d_2579.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2579,
+"name": "Clouds_GD_TopCap_d",
+"sha": "293db7d3d5141adf76611edb47b9e3a67b402ab8ecad2e4ec1073852ac17f49f"
+},
+{
+"out": "textures/Clouds_GD_TopCap_n_2017.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2017,
+"name": "Clouds_GD_TopCap_n",
+"sha": "dc294b84bbd754701e862eef1c1ed36e6ccc14919070c51aed7681caf7e5e844"
+},
+{
+"out": "textures/Clouds_GD_TopOverlay_h_1816.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1816,
+"name": "Clouds_GD_TopOverlay_h",
+"sha": "f3d425ede4ae2b30aba17a500718df6ad7802e00f9f1649932cac5faf726c700"
+},
+{
+"out": "textures/Clouds_GD_Top_d_2535.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2535,
+"name": "Clouds_GD_Top_d",
+"sha": "1e6f54cdc8ec287e6a9dc4189b35e346273bacc671109deea945b5ba4fc5200a"
+},
+{
+"out": "textures/Clouds_GD_Top_h_2930.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2930,
+"name": "Clouds_GD_Top_h",
+"sha": "58fe7939687a0a05c3b9d8c80a5210f41b1f52bc3313372b5ad013bc3332cf2a"
+},
+{
+"out": "textures/Clouds_GD_Top_ramp_1846.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1846,
+"name": "Clouds_GD_Top_ramp",
+"sha": "e9ab26d3a8615d326793746693661b14e2e50e0ba6cd64417dc348beb42db54d"
+},
+{
+"out": "textures/Clouds_QM_TopCap_d_2556.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2556,
+"name": "Clouds_QM_TopCap_d",
+"sha": "5e55c4b5f8c08e767d99f3a5d187a84cc41e9a8c96f2bbc17d31e6b8e473dc2d"
+},
+{
+"out": "textures/Clouds_QM_TopCap_n_3030.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3030,
+"name": "Clouds_QM_TopCap_n",
+"sha": "dc294b84bbd754701e862eef1c1ed36e6ccc14919070c51aed7681caf7e5e844"
+},
+{
+"out": "textures/Clouds_QM_TopOverlay_h_1634.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1634,
+"name": "Clouds_QM_TopOverlay_h",
+"sha": "ccc9fdd44b0446221b0927d4064e5e49f0bd767d2102fc1922d39db45ac29ebc"
+},
+{
+"out": "textures/Clouds_QM_Top_d_2304.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2304,
+"name": "Clouds_QM_Top_d",
+"sha": "33a5e2e54e2b57cacc270b7ec6693c1174285f6ed981cee7c3ac829d9cb4533c"
+},
+{
+"out": "textures/Clouds_QM_Top_h_3094.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3094,
+"name": "Clouds_QM_Top_h",
+"sha": "2c074ce17984216f4b6e04fab6102f12f09fb83a4e4b935742cb3befc4d45684"
+},
+{
+"out": "textures/Clouds_QM_Top_ramp_2519.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2519,
+"name": "Clouds_QM_Top_ramp",
+"sha": "7c6296510bb210882b8a88c76ffd8cb6dba8b4b129213b5989c0a53bbe6db365"
+},
+{
+"out": "textures/DB_Proxy_mat_AO_2273.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2273,
+"name": "DB_Proxy_mat_AO",
+"sha": "45aa4bb2a3d2bda33be2e1046ed144aae5dc5f0fb0b0bf27903c5b7994a7db34"
+},
+{
+"out": "textures/DB_Proxy_mat_E_2327.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2327,
+"name": "DB_Proxy_mat_E",
+"sha": "8e0fcdeb26f323b102f7e24a36d9dd5cb47d26585f793b13134165ed65fabd5a"
+},
+{
+"out": "textures/DB_Proxy_mat_d_2808.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2808,
+"name": "DB_Proxy_mat_d",
+"sha": "103b5b9e2fd2deaf5c30a85f692621f0f8d5c70415b673f0beb30834a1c81c76"
+},
+{
+"out": "textures/DB_Proxy_mat_n_1884.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1884,
+"name": "DB_Proxy_mat_n",
+"sha": "c8f0862b4900ad20701bdb365543ffe50331c262e2eda11321858a36516f2442"
+},
+{
+"out": "textures/DB_Proxy_mat_s_2287.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2287,
+"name": "DB_Proxy_mat_s",
+"sha": "01dcd88278b131ee693d5d16597d2b1b4150cadc96ad26c6b23e976fa33c1dd8"
+},
+{
+"out": "textures/Effects_CO_DustTail_d_1677.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1677,
+"name": "Effects_CO_DustTail_d",
+"sha": "7560fe3796026e7ca0b5b38d80fad875e35b6560c47288dd58ec59f32b1875e8"
+},
+{
+"out": "textures/Effects_CO_GasTail_d_3044.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3044,
+"name": "Effects_CO_GasTail_d",
+"sha": "3efec4936bf06adb4a51ee1c2125223e7e70e234d1c2159e19e158ce418761e1"
+},
+{
+"out": "textures/Effects_CO_TailMask_d_2032.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2032,
+"name": "Effects_CO_TailMask_d",
+"sha": "398b5e5712df40cf5bc32837f028808213f9dad095cee8013189999d1e8010db"
+},
+{
+"out": "textures/Effects_DB_VolumetricFog_LOD_2463.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2463,
+"name": "Effects_DB_VolumetricFog_LOD",
+"sha": "7011c3cdcf05f02ea04957ad4cbca0fa6bf69711209b4dcd5a7380e45997fd82"
+},
+{
+"out": "textures/Effects_HEA_ThrusterFlames_d_2000.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2000,
+"name": "Effects_HEA_ThrusterFlames_d",
+"sha": "5976b35ad6384ae2683e9cf4fd779ff03aad14f748e72fba888e1b51dce51cd3"
+},
+{
+"out": "textures/Effects_HEA_ThrusterMask_d_1842.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1842,
+"name": "Effects_HEA_ThrusterMask_d",
+"sha": "9c4f69a3ec5495509c01d232180314ba1cd78d0d1b3ce1113535d19ec9689895"
+},
+{
+"out": "textures/Effects_HGT_SandGrainAlpha_d_1893.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1893,
+"name": "Effects_HGT_SandGrainAlpha_d",
+"sha": "7bcdbc7a1765d7330195893b54f6a86582e9220b99edaa9f7473fbfc3510cfb4"
+},
+{
+"out": "textures/Effects_IP_GlowingGlass_n_2404.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2404,
+"name": "Effects_IP_GlowingGlass_n",
+"sha": "e9ffc8bf24494f30343db855b8225e14b31c7cce59d36eade00ece937f143561"
+},
+{
+"out": "textures/Effects_IP_GlowingGlass_s_2902.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2902,
+"name": "Effects_IP_GlowingGlass_s",
+"sha": "1f02992a5c63a9a394d4fafa0cc856604657b14c2e66b00439ec448a567cbfd1"
+},
+{
+"out": "textures/Effects_SUN_Shockwave_d_3352.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3352,
+"name": "Effects_SUN_Shockwave_d",
+"sha": "7a2e63ee941d07cf639ba2f9488b3a8fd2e10d2920c8e4837c289bf5ae3964cd"
+},
+{
+"out": "textures/Effects_Smoke_d_100.png",
+"kind": "tex",
+"file": "resources.assets",
+"pid": 100,
+"name": "Effects_Smoke_d",
+"sha": "24be34a65938fa7603b92b6630e712d31956882b690c57e13f47da2fbeae1704"
+},
+{
+"out": "textures/Effects_Smoke_n_887.png",
+"kind": "tex",
+"file": "resources.assets",
+"pid": 887,
+"name": "Effects_Smoke_n",
+"sha": "899c35b277952c377b0259edea69e5c6d3a92699f02428601de6f5e1613a976c"
+},
+{
+"out": "textures/FogColorRamp_BH_2224.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2224,
+"name": "FogColorRamp_BH",
+"sha": "c73589dfeb751eec7fa6ea3a8e4df9129d8d3ec52aea504f7a399a0643e1654a"
+},
+{
+"out": "textures/FogColorRamp_GD_1526.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1526,
+"name": "FogColorRamp_GD",
+"sha": "57033a4044d1e3ef7140d95400d67dd06d0ade1444568435c20faac17a29ce09"
+},
+{
+"out": "textures/FogColorRamp_HGTA_1896.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1896,
+"name": "FogColorRamp_HGTA",
+"sha": "42f0567f0d44cb03ada33bad09e21f2cfa465d77a935d83c1e6e055b1380e03d"
+},
+{
+"out": "textures/FogColorRamp_HGTB_2051.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2051,
+"name": "FogColorRamp_HGTB",
+"sha": "42f0567f0d44cb03ada33bad09e21f2cfa465d77a935d83c1e6e055b1380e03d"
+},
+{
+"out": "textures/FogColorRamp_QM_2282.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2282,
+"name": "FogColorRamp_QM",
+"sha": "6b2b9e854732840067b9e478c3ac2a92942e0ccc46c95a810350575ff5ec48ed"
+},
+{
+"out": "textures/FogColorRamp_TH_2396.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2396,
+"name": "FogColorRamp_TH",
+"sha": "769e71249c50c3b8681e97a2eabbeb0e52ab025c936583a6cf314824ac64d2f1"
+},
+{
+"out": "textures/Grain_n_1691.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1691,
+"name": "Grain_n",
+"sha": "1ab069a320887181be8293b01a4b8c16978e9abf607cc4fe7be748f0ea7f9fa7"
+},
+{
+"out": "textures/LOD_Clouds_EYE_Outside_ramp_2919.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2919,
+"name": "LOD_Clouds_EYE_Outside_ramp",
+"sha": "adbc44fc58c2b9932e491b91185e845816c6bab3dee359cccc3bcdc34b14f529"
+},
+{
+"out": "textures/LOD_Effects_VM_Meteor_h_3330.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3330,
+"name": "LOD_Effects_VM_Meteor_h",
+"sha": "b8cb033a70f7434421f2aaed0f6c656cdf7121b6f57aed30a346634fc471a7f9"
+},
+{
+"out": "textures/LOD_Effects_VM_Meteor_n_2999.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2999,
+"name": "LOD_Effects_VM_Meteor_n",
+"sha": "c21fa4bef9b4bda8033503ffd50a6ea0c1b6f46689b179efd33f356b550dc74d"
+},
+{
+"out": "textures/LOD_Exterior_IP_StationSails_Curvature_1864.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1864,
+"name": "LOD_Exterior_IP_StationSails_Curvature",
+"sha": "6cbeb5af78147eedd13e19590f6a9e9ce26724c7282af804927815ecd45ad0de"
+},
+{
+"out": "textures/LOD_Structure_IP_Iron_DarkPaint_New_ao_2144.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2144,
+"name": "LOD_Structure_IP_Iron_DarkPaint_New_ao",
+"sha": "513dd39253d27cc0196a1f2ba7bb471a14af62c248f411e9838346323a476efc"
+},
+{
+"out": "textures/LOD_Structure_IP_Iron_DarkPaint_New_d_1912.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1912,
+"name": "LOD_Structure_IP_Iron_DarkPaint_New_d",
+"sha": "96737322a415f3184f7d1c751e0c9fbb5ca53c19a7e3a1297d2ed2fc1a899856"
+},
+{
+"out": "textures/LOD_Structure_IP_Iron_DarkPaint_New_n_1838.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1838,
+"name": "LOD_Structure_IP_Iron_DarkPaint_New_n",
+"sha": "ffe2503fe60dd801dc5794fedb69b2df636661e4a8cf66616bb5aa9b2fd65a54"
+},
+{
+"out": "textures/LOD_Structure_IP_Iron_DarkPaint_New_s_1577.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1577,
+"name": "LOD_Structure_IP_Iron_DarkPaint_New_s",
+"sha": "7b0e222ab0c71401322ab46ffd4cc3ffe134a8a52c067418b3d975b5624dc0a7"
+},
+{
+"out": "textures/LOD_Structure_IP_Iron_LightPaint_New_ao_2153.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2153,
+"name": "LOD_Structure_IP_Iron_LightPaint_New_ao",
+"sha": "01f61f51a509a68fa87a2101ff115e83276e4853ec976653ee04b92d2e410456"
+},
+{
+"out": "textures/LOD_Structure_IP_Iron_LightPaint_New_d_2954.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2954,
+"name": "LOD_Structure_IP_Iron_LightPaint_New_d",
+"sha": "cc61dc08f46fb81c9bf7c7c32419fef384153b9adb57de3d0c0c7f62fc665d7f"
+},
+{
+"out": "textures/LOD_Structure_IP_Iron_LightPaint_New_s_1621.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1621,
+"name": "LOD_Structure_IP_Iron_LightPaint_New_s",
+"sha": "d30f723d1a00d937fc9e5ae8408e57f1a6562fe2e3c0bf1f98573f2fdc181afa"
+},
+{
+"out": "textures/LOD_Structure_IP_Iron_ao_3312.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3312,
+"name": "LOD_Structure_IP_Iron_ao",
+"sha": "0a2acfa18acc5131c85383b3a1bc46a33db46e9e04fcba9ff367deb0580bfb62"
+},
+{
+"out": "textures/LOD_Structure_IP_Iron_d_3093.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3093,
+"name": "LOD_Structure_IP_Iron_d",
+"sha": "bea0761a1a271023d03ddd9520da851b6fda26b10708ec995dcb058996975951"
+},
+{
+"out": "textures/LOD_Structure_IP_Iron_n_3049.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3049,
+"name": "LOD_Structure_IP_Iron_n",
+"sha": "88cbcf6f23dd65e8824ed55ec2c3eff20002e1c7076db02e45c83280a10fbfa1"
+},
+{
+"out": "textures/LOD_Structure_IP_Iron_s_2280.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2280,
+"name": "LOD_Structure_IP_Iron_s",
+"sha": "1a9302ab894cc8d7993f69a60996a42aa9c41ffa256cb20aa7c81b723ce0ce64"
+},
+{
+"out": "textures/LOD_Structure_IP_metalHammered_n_1678.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1678,
+"name": "LOD_Structure_IP_metalHammered_n",
+"sha": "c77b1fa40b4f43f20d575edd538c7ee98ef398daf4286215f01adff7b4cebeeb"
+},
+{
+"out": "textures/LOD_TH_Proxy_d_1883.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1883,
+"name": "LOD_TH_Proxy_d",
+"sha": "04d7ff828dfd5ad9c09c1513da0d776481d195d55f77f9bd7fe03d92c4fe751d"
+},
+{
+"out": "textures/LOD_TH_Proxy_n_2317.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2317,
+"name": "LOD_TH_Proxy_n",
+"sha": "a1ac21d77c2d42bb904361bd234600d0f290bc43b75537fd3eb12c4b8d573d6f"
+},
+{
+"out": "textures/LOD_Terrain_BH_CraterCliffsDetail_n_2297.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2297,
+"name": "LOD_Terrain_BH_CraterCliffsDetail_n",
+"sha": "b4efe01e10524fbfbc04ab09e9e384ba8ef452a06d893c56497d4850f1c27edb"
+},
+{
+"out": "textures/LOD_Terrain_BH_Faceted_n_3095.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3095,
+"name": "LOD_Terrain_BH_Faceted_n",
+"sha": "bf065145c461ca3a06c4e926f651d409a51fc681b79e4daa23a90fb99ed9c95e"
+},
+{
+"out": "textures/LOD_Terrain_BH_Ice_v2_d_3140.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3140,
+"name": "LOD_Terrain_BH_Ice_v2_d",
+"sha": "ee698eae7fe78f4b3eb97e19fb83590b38ac244d9d1fef7c48d7d82a37c5f53f"
+},
+{
+"out": "textures/LOD_Terrain_BH_Ice_v2_n_2177.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2177,
+"name": "LOD_Terrain_BH_Ice_v2_n",
+"sha": "7a87959f79eb6b2b9f9326763e8b2e38354d5bfbb34782c63170e6062c67f7f9"
+},
+{
+"out": "textures/LOD_Terrain_BH_Ice_v2_s_2467.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2467,
+"name": "LOD_Terrain_BH_Ice_v2_s",
+"sha": "fd6f28638e31647f6780231c89de12e602b316fe77e904fdf04ba3350cd13bad"
+},
+{
+"out": "textures/LOD_Terrain_BH_RockSide_d_2062.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2062,
+"name": "LOD_Terrain_BH_RockSide_d",
+"sha": "2b6f7ca24798dbb76a86f37bd2ecee6853927e672ffc236e53fbca7b52642060"
+},
+{
+"out": "textures/LOD_Terrain_BH_RockTop2_n_1736.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1736,
+"name": "LOD_Terrain_BH_RockTop2_n",
+"sha": "2af9e5d42e5a1847d00c5f20cfb8d190fe037cf01cee3ec492bb73294384a3a5"
+},
+{
+"out": "textures/LOD_Terrain_BH_RockTop_d_1546.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1546,
+"name": "LOD_Terrain_BH_RockTop_d",
+"sha": "a869edbeb7b0752adf15d6bb06093abe2e63843b62bce2a8a5ed3fb3149de7a7"
+},
+{
+"out": "textures/LOD_Terrain_BH_RockTop_n_2661.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2661,
+"name": "LOD_Terrain_BH_RockTop_n",
+"sha": "49492191f36ad5a26ea9f8d0ce7a8e16a19c0f0c4703110f824a65704502a72f"
+},
+{
+"out": "textures/LOD_Terrain_BH_Snow_d_2866.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2866,
+"name": "LOD_Terrain_BH_Snow_d",
+"sha": "439bf88175799c1feccd3a89d43f20f931ee9d3bf87e0c333b366836a7c58289"
+},
+{
+"out": "textures/LOD_Terrain_BH_Snow_n_3083.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3083,
+"name": "LOD_Terrain_BH_Snow_n",
+"sha": "889d3b2829230b551d68dbcaf829487b32f2ae91fd030607c61e0ebcea074187"
+},
+{
+"out": "textures/LOD_Terrain_BH_Snow_s_1974.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1974,
+"name": "LOD_Terrain_BH_Snow_s",
+"sha": "a0fdaef127f048d5b17433187fa2f5241d050559e2376912e4dc4e732c82d41d"
+},
+{
+"out": "textures/LOD_Terrain_EYE_Default_Scalloped_n_1988.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1988,
+"name": "LOD_Terrain_EYE_Default_Scalloped_n",
+"sha": "2708fc5b4b725afce4153d2847c4b55325110b0532b9bd4844693a21489c8191"
+},
+{
+"out": "textures/LOD_Terrain_EYE_Default_d_2840.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2840,
+"name": "LOD_Terrain_EYE_Default_d",
+"sha": "a3391ea057ea1622d63307ae2bab40c2fc2d2f4bfbf3c691055796409e7bd67d"
+},
+{
+"out": "textures/LOD_Terrain_EYE_Default_n_3219.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3219,
+"name": "LOD_Terrain_EYE_Default_n",
+"sha": "5b69997923f5416aff15018d83b8214a2b90bf809520a8f1076438e4d41cecef"
+},
+{
+"out": "textures/LOD_Terrain_EYE_Default_s_2625.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2625,
+"name": "LOD_Terrain_EYE_Default_s",
+"sha": "752e3abb1dd7e2333865923e1aec0b95bd62ff727156cb89a92a7e9c67f22148"
+},
+{
+"out": "textures/LOD_Terrain_EYE_Metal_d_3328.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3328,
+"name": "LOD_Terrain_EYE_Metal_d",
+"sha": "fac0078b7f366b7a7d271fc800b82f6a038b01efff57875bb909d5e792e9ab24"
+},
+{
+"out": "textures/LOD_Terrain_EYE_Metal_s_2486.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2486,
+"name": "LOD_Terrain_EYE_Metal_s",
+"sha": "8b4ae1821bc32a657d767ffa0dca20b12577f5cac51b198f7c9ea70073acfdb2"
+},
+{
+"out": "textures/LOD_Terrain_THM_MoonRocks_d_350.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 350,
+"name": "LOD_Terrain_THM_MoonRocks_d",
+"sha": "dbf66d49d3aa86c27f874e527c8be9b747ba3476c0979db48f7db809a600f3bd"
+},
+{
+"out": "textures/LOD_Terrain_THM_MoonRocks_n_297.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 297,
+"name": "LOD_Terrain_THM_MoonRocks_n",
+"sha": "51b5db2eb7e3838b3775c7deecac705192d87bebacd898f407ca0edbd9ddb467"
+},
+{
+"out": "textures/LOD_Terrain_THM_Moon_d_203.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 203,
+"name": "LOD_Terrain_THM_Moon_d",
+"sha": "2406435d0d67ffd11ed18637931247b3d3940f1b1ba5c1a7109e830d66053cba"
+},
+{
+"out": "textures/LOD_Terrain_THM_Moon_n_265.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 265,
+"name": "LOD_Terrain_THM_Moon_n",
+"sha": "03277827db5882466edfcabd3f1cdba7ad076a797dcda4e0af0d0e1d23a0597a"
+},
+{
+"out": "textures/LOD_Terrain_THM_SandWhite_d_197.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 197,
+"name": "LOD_Terrain_THM_SandWhite_d",
+"sha": "ef3b0022c722ab47c60e3122ca2dae3c70bada9074e098e15792513f76194848"
+},
+{
+"out": "textures/LOD_Terrain_THM_SandWhite_n_328.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 328,
+"name": "LOD_Terrain_THM_SandWhite_n",
+"sha": "6dbfa509483fd876c00fe8894164b293399ab710cfcad086125b2906f75dc56f"
+},
+{
+"out": "textures/LOD_Terrain_THM_Snow_n_472.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 472,
+"name": "LOD_Terrain_THM_Snow_n",
+"sha": "889d3b2829230b551d68dbcaf829487b32f2ae91fd030607c61e0ebcea074187"
+},
+{
+"out": "textures/LOD_Terrain_VM_Obsidian_n_2805.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2805,
+"name": "LOD_Terrain_VM_Obsidian_n",
+"sha": "1e26055398b3fca7ad1389a438ee5b39bbe751cc08a6ac05fe9cd556d2dd61f9"
+},
+{
+"out": "textures/LOD_Terrain_VM_RockDetail_d_2067.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2067,
+"name": "LOD_Terrain_VM_RockDetail_d",
+"sha": "c790f17ccb5e9e8a3ddbf24f9886a71f549cdde8fbcc0ddc6f0261a3d8c2f120"
+},
+{
+"out": "textures/LOD_Terrain_VM_RockDetail_n_1734.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1734,
+"name": "LOD_Terrain_VM_RockDetail_n",
+"sha": "6665db5b777fc14eb62fe61126c5b47540a0959918b0d2fecd22a2dd14907c5f"
+},
+{
+"out": "textures/NoiseRGB_d_245.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 245,
+"name": "NoiseRGB_d",
+"sha": "105b74ce3adf1ca2b376ebe449aa96bac06634eeafa18701d4e51d6e92d62fbd"
+},
+{
+"out": "textures/NoiseSubtle_d_3339.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3339,
+"name": "NoiseSubtle_d",
+"sha": "be0297f3b9568784551adee2e8bb404bcf790970110a5b969839546bea66fda4"
+},
+{
+"out": "textures/NoiseTrans_d_2016.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2016,
+"name": "NoiseTrans_d",
+"sha": "6a4d8df6b1fa76ac64a220d974ece75692aefbc9280ac7397fc0ec88e85069fd"
+},
+{
+"out": "textures/Noise_d_3023.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3023,
+"name": "Noise_d",
+"sha": "4ab0ac49e54f353cdf9a73db56b59559592834e2f8600042dd1db4f365ebe18f"
+},
+{
+"out": "textures/OceanHeightmap_OLD_2134.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2134,
+"name": "OceanHeightmap_OLD",
+"sha": "fe6500ed3874d0144ed42d9e2b03be5a36b29bbfb2ebdb7f659654d73f659dbb"
+},
+{
+"out": "textures/Ocean_HGT_Main_h_2931.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2931,
+"name": "Ocean_HGT_Main_h",
+"sha": "c6f4c1b8abc7d711bb1055c9bfc2041ce0f8a33bbf051d5eeb5fde63a5ee9a85"
+},
+{
+"out": "textures/Props_HEA_CampsiteProps_d_373.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 373,
+"name": "Props_HEA_CampsiteProps_d",
+"sha": "0026fdd2e6fda24752396cb1271df4d725968c00aaf89c2010f0f9ae2bd02550"
+},
+{
+"out": "textures/Props_HEA_CampsiteProps_s_194.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 194,
+"name": "Props_HEA_CampsiteProps_s",
+"sha": "c102a5427abd05c81fcd7ab1bb3be632926673bb052015cd047c66f396517924"
+},
+{
+"out": "textures/Props_HEA_PlayerTools_d_2507.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2507,
+"name": "Props_HEA_PlayerTools_d",
+"sha": "9455298f0f3a37989f31cb90d51ed0c0b089dc4ec3bcf1050af7ff2cca968d0e"
+},
+{
+"out": "textures/Props_HEA_PlayerTools_e_2790.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2790,
+"name": "Props_HEA_PlayerTools_e",
+"sha": "180d4d7fc1d3c5783b65b675815739f9f578a0f061a8f0d0b8e89644f231eb2c"
+},
+{
+"out": "textures/Props_HEA_PlayerTools_n_2680.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2680,
+"name": "Props_HEA_PlayerTools_n",
+"sha": "ed53e83513131f165f353c24be9093209662af0df7d47cdbc53256fca9e6d882"
+},
+{
+"out": "textures/Props_HEA_PlayerTools_s_1649.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1649,
+"name": "Props_HEA_PlayerTools_s",
+"sha": "310973914f71fcb4c5071ad46cc5b274d26713aca8d5b4dad80daf42b450a019"
+},
+{
+"out": "textures/Props_HEA_Probe_d_2553.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2553,
+"name": "Props_HEA_Probe_d",
+"sha": "14fa2302cdf3ba2a2d259cf2047dc4aef0ec9e0099d87ccd70b6295dc2ef3892"
+},
+{
+"out": "textures/Props_HEA_Probe_n_2268.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2268,
+"name": "Props_HEA_Probe_n",
+"sha": "66208faf9a279f37f9b611bd3afe0773887a5afd4602c0f1fd6bf01ba6ad52f3"
+},
+{
+"out": "textures/Props_HEA_Probe_s_1877.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1877,
+"name": "Props_HEA_Probe_s",
+"sha": "9e9ad1beca0e115cdd3ab38f06ae4474ba5df29da2a3a808af4a2e1fbf8c15af"
+},
+{
+"out": "textures/Props_IP_LightBulb_e_2261.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2261,
+"name": "Props_IP_LightBulb_e",
+"sha": "0f717a91b43f42a9e99abdeccf6ec88804ab05e4abb44b13e0d392e4207a0ce4"
+},
+{
+"out": "textures/Props_NOM_GravityCrystal_n_2421.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2421,
+"name": "Props_NOM_GravityCrystal_n",
+"sha": "a222ee2f7667655d8086e6da2a9ffe6b82e09ec51549c298bb15c066ca3b1a6b"
+},
+{
+"out": "textures/Props_Nom_GavityCrystal_h_2932.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2932,
+"name": "Props_Nom_GavityCrystal_h",
+"sha": "42b45ff418f5927183d4694bf496793cfce2ce83d18f5e6b57987d97e085cccb"
+},
+{
+"out": "textures/Proxy_BH_Far_Mat_d_2073.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2073,
+"name": "Proxy_BH_Far_Mat_d",
+"sha": "17f96a74b6f15bc1a9d9e0d0949b9837e2b9892fda6b6429f18a97a776dc8b88"
+},
+{
+"out": "textures/Proxy_BH_Far_Mat_n_1819.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1819,
+"name": "Proxy_BH_Far_Mat_n",
+"sha": "955be535bcd1fd66d2bfacef823b56024893c6f1587233c6a47820628a91498f"
+},
+{
+"out": "textures/Proxy_CO_Ice_n_2400.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2400,
+"name": "Proxy_CO_Ice_n",
+"sha": "60ad34c93d6f560fbd7d6aa5be18be27bf0651564f12ca9b1696855bb80ce786"
+},
+{
+"out": "textures/Proxy_CO_Shale_d_3310.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3310,
+"name": "Proxy_CO_Shale_d",
+"sha": "eebc13c51db45e9556dcf2255b78c516e9e2a51a7b14710873a2e9c5c4aa933d"
+},
+{
+"out": "textures/Proxy_CO_Shale_n_2052.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2052,
+"name": "Proxy_CO_Shale_n",
+"sha": "a222ee2f7667655d8086e6da2a9ffe6b82e09ec51549c298bb15c066ca3b1a6b"
+},
+{
+"out": "textures/Proxy_CO_Snow_d_2343.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2343,
+"name": "Proxy_CO_Snow_d",
+"sha": "68796570594e5b328bb68b9aceaa211d1e6f9305150b927609869feaa36c611e"
+},
+{
+"out": "textures/Proxy_CO_Snow_n_3215.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3215,
+"name": "Proxy_CO_Snow_n",
+"sha": "2b40827a74eb940f855d98b808875ebb4e3beb41bf7b1937ae5a91608ca8c670"
+},
+{
+"out": "textures/Proxy_NOM_Architecture_d_2152.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2152,
+"name": "Proxy_NOM_Architecture_d",
+"sha": "787a93d9a5c8579d16df55759484c13c7bfd274dca6ac96bb3e062b453ce0b7c"
+},
+{
+"out": "textures/Proxy_NOM_Architecture_e_2857.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2857,
+"name": "Proxy_NOM_Architecture_e",
+"sha": "b31f85d3b3686d7f508c9f54b3c3e1925105779be105d718661fdc1debd44212"
+},
+{
+"out": "textures/Proxy_NOM_Architecture_n_2185.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2185,
+"name": "Proxy_NOM_Architecture_n",
+"sha": "ad1ff5f5b4c318dfcdd258edef2c480a7859f6ac829a14092192670febb08461"
+},
+{
+"out": "textures/Proxy_NOM_Architecture_s_3335.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3335,
+"name": "Proxy_NOM_Architecture_s",
+"sha": "49b1dd5c6585711fa57b27bfc52b551e923a4a671ec090015d436191da519556"
+},
+{
+"out": "textures/Proxy_Structure_BH_mat_d_3236.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3236,
+"name": "Proxy_Structure_BH_mat_d",
+"sha": "70b7f8b044cba97f3d8d7f288005cc10ed7fd27821663c2f3078982a3a73f793"
+},
+{
+"out": "textures/Proxy_Structure_BH_mat_n_2832.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2832,
+"name": "Proxy_Structure_BH_mat_n",
+"sha": "7fe92b1f78ee5313cc67bef2645bbd1f41bcf3dc487c5c487e6d0dea1016f9e8"
+},
+{
+"out": "textures/ShipExterior_HEA_AO_370.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 370,
+"name": "ShipExterior_HEA_AO",
+"sha": "f645104017417febb992b9aaefb02a4bdaa1952e458c76f4a784c8b405c9b3c8"
+},
+{
+"out": "textures/ShipInterior_HEA_AO_215.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 215,
+"name": "ShipInterior_HEA_AO",
+"sha": "7c25fe95279a53e277a36953a3482145fcadaf5862a3124095ce498cc5f38de2"
+},
+{
+"out": "textures/ShipInterior_HEA_Lightmap_4k_435.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 435,
+"name": "ShipInterior_HEA_Lightmap_4k",
+"sha": "6f928028edf122312283426d9576f133c89cd69842fa705dc463fd81e5c19309"
+},
+{
+"out": "textures/ShockLayer_TH_d_3024.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3024,
+"name": "ShockLayer_TH_d",
+"sha": "3340d37de12942d8e253a0dadfe020531cd2c62789a5e733c7ae87d80cb55c95"
+},
+{
+"out": "textures/Structure_HEA_FrayedWires_d_1589.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1589,
+"name": "Structure_HEA_FrayedWires_d",
+"sha": "c2fcf4c1cedebf3c2a1ca757dc5d745f3285c08b228784c1ad5f83b1247d508d"
+},
+{
+"out": "textures/Structure_HEA_PlayerShip_Glass_AO_537.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 537,
+"name": "Structure_HEA_PlayerShip_Glass_AO",
+"sha": "c745b452c475bfea7e1ed153a8009d0577fa6832d550e05200a2ff4551d97cb6"
+},
+{
+"out": "textures/Structure_HEA_PlayerShip_Glass_d_230.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 230,
+"name": "Structure_HEA_PlayerShip_Glass_d",
+"sha": "11723b8a19a496930c65ab1e402fb132b2c495bb7029595a445a904af48763bb"
+},
+{
+"out": "textures/Structure_HEA_PlayerShip_Glass_s_222.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 222,
+"name": "Structure_HEA_PlayerShip_Glass_s",
+"sha": "8b4839d191914cf89271b6621e166085da5ee4b6962e5e7211b862a3c233c988"
+},
+{
+"out": "textures/Structure_HEA_PlayerShip_SignsDecal_d_476.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 476,
+"name": "Structure_HEA_PlayerShip_SignsDecal_d",
+"sha": "8046002311a3beb37994a9de57f5b993e425f680eda0c6b32abf1499eb7b403e"
+},
+{
+"out": "textures/Structure_HEA_PlayerShip_SignsDecal_s_327.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 327,
+"name": "Structure_HEA_PlayerShip_SignsDecal_s",
+"sha": "29fee80ae141773d1f9636be5fc3fae9c701dca733ad354efd13fed9a39ad998"
+},
+{
+"out": "textures/Structure_HEA_Screens_detail_198.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 198,
+"name": "Structure_HEA_Screens_detail",
+"sha": "c2ce0096a688bb890b61501f8346e29ca71648dfd7f82fb7e5ffa7f508ebf5c8"
+},
+{
+"out": "textures/Structure_HEA_Screens_e_270.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 270,
+"name": "Structure_HEA_Screens_e",
+"sha": "65bbf756e1c40797f0b17427efc47b118f1a6f16d47b3bb2b4fff376fe5cfd30"
+},
+{
+"out": "textures/Structure_HEA_VillageCabin_d_364.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 364,
+"name": "Structure_HEA_VillageCabin_d",
+"sha": "282f2335055f373b5c9df519b6ee6adbccb095b1bc0960c4e9293ec26fb5390b"
+},
+{
+"out": "textures/Structure_HEA_VillageCabin_n_451.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 451,
+"name": "Structure_HEA_VillageCabin_n",
+"sha": "ad0c4bd7c483f797ccf9311141bfb89ad8d66899ba7f9cf2e5a1575aed6f11a9"
+},
+{
+"out": "textures/Structure_HEA_VillageCabin_s_375.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 375,
+"name": "Structure_HEA_VillageCabin_s",
+"sha": "15f5d7b93559a8ab7cd0003f9cc77f68a322ad1a650469efc772ab215a371030"
+},
+{
+"out": "textures/Structure_HEA_VillageCloth_d_521.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 521,
+"name": "Structure_HEA_VillageCloth_d",
+"sha": "3052d241ce8bd3300b5d12d5a7e81d13d1dbee24ac97944d0b7cc42d818b6595"
+},
+{
+"out": "textures/Structure_HEA_VillageCloth_s_349.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 349,
+"name": "Structure_HEA_VillageCloth_s",
+"sha": "8a262f7e02c897180679e0d0a1798cea9abe6608715409455bdd5c2bf626177b"
+},
+{
+"out": "textures/Structure_HEA_VillageMetal_d_498.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 498,
+"name": "Structure_HEA_VillageMetal_d",
+"sha": "e6af38723201ce7ebf1937187c4abf3417190c3cd0673b6cd082eb0f2ae7baac"
+},
+{
+"out": "textures/Structure_HEA_VillageMetal_n_351.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 351,
+"name": "Structure_HEA_VillageMetal_n",
+"sha": "27d9123ab58b52cceb1b1aeec897aaae1df93911be13bc9e933253e4a963b13c"
+},
+{
+"out": "textures/Structure_HEA_VillageMetal_s_542.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 542,
+"name": "Structure_HEA_VillageMetal_s",
+"sha": "cb95aaf3426183357caef4cd8aa19e28f21d26d0c99f34e1a279736d2eb39198"
+},
+{
+"out": "textures/Structure_HEA_VillagePlanks_d_323.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 323,
+"name": "Structure_HEA_VillagePlanks_d",
+"sha": "0408899837f29821509e002260c3e8f97d2444c75f6b7d47715501e39e4bcd3a"
+},
+{
+"out": "textures/Structure_HEA_VillagePlanks_n_288.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 288,
+"name": "Structure_HEA_VillagePlanks_n",
+"sha": "00b83d6681ae557d7a0438c7c5ce3361240a42c5ed651793360d5c843aa3ad35"
+},
+{
+"out": "textures/Structure_NOM_CopperOld_d_2364.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2364,
+"name": "Structure_NOM_CopperOld_d",
+"sha": "fef4ae406e1eebaa8c22bb8aeb543e320e27211924fd1bbd1b228c06a22f4feb"
+},
+{
+"out": "textures/Structure_NOM_CopperOld_n_1940.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1940,
+"name": "Structure_NOM_CopperOld_n",
+"sha": "a2012fbd75ef8c0619a8a8e732eb4dea2d92d4b0266779d33c09179bf12b77cb"
+},
+{
+"out": "textures/Structure_NOM_CopperOld_s_2407.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2407,
+"name": "Structure_NOM_CopperOld_s",
+"sha": "4c1b29772a1226ff5d7c23381071b9588a574aafd6c6513083ab748b7f1b65d9"
+},
+{
+"out": "textures/Structure_NOM_SandStone_d_2066.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2066,
+"name": "Structure_NOM_SandStone_d",
+"sha": "231c05092ff8834ddcd8f5c7ca700c073fae10d63111972da4bffc95da237427"
+},
+{
+"out": "textures/Structure_NOM_SandStone_n_3071.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3071,
+"name": "Structure_NOM_SandStone_n",
+"sha": "c0996a5455e020c6f9f678e973becfb09f7bb854992b2ea21d8b15fc2c213944"
+},
+{
+"out": "textures/Structure_NOM_SandStone_s_2892.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2892,
+"name": "Structure_NOM_SandStone_s",
+"sha": "be4364ecbbfb417f32b7237f92ffee7d3bd81d86679bd6a813244376980bc848"
+},
+{
+"out": "textures/Structure_NOM_Spiral_Green_d_1684.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1684,
+"name": "Structure_NOM_Spiral_Green_d",
+"sha": "3b18aeba79cba7e05864a3a40777c8777cc122f97709ed3ac2cdf4c305990783"
+},
+{
+"out": "textures/Structure_NOM_Spiral_Red_d_1911.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1911,
+"name": "Structure_NOM_Spiral_Red_d",
+"sha": "72bbc2bc7cc07d003542c699a3068e30537057d16417078c916b80d71cc25bf0"
+},
+{
+"out": "textures/Structure_NOM_Spiral_Red_n_2283.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2283,
+"name": "Structure_NOM_Spiral_Red_n",
+"sha": "3a76d68dda1e6a1c8519e09c9534cfc52aff6273691663d4c1df0bba34bf4b8d"
+},
+{
+"out": "textures/Structure_NOM_Spiral_Red_s_3296.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3296,
+"name": "Structure_NOM_Spiral_Red_s",
+"sha": "f22167b7ad80b51831acddb93c0dd198be6b7113be1874fe255448f59dc13d02"
+},
+{
+"out": "textures/Structure_NOM_StarHexagon_Glow_s_1831.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1831,
+"name": "Structure_NOM_StarHexagon_Glow_s",
+"sha": "34e7fd2f5c76bdc393ea9a50819aa0e82eaaa91ffcb5b5f1721f074803c8012d"
+},
+{
+"out": "textures/Structure_NOM_StarHexagon_d_3361.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3361,
+"name": "Structure_NOM_StarHexagon_d",
+"sha": "d07e0aaf73f12560b6936b6d3a805ca1fafffdeb6ad66f9319acfe3837232167"
+},
+{
+"out": "textures/Structure_NOM_StarHexagon_n_1880.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1880,
+"name": "Structure_NOM_StarHexagon_n",
+"sha": "3c14adbf8cee6808756e1e14d262a7ee841600568b1010f1d6d5e1852ba4c8d5"
+},
+{
+"out": "textures/Structure_NOM_TrimPattern_d_2611.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2611,
+"name": "Structure_NOM_TrimPattern_d",
+"sha": "9f5b8ae95ca8cb949c5eaaf3f9ed12002d6b92ff30376650eff71119017107ab"
+},
+{
+"out": "textures/Structure_NOM_TrimPattern_n_3356.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3356,
+"name": "Structure_NOM_TrimPattern_n",
+"sha": "fdf574f54a1aee498eb98d809859136e24f457b6e1a00d7a415822f184957610"
+},
+{
+"out": "textures/Structure_NOM_TrimPattern_s_3173.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3173,
+"name": "Structure_NOM_TrimPattern_s",
+"sha": "736222544ddc8036b479d40a35eb20b70d998b74f5340a3fed1c0fc72c78e5f4"
+},
+{
+"out": "textures/Structure_NOM_WH_Proxy_mat_diffuse_1525.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1525,
+"name": "Structure_NOM_WH_Proxy_mat_diffuse",
+"sha": "824682052deccb6b13926acfde020203b22d4abd99662d4c9fdec6c7eeb86cf7"
+},
+{
+"out": "textures/Structure_NOM_WH_Proxy_mat_normal_1654.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1654,
+"name": "Structure_NOM_WH_Proxy_mat_normal",
+"sha": "ad39a31d83567216c3d5a1c937f329eacaa4e0540a336265db079d88abaf67c4"
+},
+{
+"out": "textures/Structure_NOM_Zigzag_Color_d_1933.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1933,
+"name": "Structure_NOM_Zigzag_Color_d",
+"sha": "6929d60d53f7d6ffdafea1ba14c9e2294bbf02b5a862fcca40d5022e6244d66e"
+},
+{
+"out": "textures/Structure_NOM_Zigzag_n_2248.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2248,
+"name": "Structure_NOM_Zigzag_n",
+"sha": "0afd3dba8ebd774f0a4c0c7af14318acfaa2ba30cd19bbdf7e9fd675d863b78e"
+},
+{
+"out": "textures/SunStation_Proxy_mat_E_1953.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1953,
+"name": "SunStation_Proxy_mat_E",
+"sha": "91f6bed1c9ccb82959f863644509a7d704b8c0eacd5467116d32246f8dad060a"
+},
+{
+"out": "textures/SunStation_Proxy_mat_diffuse_2550.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2550,
+"name": "SunStation_Proxy_mat_diffuse",
+"sha": "e13de5be55406aafb6be59f76aa52908abf065541197dfe36ff806993c3d0aed"
+},
+{
+"out": "textures/SunStation_Proxy_mat_normal_3105.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3105,
+"name": "SunStation_Proxy_mat_normal",
+"sha": "d4b12c326d1ffd0e748f9d08bd3e09ca775ec31d71bd351fa4a7edc6e3f16580"
+},
+{
+"out": "textures/SunStation_Proxy_mat_specular_2859.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2859,
+"name": "SunStation_Proxy_mat_specular",
+"sha": "42a22561560775851dd93cf3cb84ec229af932d4c4185d502c706cfd751467b0"
+},
+{
+"out": "textures/TT_Proxy_d_2543.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2543,
+"name": "TT_Proxy_d",
+"sha": "ca23420522e74ce6607afc6392b8bd49370d9f3f9816601307a329e443d672c9"
+},
+{
+"out": "textures/Terrain_CT_Proxy_d_1892.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1892,
+"name": "Terrain_CT_Proxy_d",
+"sha": "e91c607a99bfdf5f21435322c1f12bdb4af10d8b5578fbd9f72ad2bd3a2b02ec"
+},
+{
+"out": "textures/Terrain_CT_Proxy_n_3263.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3263,
+"name": "Terrain_CT_Proxy_n",
+"sha": "4a68dc049f314c607c68e9c97962d5a7d2abb509b593ef483d34df6936fc38b5"
+},
+{
+"out": "textures/Terrain_HGT_SandColumn_n_1686.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1686,
+"name": "Terrain_HGT_SandColumn_n",
+"sha": "f7d5ca9af37bd92be9318b07747be53c913aebed4c69c8f7f632e54ee6bf0ab4"
+},
+{
+"out": "textures/Terrain_THM_Moon_d_393.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 393,
+"name": "Terrain_THM_Moon_d",
+"sha": "775d7c57682de94d02e4fe28c9a90b9a517083f3e5bf8d985c73d64fedfc811d"
+},
+{
+"out": "textures/Terrain_THM_Moon_n_208.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 208,
+"name": "Terrain_THM_Moon_n",
+"sha": "2ecf5af29c76864cceeaa399562fab62bab7f40cafa7b7d314d6ddac79013559"
+},
+{
+"out": "textures/Terrain_THM_Proxy_diffuse_3354.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3354,
+"name": "Terrain_THM_Proxy_diffuse",
+"sha": "869ec46179fadfe5744195781e4e39caf835db54c333718cec5e276386ea2647"
+},
+{
+"out": "textures/Terrain_THM_SandWhite_d_2139.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2139,
+"name": "Terrain_THM_SandWhite_d",
+"sha": "9ca157fefb9be2b5925d214e1f84bff5e41d914d621ffea57280428e3f3e3861"
+},
+{
+"out": "textures/Terrain_TH_CraterDirt_d_03_2099.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2099,
+"name": "Terrain_TH_CraterDirt_d_03",
+"sha": "de1f493d2adc51e50ccf3a98c18de3eebbce52352c0a5f1d83ae8de409d3bdca"
+},
+{
+"out": "textures/Terrain_TH_CraterDirt_n_1779.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1779,
+"name": "Terrain_TH_CraterDirt_n",
+"sha": "989c171ee5f9229ecb50e977a784f71f15f4872dfdbb96463914bd890d4ef0f0"
+},
+{
+"out": "textures/Terrain_TH_DirtShale_d_3350.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3350,
+"name": "Terrain_TH_DirtShale_d",
+"sha": "258e44c676ee1c188518ae94a03e38c27945b6cc109e06126e74a4d43c40a8e4"
+},
+{
+"out": "textures/Terrain_TH_DirtShale_n_2826.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2826,
+"name": "Terrain_TH_DirtShale_n",
+"sha": "98f086fae2bfc6feab8badfacfaff72f5dabccaba44ac67e470349252a5523d8"
+},
+{
+"out": "textures/Terrain_TH_GrassDetailV1_normal_2540.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2540,
+"name": "Terrain_TH_GrassDetailV1_normal",
+"sha": "e4728516e1a4b932bfb5eaf9ee84636cfc30eed69220c600901e37eb19bbc022"
+},
+{
+"out": "textures/Terrain_TH_GrassV2_diffuse_2431.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2431,
+"name": "Terrain_TH_GrassV2_diffuse",
+"sha": "c63eb905fa90bd295cfd9faed9a7250749b37c78c58198aa184587068a7fe94d"
+},
+{
+"out": "textures/Terrain_TH_Grass_d_2601.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2601,
+"name": "Terrain_TH_Grass_d",
+"sha": "396bec2c4a9da279fb899ee5104c9fdb4727fa5ed2210725b696e1b1a786f591"
+},
+{
+"out": "textures/Terrain_TH_Snow_d_3271.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3271,
+"name": "Terrain_TH_Snow_d",
+"sha": "2340fe4d5e954cff5598b81fc94c5722406364192873f29bfb6632d623a1c495"
+},
+{
+"out": "textures/Terrain_TH_Snow_n_2170.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2170,
+"name": "Terrain_TH_Snow_n",
+"sha": "f7d5ca9af37bd92be9318b07747be53c913aebed4c69c8f7f632e54ee6bf0ab4"
+},
+{
+"out": "textures/Terrain_VM_Ash_d_1909.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1909,
+"name": "Terrain_VM_Ash_d",
+"sha": "03ab3b390a366f5e9410e192cf4ac29b2a1664cd862ac75ccb7d87f261f93b0c"
+},
+{
+"out": "textures/Terrain_VM_Ash_n_3090.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3090,
+"name": "Terrain_VM_Ash_n",
+"sha": "0ca2ff5fafdf38738e4c90d80d60da96caa5dd640f3011a4b63e7b91cea07647"
+},
+{
+"out": "textures/Terrain_VM_Obsidian_d_1897.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1897,
+"name": "Terrain_VM_Obsidian_d",
+"sha": "4ebeba9a8fbc3d425beb790d490ef2ea5fe782d36841287792d81f0d05f46aa2"
+},
+{
+"out": "textures/Terrain_VM_Obsidian_n_2587.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2587,
+"name": "Terrain_VM_Obsidian_n",
+"sha": "41646ce4f3a08ca1c7f56fb1c32762180b31c3ddb6746dd52702b70bad513ffe"
+},
+{
+"out": "textures/Terrain_WH_Ice_v2_d_1696.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1696,
+"name": "Terrain_WH_Ice_v2_d",
+"sha": "ecdec30e8652a247ba2d1ca0d23f5e498ac6176e012a70271260f7f2da388daa"
+},
+{
+"out": "textures/Terrain_WH_Ice_v2_n_2839.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2839,
+"name": "Terrain_WH_Ice_v2_n",
+"sha": "9e76f4389940d15789e16d334ef0f3424d8d43fc8cefd425717b122085debd03"
+},
+{
+"out": "textures/Terrain_WH_Snow_d_1645.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1645,
+"name": "Terrain_WH_Snow_d",
+"sha": "2340fe4d5e954cff5598b81fc94c5722406364192873f29bfb6632d623a1c495"
+},
+{
+"out": "textures/Terrain_WH_Snow_n_2548.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2548,
+"name": "Terrain_WH_Snow_n",
+"sha": "f7d5ca9af37bd92be9318b07747be53c913aebed4c69c8f7f632e54ee6bf0ab4"
+},
+{
+"out": "textures/Terrain_WH_Snow_s_3281.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3281,
+"name": "Terrain_WH_Snow_s",
+"sha": "cb4936420cd69132430e3fb1c7de07027ab132f57cf89ccfe21b31989f5cd2e3"
+},
+{
+"out": "textures/VM_RadialFlowHeightMap_h_1539.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1539,
+"name": "VM_RadialFlowHeightMap_h",
+"sha": "46acaca1578ea9c00dcb67df1891133dbee1aae64514c2e5736684c5f49e46ff"
+},
+{
+"out": "textures/White_d_492.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 492,
+"name": "White_d",
+"sha": "05078308615b24720ca3e61658650ebc2d82bca9037860a4814a171a5f23fb74"
+},
+{
+"out": "extra/sun/textures/Effects_Eye_StarSplatter_d_220.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 220,
+"name": "Effects_Eye_StarSplatter_d",
+"sha": "e0c361e06b43468513765fd2d416f29c78dfa6d0667b34de1b68c2bb87485c37"
+},
+{
+"out": "extra/sun/textures/Effects_SUN_ColorOverTime_d_2301.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2301,
+"name": "Effects_SUN_ColorOverTime_d",
+"sha": "342699aea9cc4ea789079233800ec29b3c0f38fd9ed843b48a50bdc6c62b5fd7"
+},
+{
+"out": "extra/sun/textures/Effects_SUN_Shockwave_d_3352.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3352,
+"name": "Effects_SUN_Shockwave_d",
+"sha": "7a2e63ee941d07cf639ba2f9488b3a8fd2e10d2920c8e4837c289bf5ae3964cd"
+},
+{
+"out": "extra/sun/textures/Effects_SUN_SolarFlareLoopMask_d_3359.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3359,
+"name": "Effects_SUN_SolarFlareLoopMask_d",
+"sha": "7b3d84ac59cce2934a749bde6dd8ab6007cda5e1643db1b3efaf975262c664c6"
+},
+{
+"out": "extra/sun/textures/Effects_SUN_SolarFlareNoise_d_2228.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2228,
+"name": "Effects_SUN_SolarFlareNoise_d",
+"sha": "4b798f5117ccbd28040e445d407f3df65bc90fbe67ee1abfc5473b53d46600ca"
+},
+{
+"out": "extra/sun/textures/Effects_SUN_SolarFlareStreamerMask_d_3076.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3076,
+"name": "Effects_SUN_SolarFlareStreamerMask_d",
+"sha": "c48a72db2701f618ca0215cfa8379f596a69e001571ab0a220a7389139972741"
+},
+{
+"out": "extra/sun/textures/Effects_SUN_SupernovaCollapseStart_d_2259.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2259,
+"name": "Effects_SUN_SupernovaCollapseStart_d",
+"sha": "8de84ad409705adccd4e20ccaf9b605877b14016477cbb49386ba242551301b7"
+},
+{
+"out": "extra/sun/textures/Effects_SUN_Supernova_d_3304.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3304,
+"name": "Effects_SUN_Supernova_d",
+"sha": "5e4b88b48ca186eda867e95336b5b36472d637538742c45542664e9dca313a1f"
+},
+{
+"out": "extra/sun/textures/OceanHeightmap_OLD_2134.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2134,
+"name": "OceanHeightmap_OLD",
+"sha": "fe6500ed3874d0144ed42d9e2b03be5a36b29bbfb2ebdb7f659654d73f659dbb"
+},
+{
+"out": "extra/sun/textures/ShockLayer_Space_h_2518.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2518,
+"name": "ShockLayer_Space_h",
+"sha": "c6f4c1b8abc7d711bb1055c9bfc2041ce0f8a33bbf051d5eeb5fde63a5ee9a85"
+},
+{
+"out": "extra/sun/textures/Terrain_SUN_HeightmapSunspots_d_1611.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 1611,
+"name": "Terrain_SUN_HeightmapSunspots_d",
+"sha": "bd8f7775d5f18dee894621cb6adaf7ecd6cdb57040832d2ddc7cce73086e0bac"
+},
+{
+"out": "extra/opc/Effects_NOM_ProbeLaunchTrail_d.png",
+"kind": "tex",
+"file": "resources.assets",
+"pid": 744,
+"name": "Effects_NOM_ProbeLaunchTrail_d",
+"sha": "333d91c0fe8333978b90a330f89a82e43e521acf2da0f3a3fb32e0e3a9cece00"
+},
+{
+"out": "extra/opc/Effects_SPA_Star_d.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 299,
+"name": "Effects_SPA_Star_d",
+"sha": "ffa0b191b7d3a3dc3b5a903a74a27a74758c4f51d23a0b7e756063c672251e8f"
+},
+{
+"out": "extra/opc/LOD_Effects_GD_ElectricBarrier_d.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 3207,
+"name": "LOD_Effects_GD_ElectricBarrier_d",
+"sha": "49ed6e4d3bbaf78bb592380f4c03636a3c1b71758559912f79fbe9963ad38677"
+},
+{
+"out": "extra/opc/LOD_Effects_GD_SandParticles_d.png",
+"kind": "tex",
+"file": "sharedassets1.assets",
+"pid": 2188,
+"name": "LOD_Effects_GD_SandParticles_d",
+"sha": "78721e49ba71367f5a1377b754315e208427d495029406ece26cfa89d70204ac"
+},
+{
+"out": "extra/sat/Effects_SPA_Star_d.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 299,
+"name": "Effects_SPA_Star_d",
+"sha": "ffa0b191b7d3a3dc3b5a903a74a27a74758c4f51d23a0b7e756063c672251e8f"
+},
+{
+"out": "extra/eyes/VFX_Eyes_d.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 338,
+"name": "VFX_Eyes_d",
+"sha": "61e2f8cfa4a94ad43fcedfbbbf1bd8b36f20d5546bece9939e0c86299a297f2c"
+},
+{
+"out": "extra/stars/star_sprite.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 299,
+"name": "Effects_SPA_Star_d",
+"sha": "ffa0b191b7d3a3dc3b5a903a74a27a74758c4f51d23a0b7e756063c672251e8f"
+},
+{
+"out": "extra/stars/nebula_splatter.png",
+"kind": "tex",
+"file": "sharedassets0.assets",
+"pid": 220,
+"name": "Effects_Eye_StarSplatter_d",
+"sha": "e0c361e06b43468513765fd2d416f29c78dfa6d0667b34de1b68c2bb87485c37"
+},
+{
+"out": "extra/sun/textures/Fog_SUN_d_8069_zyx_rgba8.npy",
+"kind": "tex3d",
+"file": "sharedassets1.assets",
+"pid": 8069,
+"name": "Fog_SUN_d",
+"sha": "d3e5652ab6663a6ea4e6f4a3d85ae84475d7904cd49f025570ceaa0c56775de3"
+},
+{
+"out": "../shaders/fog_lut/Fog_BH_mat.png",
+"kind": "lut",
+"file": "sharedassets1.assets",
+"pid": 8058,
+"name": "Fog_BH_d",
+"sha": "225dc56232d0c12910dbf1bb4e723c221d03db7e1333777f7b2b428c8178a38e"
+},
+{
+"out": "../shaders/fog_lut/Fog_GD_mat.png",
+"kind": "lut",
+"file": "sharedassets1.assets",
+"pid": 8064,
+"name": "Fog_GD_d_v2",
+"sha": "f0e94250136836f086c3e791f20f8d0cbe491d8ad593117a9757db74a99e9fa9"
+},
+{
+"out": "../shaders/fog_lut/Fog_HGTA_mat.png",
+"kind": "lut",
+"file": "sharedassets1.assets",
+"pid": 8065,
+"name": "Fog_HGTA_d",
+"sha": "f681921ee8addc5f0439f674525598f4a10da5c54ddeee5f89e6d3e097df6bb7"
+},
+{
+"out": "../shaders/fog_lut/Fog_HGTB_mat.png",
+"kind": "lut",
+"file": "sharedassets1.assets",
+"pid": 8066,
+"name": "Fog_HGTB_d",
+"sha": "13c1ebc770f44f53448a1e13c2748b5b27eb2ee0231e6f8abe48d47949e31b23"
+},
+{
+"out": "../shaders/fog_lut/Fog_QM_DistantProxy_mat.png",
+"kind": "lut",
+"file": "sharedassets1.assets",
+"pid": 8068,
+"name": "Fog_QM_d",
+"sha": "f72798f0996e8e1268105b632931c428df0535afa94bc6d59011e15d90a6a9cb"
+},
+{
+"out": "../shaders/fog_lut/Fog_SUN_mat.png",
+"kind": "lut",
+"file": "sharedassets1.assets",
+"pid": 8069,
+"name": "Fog_SUN_d",
+"sha": "97dcc7d0478db779723b06421eded5cd9da26fa29c83a0c0c925ef7db3a5e52d"
+},
+{
+"out": "../shaders/fog_lut/Fog_TH_mat.png",
+"kind": "lut",
+"file": "sharedassets1.assets",
+"pid": 8071,
+"name": "Fog_TH_v2",
+"sha": "a51ce59a921cce3466ffa63dc21d927650012b6253e55c9d7056a777c7342b37"
+},
+{
+"out": "extra/stars/nebula_splatter_mips.npz",
+"kind": "mips_alpha",
+"file": "sharedassets0.assets",
+"pid": 220,
+"name": "Effects_Eye_StarSplatter_d",
+"sha": "242e90e0760f1688db3585c61544bee4a9100b6334350917c6a980ded7ef7528"
+},
+{
+"out": "extra/audio/banjo.wav",
+"kind": "audio",
+"file": "sharedassets0.assets",
+"pid": 1621,
+"name": "OW_TravelerTheme_banjo",
+"sha": "fa99b0b0ff977d2746dda1c3894b8d863802f971397984dd54cf184e9e0e4a55"
+},
+{
+"out": "extra/audio/campfire.wav",
+"kind": "audio",
+"file": "sharedassets0.assets",
+"pid": 1106,
+"name": "CampfireTune_All_Reverb",
+"sha": "7cb84f0e04043854301a9a38131f80edf5ad82374a7783971853de93d03c2a0a"
+},
+{
+"out": "extra/audio/drums.wav",
+"kind": "audio",
+"file": "sharedassets0.assets",
+"pid": 1119,
+"name": "OW_TravelerTheme_drums",
+"sha": "10969b7a397b42e253965324a549e35c76392ac5948559982464abbf7a2b63c0"
+},
+{
+"out": "extra/audio/flute.wav",
+"kind": "audio",
+"file": "sharedassets0.assets",
+"pid": 910,
+"name": "OW_TravelerTheme_flute",
+"sha": "b86d06a3e6152a32b72dd6a056236d7f9f9ed1ba9199877414e8140fdc42a5bb"
+},
+{
+"out": "extra/audio/harmonica.wav",
+"kind": "audio",
+"file": "sharedassets0.assets",
+"pid": 1535,
+"name": "OW_TravelerTheme_harmonica",
+"sha": "aa348aa9074aa10ec2a33a6452134555fdeb28e790278f43dc1e455a2642d22a"
+},
+{
+"out": "extra/audio/prisoner.wav",
+"kind": "audio",
+"file": "sharedassets0.assets",
+"pid": 1649,
+"name": "OW_TravelerTheme_newtraveler 061021 AP",
+"sha": "77eb337d0133680646d1fa4e3641a5a4788cfca78718c22eb7a394b6d5dd99eb"
+},
+{
+"out": "extra/audio/quantum.wav",
+"kind": "audio",
+"file": "sharedassets0.assets",
+"pid": 1565,
+"name": "OW_QuantumSignal",
+"sha": "93378ff10f3281367b7a9dfab1e6de1b8d8720deea2d8b636b59305c4733b287"
+},
+{
+"out": "extra/audio/radio.wav",
+"kind": "audio",
+"file": "sharedassets0.assets",
+"pid": 1394,
+"name": "OW_PR_ProbeInAirSound",
+"sha": "0cd36d6915da84f18274c15982fe21fff4fe81e98f8a75dcd0fe633e1f892918"
+},
+{
+"out": "extra/audio/stranger.wav",
+"kind": "audio",
+"file": "sharedassets0.assets",
+"pid": 721,
+"name": "OW New Raft Music 082321_4 AP theme",
+"sha": "dc888021ceae5273b8d1feeed8f84353daa20dd1471540ce6c7c22d18cbc341f"
+},
+{
+"out": "extra/audio/whistling.wav",
+"kind": "audio",
+"file": "sharedassets0.assets",
+"pid": 812,
+"name": "OW_TravelerTheme_whistling",
+"sha": "6b881c3d75c25d250a944830b1375378f859bca7479276ae56be99755e62ac9b"
+}
+]
