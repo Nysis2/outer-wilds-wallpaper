@@ -8,3 +8,4 @@ dist/
 dist-partage/
 __pycache__/
 essais.log
+.venv/

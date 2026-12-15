@@ -8,35 +8,47 @@ minutes, une seule fois, environ 250 Mo dans %LOCALAPPDATA%\OuterWildsWallpaper)
 La version Xbox / Game Pass n'est pas prise en charge (fichiers verrouillés) : le programme vous le dit
 et s'arrête.
 
-Lancer : double-clic sur OuterWildsWallpaper.exe (garder le dossier entier).
-  1. Le jeu est cherché tout seul ; s'il n'est pas trouvé, on vous demande son dossier.
-  2. Une question : avez-vous l'extension « Echoes of the Eye » ? Si non, le fond ne montre
+Installer : double-clic sur OuterWildsWallpaper.exe.
+  1. Une fenêtre d'installation : cliquez sur les écrans qui doivent recevoir le fond (orange = oui),
+     choisissez s'il se lance au démarrage de Windows, puis « Installer ».
+     Le fond est copié dans %LOCALAPPDATA%\Programs\OuterWildsWallpaper, avec un raccourci dans le
+     menu Démarrer : le dossier téléchargé peut ensuite être supprimé.
+  2. Le jeu est cherché tout seul ; s'il n'est pas trouvé, on vous demande son dossier.
+  3. Une question : avez-vous l'extension « Echoes of the Eye » ? Si non, le fond ne montre
      que le jeu de base, sans rien dévoiler de l'extension.
-  3. Une barre de progression, puis le fond démarre.
+  4. Une barre de progression, puis le fond démarre.
 Windows peut afficher « Windows a protégé votre ordinateur » (programme non signé) :
 « Informations complémentaires » puis « Exécuter quand même ».
-Si un message parle de « Visual C++ » : installer « Microsoft Visual C++ Redistributable 2015-2022 (x64) »
-(https://aka.ms/vs/17/release/vc_redist.x64.exe), puis relancer.
+S'il manque « Microsoft Visual C++ Redistributable », le programme propose de le télécharger chez
+Microsoft et de l'installer (Windows demande l'autorisation).
+Wallpaper Engine ou Lively ouvert : il occupe la même place derrière les icônes ; le programme
+propose de le fermer et de ne plus le lancer avec Windows.
 
-Le fond se place derrière les icônes, sur tous les écrans (un seul panorama, de gauche à droite).
+Le fond se place derrière les icônes, sur les écrans choisis (un seul panorama, de gauche à droite).
 Environ 8 s de noir au démarrage, puis la boucle de 22 min démarre au début.
 
 Souris sur le bureau (hors icônes) :
   clic sur un astre = zoom ; clic dans le vide = vue d'ensemble
   molette = zoom / dézoom ; glisser = tourner autour de l'astre
   en suivant la Lune quantique : Espace deux fois = saut de la Lune
+Son : en zoomant sur un astre, le Signalscope joue le signal de son voyageur
+(sur le Soleil : un voyageur de plus à chaque cran de molette en arrière).
 
-Icône près de l'horloge (clic) : Pause, Son du Signalscope, Démarrer avec Windows,
-Revenir à la vue d'ensemble, Ouvrir le journal, Quitter.
+Icône près de l'horloge (clic) : Pause, Son du Signalscope, Réglages… (écrans, démarrage avec
+Windows), Revenir à la vue d'ensemble, Ouvrir le journal, Désinstaller…, Quitter.
 
 Un écran caché par un jeu ou une fenêtre agrandie n'est plus dessiné (économie de carte graphique).
 Écrans branchés / débranchés : le fond se relance seul en ~10 s.
 
-Essai dans une fenêtre normale :  OuterWildsWallpaper.exe --fenetre 1600x450
-Journal : %LOCALAPPDATA%\OuterWildsWallpaper\journal.txt
+Désinstaller : Paramètres > Applications > « Fond d'écran Outer Wilds », ou l'icône près de l'horloge.
 Refaire la préparation (extension achetée depuis, jeu mis à jour) : quitter le fond, supprimer
 le dossier %LOCALAPPDATA%\OuterWildsWallpaper\assets, relancer.
-Tout enlever : quitter le fond, supprimer ce dossier et %LOCALAPPDATA%\OuterWildsWallpaper.
+
+Dépannage :
+  Journal : %LOCALAPPDATA%\OuterWildsWallpaper\journal.txt
+  Réglages : %LOCALAPPDATA%\OuterWildsWallpaper\reglages.json (« ecrans_exclus » : écrans sans fond)
+  Essai dans une fenêtre normale :  OuterWildsWallpaper.exe --fenetre 1600x450
+  Méthode d'affichage imposée : variable OW_AFFICHAGE=dxgi, copie ou ancien
 
 Projet de fan gratuit, non officiel, sans lien avec Mobius Digital ni Annapurna Interactive. Outer Wilds leur appartient.
 « This work is unofficial Fan Content created under permission from the Mobius Digital Fan Content Policy.
