@@ -26,6 +26,8 @@ La version Xbox / Game Pass n'est pas prise en charge : le programme la reconna�
   Lancement : `./essais.sh` puis `./essais.sh WINEDLLOVERRIDES=msvcp140=n S11 S12` (rapport dans
   `wineprefix/drive_c/essais/sorties/rapport.txt`).
 
+Code de ce dépôt : licence MIT (`LICENSE`). Elle ne couvre ni Outer Wilds ni ses fichiers, qui restent à leurs auteurs.
+
 Le zip embarque des bibliothèques tierces (Python, numpy, UnityPy, FMOD…) : leurs licences sont dans `LICENCES-TIERS.txt`.
 
 Projet de fan gratuit, non officiel, sans lien avec Mobius Digital ni Annapurna Interactive. Outer Wilds leur appartient.
