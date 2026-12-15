@@ -22,6 +22,12 @@ de la personne au premier lancement, dans %LOCALAPPDATA%\\OuterWildsWallpaper\\a
 import ctypes, json, os, sys, time, traceback
 from ctypes import wintypes as W
 
+# Python ≤ 3.12 sous Windows : time.monotonic() avance par paliers de 15,6 ms (GetTickCount64) ;
+# la cadence des images et l'animation en deviennent saccadées. perf_counter (QueryPerformanceCounter)
+# est précis, monotone et commun à tous les processus : on l'utilise partout (camera, signalscope…).
+if time.get_clock_info("monotonic").resolution > 0.001:
+    time.monotonic = time.perf_counter
+
 FROZEN = getattr(sys, "frozen", False)
 BASE = os.path.dirname(sys.executable if FROZEN else os.path.abspath(__file__))
 DATA = os.path.join(os.environ.get("LOCALAPPDATA") or BASE, "OuterWildsWallpaper")
@@ -34,6 +40,17 @@ if FROZEN or sys.stdout is None:            # exe sans console : journal dans un
     except OSError:
         pass
     sys.stdout = sys.stderr = open(LOG, "a", encoding="utf-8", buffering=1)
+import installation_win
+if "--desinstaller" in sys.argv:
+    installation_win.desinstaller(silencieux="--silencieux" in sys.argv)
+    sys.exit(0)
+if "--fenetre" not in sys.argv and "--capture" not in sys.argv:
+    try:
+        installation_win.premier_lancement()        # copie dans un dossier fixe, démarrage avec Windows
+    except Exception:
+        traceback.print_exc()
+    if not installation_win.vcredist_present():
+        installation_win.installer_vcredist()
 if os.path.isfile(os.path.join(BASE, "assets", "proxies.json")):      # version perso : assets livrés à côté
     os.environ.setdefault("OW_ASSETS", os.path.join(BASE, "assets"))
 elif "OW_ASSETS" not in os.environ and os.path.isfile(os.path.join(BASE, "recette.json")):
@@ -190,6 +207,7 @@ CloseHandle = fn(k32, "CloseHandle", W.BOOL, HANDLE)
 WS_POPUP, WS_CHILD, WS_VISIBLE = 0x80000000, 0x40000000, 0x10000000
 WS_CLIPSIBLINGS, WS_CLIPCHILDREN, WS_OVERLAPPEDWINDOW = 0x04000000, 0x02000000, 0x00CF0000
 WS_EX_TOOLWINDOW, WS_EX_NOACTIVATE, WS_EX_LAYERED = 0x80, 0x08000000, 0x80000
+WS_EX_NOREDIRECTIONBITMAP = 0x00200000
 GWL_STYLE, GWL_EXSTYLE = -16, -20
 SWP_NOACTIVATE, SWP_SHOWWINDOW, SWP_NOMOVE, SWP_NOSIZE = 0x10, 0x40, 0x2, 0x1
 WM_DESTROY, WM_CLOSE, WM_SIZE, WM_PAINT, WM_ERASEBKGND = 0x2, 0x10, 0x5, 0xF, 0x14
@@ -280,11 +298,11 @@ def appear():
 
 
 # ------------------------------------------------------------------ bureau (WorkerW)
-def desktop_host():
+def desktop_host(dxgi=False):
     """Fenêtre où glisser le fond, sous les icônes. Renvoie (parent, insérer_après, mode).
     Avant Windows 11 24H2 : la WorkerW créée derrière SHELLDLL_DefView (fenêtre sœur).
-    Depuis 24H2 : la WorkerW est une enfant de Progman → on se met dans Progman, juste
-    sous SHELLDLL_DefView (les icônes)."""
+    Depuis 24H2 : la WorkerW est une enfant de Progman. Affichage DXGI : on se met DANS cette
+    WorkerW (comme Wallpaper Engine) ; affichage ancien : dans Progman, juste sous SHELLDLL_DefView."""
     progman = FindWindowW("Progman", None)
     res = ctypes.c_size_t()
     SendMessageTimeoutW(progman, 0x052C, 0xD, 0x1, 0, 1000, ctypes.byref(res))
@@ -303,6 +321,10 @@ def desktop_host():
             if ww:
                 return ww, None, "WorkerW"
     defview = FindWindowExW(progman, None, "SHELLDLL_DefView", None)
+    if dxgi and defview:
+        ww = FindWindowExW(progman, None, "WorkerW", None)
+        if ww:
+            return ww, None, "WorkerW dans Progman (24H2+)"
     if defview and FindWindowExW(progman, None, "WorkerW", None):
         return progman, defview, "Progman (24H2)"
     ww = FindWindowExW(progman, None, "WorkerW", None)
@@ -346,6 +368,8 @@ def wndproc(h, msg, wp, lp):
         elif msg == WM_APP + 2 and os.environ.get("OW_TEST") and SHOWN is not None:
             test_marks()                          # pilote de test : positions actuelles des astres
             return 0
+        elif msg == WM_INPUT and h == TRAY_HWND:
+            raw_mouse(lp)
         elif msg == WM_TRAY:
             if (lp & 0xFFFF) in (WM_RBUTTONUP, WM_LBUTTONUP):
                 tray_menu()
@@ -409,12 +433,34 @@ _swap_interval = None
 
 
 class Screen:
-    def __init__(self, left, top, w, h, panel_x, total_w, name, hmon, host=None):
+    def __init__(self, left, top, w, h, panel_x, total_w, name, hmon, host=None, affichage="ancien"):
         self.left, self.top, self.w, self.h = left, top, w, h
         self.panel_x, self.total_w, self.name, self.hmon = panel_x, total_w, name, hmon
         self.renderer = None
         self.covered = False
-        if host == "cachée":                      # --capture : fenêtre invisible, rendu hors écran
+        self.presenter = None
+        self.glwin = None
+        self.draw_time = 0.0
+        self.affichage = affichage if host not in (None, "cachée") else "ancien"
+        if self.affichage != "ancien":
+            # Affichage DXGI (méthode de Wallpaper Engine) : fenêtre sans surface GDI, avec sa propre
+            # chaîne d'échange DirectX ; Windows la compose au-dessus du fond, sous les icônes.
+            parent, after, mode = host
+            self.hwnd = CreateWindowExW(WS_EX_TOOLWINDOW | WS_EX_NOACTIVATE | WS_EX_NOREDIRECTIONBITMAP | WS_EX_LAYERED,
+                                        CLASS, "Outer Wilds", WS_POPUP, left, top, w, h, None, None, HINST, None)
+            if not self.hwnd:
+                raise OSError(f"CreateWindowExW : {ctypes.get_last_error()}")
+            SetLayeredWindowAttributes(self.hwnd, 0, 255, 0x2)       # opaque (LWA_ALPHA)
+            SetWindowLongPtrW(self.hwnd, GWL_STYLE, WS_CHILD | WS_CLIPSIBLINGS | WS_CLIPCHILDREN)
+            SetParent(self.hwnd, parent)
+            pt = W.POINT(left, top)
+            MapWindowPoints(None, parent, ctypes.byref(pt), 1)
+            SetWindowPos(self.hwnd, after, pt.x, pt.y, w, h, SWP_NOACTIVATE | SWP_SHOWWINDOW | (0 if after else 0x4))
+            ShowWindow(self.hwnd, 4)
+            # OpenGL dessine dans une fenêtre cachée à part (la fenêtre d'affichage n'a pas de surface GDI)
+            self.glwin = CreateWindowExW(WS_EX_TOOLWINDOW, CLASS, "Outer Wilds (OpenGL)", WS_POPUP, 0, 0, 16, 16,
+                                         None, None, HINST, None)
+        elif host == "cachée":                      # --capture : fenêtre invisible, rendu hors écran
             self.hwnd = CreateWindowExW(WS_EX_TOOLWINDOW, CLASS, "Outer Wilds", WS_POPUP, left, top, w, h,
                                         None, None, HINST, None)
         elif host is None:                        # fenêtre normale (--fenetre)
@@ -447,7 +493,7 @@ class Screen:
             MapWindowPoints(None, parent, ctypes.byref(pt), 1)
             SetWindowPos(self.hwnd, after, pt.x, pt.y, w, h, SWP_NOACTIVATE | SWP_SHOWWINDOW | (0 if after else 0x4))
             ShowWindow(self.hwnd, 4)              # SW_SHOWNOACTIVATE
-        self.dc = GetDC(self.hwnd)
+        self.dc = GetDC(self.glwin or self.hwnd)
         pfd = PIXELFORMATDESCRIPTOR()
         pfd.nSize, pfd.nVersion = ctypes.sizeof(pfd), 1
         pfd.dwFlags = PFD_DRAW_TO_WINDOW | PFD_SUPPORT_OPENGL | PFD_DOUBLEBUFFER
@@ -465,19 +511,47 @@ class Screen:
             ctypes.WINFUNCTYPE(W.BOOL, ctypes.c_int)(p)(0)   # on cadence nous-mêmes (N écrans)
         import moderngl
         self.ctx = moderngl.create_context(require=330)
-        self.fb = self.ctx.detect_framebuffer(0)
+        if self.affichage != "ancien":
+            import affichage_dxgi
+            self.fb = self.ctx.framebuffer(color_attachments=[self.ctx.texture((w, h), 4)],
+                                           depth_attachment=self.ctx.depth_renderbuffer((w, h)))
+            self.presenter = affichage_dxgi.Presenter(self.hwnd, self.ctx, self.dc, w, h,
+                                                      interop=self.affichage == "dxgi")
+            self.affichage = self.presenter.mode         # « copie » si le partage direct est impossible
+        else:
+            self.fb = self.ctx.detect_framebuffer(0)
         print(f"écran {name} : {w}×{h} à ({left}, {top}), panorama x={panel_x} / {total_w}, "
-              f"OpenGL {self.ctx.info.get('GL_VERSION')} {self.ctx.info.get('GL_RENDERER')}", flush=True)
+              f"OpenGL {self.ctx.info.get('GL_VERSION')} {self.ctx.info.get('GL_RENDERER')}, "
+              f"affichage {self.affichage}", flush=True)
         self.black()
 
     def current(self):
         wglMakeCurrent(self.dc, self.glrc)
 
+    def show(self):
+        if self.presenter is not None:
+            self.presenter.present(self.fb)
+        else:
+            SwapBuffers(self.dc)
+
+    def close(self):
+        if self.presenter is not None:
+            try:
+                self.current()
+                self.presenter.close()
+            except Exception:
+                traceback.print_exc()
+            self.presenter = None
+        for h in (self.hwnd, self.glwin):
+            if h:
+                DestroyWindow(h)
+        self.hwnd = self.glwin = None
+
     def black(self):
         self.current()
         self.fb.use()
         self.fb.clear(0.0, 0.0, 0.0, 1.0)
-        SwapBuffers(self.dc)
+        self.show()
 
     def load(self):
         self.current()
@@ -493,7 +567,7 @@ class Screen:
         self.renderer.appear = appear()
         st = sim.State(T)
         self.renderer.render(T, self.fb, CTL.pose(st), st)
-        SwapBuffers(self.dc)
+        self.show()
 
     def contains(self, x, y):
         return self.left <= x < self.left + self.w and self.top <= y < self.top + self.h
@@ -662,6 +736,56 @@ class Pointer:
 POINTER = Pointer()
 _HOOK = None
 _HOOK_REF = None
+WM_INPUT = 0x00FF
+
+
+class RAWINPUTDEVICE(ctypes.Structure):
+    _fields_ = [("usUsagePage", W.USHORT), ("usUsage", W.USHORT), ("dwFlags", W.DWORD), ("hwndTarget", W.HWND)]
+
+
+class RAWINPUTHEADER(ctypes.Structure):
+    _fields_ = [("dwType", W.DWORD), ("dwSize", W.DWORD), ("hDevice", HANDLE), ("wParam", W.WPARAM)]
+
+
+class RAWMOUSE(ctypes.Structure):
+    # usFlags est suivi de 2 octets d'alignement puis de l'union ulButtons = (usButtonFlags, usButtonData)
+    _fields_ = [("usFlags", W.USHORT), ("_pad", W.USHORT), ("usButtonFlags", W.USHORT), ("usButtonData", W.USHORT),
+                ("ulRawButtons", W.ULONG), ("lLastX", W.LONG), ("lLastY", W.LONG), ("ulExtraInformation", W.ULONG)]
+
+
+class RAWINPUT(ctypes.Structure):
+    _fields_ = [("header", RAWINPUTHEADER), ("mouse", RAWMOUSE)]
+
+
+RegisterRawInputDevices = fn(u32, "RegisterRawInputDevices", W.BOOL, ctypes.POINTER(RAWINPUTDEVICE), W.UINT, W.UINT)
+GetRawInputData = fn(u32, "GetRawInputData", W.UINT, HANDLE, W.UINT, W.LPVOID, ctypes.POINTER(W.UINT), W.UINT)
+_RAW = RAWINPUT()
+
+
+def raw_mouse(lp):
+    """Souris lue en « Raw Input » : Windows nous envoie une copie des évènements, sans jamais attendre
+    notre réponse (un crochet WH_MOUSE_LL, lui, retient le curseur tant que le dessin n'est pas fini)."""
+    size = W.UINT(ctypes.sizeof(_RAW))
+    if GetRawInputData(lp, 0x10000003, ctypes.byref(_RAW), ctypes.byref(size), ctypes.sizeof(RAWINPUTHEADER)) in (0, 0xFFFFFFFF):
+        return
+    if _RAW.header.dwType != 0:                   # RIM_TYPEMOUSE
+        return
+    pt = W.POINT()
+    GetCursorPos(ctypes.byref(pt))
+    f = _RAW.mouse.usButtonFlags
+    if f & 0x1:
+        POINTER.event(WM_LBUTTONDOWN, pt.x, pt.y)
+    if f & 0x2:
+        POINTER.event(WM_LBUTTONUP, pt.x, pt.y)
+    if f & 0x400:                                 # RI_MOUSE_WHEEL
+        POINTER.event(WM_MOUSEWHEEL, pt.x, pt.y, ctypes.c_short(_RAW.mouse.usButtonData).value)
+    if not f or _RAW.mouse.lLastX or _RAW.mouse.lLastY:
+        POINTER.event(WM_MOUSEMOVE, pt.x, pt.y)
+
+
+def install_raw_input():
+    dev = RAWINPUTDEVICE(0x01, 0x02, 0x100, TRAY_HWND)      # souris, RIDEV_INPUTSINK : même sans le focus
+    return bool(RegisterRawInputDevices(ctypes.byref(dev), 1, ctypes.sizeof(dev)))
 
 
 def hook_proc(code, wp, lp):
@@ -677,6 +801,10 @@ def hook_proc(code, wp, lp):
 
 def install_hook():
     global _HOOK, _HOOK_REF
+    if os.environ.get("OW_SOURIS") != "crochet" and install_raw_input():
+        print("souris : Raw Input", flush=True)
+        return
+    print("souris : Raw Input refusé, crochet bas niveau", flush=True)
     _HOOK_REF = HOOKPROC(hook_proc)
     _HOOK = SetWindowsHookExW(14, _HOOK_REF, HINST, 0)   # WH_MOUSE_LL
     if not _HOOK:
@@ -742,18 +870,16 @@ def tray_remove():
 
 def tray_menu():
     m = CreatePopupMenu()
-    try:
-        auto = autostart()
-    except Exception:
-        auto = None
-    CHECK, GRAY = 0x8, 0x1
+    CHECK = 0x8
     AppendMenuW(m, CHECK if CFG["pause"] else 0, 1, "Pause")
     AppendMenuW(m, CHECK if CFG["son"] else 0, 2, "Son du Signalscope")
-    AppendMenuW(m, (CHECK if auto else 0) | (GRAY if auto is None else 0), 3, "Démarrer avec Windows")
+    AppendMenuW(m, 0, 3, "Réglages…")
     AppendMenuW(m, 0x800, 0, None)                # séparateur
     AppendMenuW(m, 0, 4, "Revenir à la vue d'ensemble")
     AppendMenuW(m, 0, 5, "Ouvrir le journal")
     AppendMenuW(m, 0x800, 0, None)
+    if installation_win.est_installe_ici():
+        AppendMenuW(m, 0, 7, "Désinstaller…")
     AppendMenuW(m, 0, 6, "Quitter")
     pt = W.POINT()
     GetCursorPos(ctypes.byref(pt))
@@ -770,14 +896,22 @@ def tray_menu():
         save_cfg()
         print(f"son : {'oui' if CFG['son'] else 'non'}", flush=True)
         apply_sound()
-    elif cmd == 3 and auto is not None:
-        print(f"démarrage avec Windows : {'oui' if autostart(not auto) else 'non'}", flush=True)
+    elif cmd == 3:
+        liste = installation_win.fenetre_reglages(CFG)     # démarrage avec Windows, écrans
+        if liste is not None and liste != CFG.get("ecrans_exclus", []):
+            CFG["ecrans_exclus"] = liste
+            save_cfg()
+            restart_later("choix des écrans")
     elif cmd == 4 and CTL is not None:
         CTL.click(None)
     elif cmd == 5:
         ShellExecuteW(None, "open", LOG, None, None, 1)
     elif cmd == 6:
         quit_now()
+    elif cmd == 7:
+        cleanup()                                 # libère les fenêtres et le mutex avant d'effacer le dossier
+        installation_win.desinstaller()
+        os._exit(0)
 
 
 def apply_sound():
@@ -823,7 +957,7 @@ def cleanup():
     if _HOOK:
         UnhookWindowsHookEx(_HOOK)
     for s in SCREENS:
-        DestroyWindow(s.hwnd)
+        s.close()
     if MUTEX:
         CloseHandle(MUTEX)
 
@@ -845,13 +979,60 @@ def build_screens():
         SCREENS.append(Screen(0, 0, w, h, 0, w, "fenêtre", None))
         SCREENS[0].total_w = SCREENS[0].w
         return
-    host = "cachée" if CAPTURE else desktop_host()
-    print(f"bureau : {host if CAPTURE else host[2]}", flush=True)
+    if not CAPTURE:
+        import ecrans_win
+        for gdi, nom, ident, texte in ecrans_win.decrire(mons):
+            print(f"{texte} : {gdi}", flush=True)
+        mons, retires = ecrans_win.filtrer(mons, CFG)
+        for t in retires:
+            print(f"{t} : sans fond (choix dans Écrans)", flush=True)
     total = sum(m[2] for m in mons) + GAP * (len(mons) - 1)
-    x = 0
-    for left, top, w, h, name, hmon in mons:
-        SCREENS.append(Screen(left, top, w, h, x, total, name, hmon, host))
-        x += w + GAP
+    if CAPTURE:
+        x = 0
+        for left, top, w, h, name, hmon in mons:
+            SCREENS.append(Screen(left, top, w, h, x, total, name, hmon, "cachée"))
+            x += w + GAP
+        return
+    # on essaie les façons d'afficher, de la meilleure à la plus simple ; la première qui marche est gardée
+    errors = []
+    for affichage in display_modes():
+        host = desktop_host(dxgi=affichage != "ancien")
+        print(f"bureau : {host[2]}, affichage essayé : {affichage}", flush=True)
+        try:
+            x = 0
+            for left, top, w, h, name, hmon in mons:
+                SCREENS.append(Screen(left, top, w, h, x, total, name, hmon, host, affichage))
+                x += w + GAP
+            return
+        except Exception as e:
+            traceback.print_exc()
+            print(f"affichage {affichage} impossible ({e}) : on essaie le suivant", flush=True)
+            errors.append(f"{affichage} : {e}")
+            for s in SCREENS:
+                s.close()
+            SCREENS.clear()
+    raise OSError("aucune façon d'afficher le fond n'a marché :\n" + "\n".join(errors))
+
+
+def is_wine():
+    try:
+        return bool(getattr(ctypes.WinDLL("ntdll"), "wine_get_version", None))
+    except Exception:
+        return False
+
+
+def display_modes():
+    """Façons d'afficher à essayer, dans l'ordre.
+    dxgi   : DirectX 11 + texture partagée avec OpenGL (rapide ; NVIDIA, AMD, Intel) ;
+    copie  : DirectX 11, l'image passe par la mémoire (plus lent, marche partout) ;
+    ancien : fenêtre OpenGL classique (Windows 10 jusqu'à 23H2, Wine) — invisible sous Windows 11 26H2.
+    OW_AFFICHAGE=dxgi|copie|ancien impose une méthode (essais, dépannage)."""
+    forced = os.environ.get("OW_AFFICHAGE", "").strip().lower()
+    if forced in ("dxgi", "copie", "ancien"):
+        return [forced]
+    if is_wine():
+        return ["ancien"]                         # essais sous Wine : DirectX y est imité, on garde l'ancienne voie
+    return ["dxgi", "copie", "ancien"]
 
 
 def load_engine():
@@ -922,6 +1103,31 @@ def test_marks():
 
 
 FRAMES = 0
+FPS_MARK = None
+_TIMER = None
+
+
+def sleep_until_message(wait):
+    """Attend `wait` secondes ou un message. Windows 11 arrondit les attentes courtes à ~15,6 ms pour
+    un programme sans fenêtre au premier plan (timeBeginPeriod ignoré) : un minuteur « haute résolution »
+    (Windows 10 1803+) garde la cadence ; sinon, attente classique."""
+    global _TIMER
+    if _TIMER is None:
+        try:
+            k32.CreateWaitableTimerExW.restype = HANDLE
+            k32.CreateWaitableTimerExW.argtypes = [W.LPVOID, W.LPCWSTR, W.DWORD, W.DWORD]
+            k32.SetWaitableTimer.argtypes = [HANDLE, ctypes.POINTER(ctypes.c_longlong), W.LONG, W.LPVOID, W.LPVOID, W.BOOL]
+            _TIMER = k32.CreateWaitableTimerExW(None, None, 0x2, 0x1F0003) or 0   # CREATE_WAITABLE_TIMER_HIGH_RESOLUTION
+        except Exception:
+            _TIMER = 0
+        print(f"minuteur : {'haute résolution' if _TIMER else 'classique'}", flush=True)
+    if _TIMER and wait > 0:
+        due = ctypes.c_longlong(-max(1, int(wait * 1e7)))              # relatif, en 100 ns
+        if k32.SetWaitableTimer(_TIMER, ctypes.byref(due), 0, None, None, False):
+            h = HANDLE(_TIMER)
+            MsgWaitForMultipleObjects(1, ctypes.byref(h), False, 0xFFFFFFFF, QS_ALLINPUT)
+            return
+    MsgWaitForMultipleObjects(0, None, False, int(wait * 1000), QS_ALLINPUT)
 
 
 def main():
@@ -931,6 +1137,8 @@ def main():
         if ctypes.get_last_error() == 183 and not os.environ.get("OW_START"):   # ERROR_ALREADY_EXISTS
             print("déjà lancé : on s'arrête", flush=True)
             return
+    if not WINDOWED and not CAPTURE:
+        installation_win.verifier_autres_fonds()  # Wallpaper Engine / Lively : même place derrière les icônes
     register_class()
     # fenêtre cachée : messages de l'icône, changements d'écran, Explorer relancé
     TRAY_HWND = CreateWindowExW(WS_EX_TOOLWINDOW, CLASS, "Outer Wilds (messages)", WS_POPUP, 0, 0, 0, 0,
@@ -958,6 +1166,7 @@ def main():
         test_marks()
     period = 1.0 / FPS
     next_frame = time.monotonic()
+    globals()["FPS_MARK"] = next_frame
     last_cover = 0.0
     while True:
         pump()
@@ -985,12 +1194,26 @@ def main():
                 global FRAMES
                 for s in SCREENS:
                     if not s.covered:
-                        s.draw(T)
+                        t_draw = time.perf_counter()
+                        try:
+                            s.draw(T)
+                        except OSError as e:          # carte graphique réinitialisée, pilote mis à jour…
+                            print(f"écran {s.name} : affichage en panne ({e})", flush=True)
+                            restart_later("affichage en panne")
+                            break
+                        s.draw_time += time.perf_counter() - t_draw
                 FRAMES += 1
                 if FRAMES % 300 == 0:
-                    print(f"images : {FRAMES}, T={T:.1f}, cachés {sum(s.covered for s in SCREENS)}", flush=True)
+                    now2 = time.monotonic()
+                    fps = 300 / max(1e-6, now2 - (FPS_MARK or now2))
+                    ms = ", ".join(f"{s.name[-1]} {1000 * s.draw_time / 300:.0f} ms" for s in SCREENS)
+                    print(f"images : {FRAMES}, T={T:.1f}, cachés {sum(s.covered for s in SCREENS)}, "
+                          f"{fps:.1f} im/s, dessin par écran : {ms}", flush=True)
+                    for s in SCREENS:
+                        s.draw_time = 0.0
+                    globals()["FPS_MARK"] = now2
         wait = max(0.0, next_frame - time.monotonic())
-        MsgWaitForMultipleObjects(0, None, False, int(wait * 1000), QS_ALLINPUT)
+        sleep_until_message(wait)
 
 
 if __name__ == "__main__":

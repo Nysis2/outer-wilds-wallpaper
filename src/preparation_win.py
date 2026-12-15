@@ -158,6 +158,22 @@ VCREDIST = ("Il manque un composant de Windows sur ce PC : « Microsoft Visual C
             "Installez-le depuis\nhttps://aka.ms/vs/17/release/vc_redist.x64.exe\npuis relancez le fond d'écran.")
 
 
+def _vcredist(relancer=False):
+    """Visual C++ manque : on propose de l'installer (installation_win). True si on peut continuer tout de suite."""
+    try:
+        import installation_win
+        fait = installation_win.installer_vcredist()
+    except Exception:
+        traceback.print_exc(); fait = False
+    if not fait:
+        message(VCREDIST, MB_OK | MB_ERR); return False
+    if not relancer:
+        try: ctypes.WinDLL("msvcp140.dll"); return True
+        except OSError: pass
+    message("Visual C++ est installé. Relancez le fond d'écran pour terminer la préparation.", MB_OK | MB_INFO)
+    return False
+
+
 def trouver_jeu():
     cands = [os.environ.get("OW_JEU")]
     for f in (_steam, _epic):
@@ -233,7 +249,7 @@ def preparer(base, assets):
     try: ctypes.WinDLL("msvcp140.dll")          # demandée par les décodeurs de textures ; livrée dans _internal
     except OSError:
         print("msvcp140.dll introuvable (Visual C++ Redistributable absent)", flush=True)
-        message(VCREDIST, MB_OK | MB_ERR); return False
+        if not _vcredist(): return False
     jeu = trouver_jeu()
     xbox = None if jeu else game_pass()
     if xbox: print("version Xbox / Game Pass détectée :", xbox, flush=True)
@@ -262,7 +278,7 @@ def preparer(base, assets):
     except ImportError as ex:
         traceback.print_exc()
         if "DLL" not in str(ex): raise
-        message(VCREDIST, MB_OK | MB_ERR); return False
+        _vcredist(relancer=True); return False
     recette = json.load(open(os.path.join(base, "recette.json"), encoding="utf-8"))
     etat = dict(i=0, n=len(recette), fini=False, rates=None, err=None)
 
@@ -281,7 +297,7 @@ def preparer(base, assets):
         for e in etat["rates"] or []: print("  raté :", e["out"], e.get("erreur", ""), flush=True)
         n = len(etat["rates"] or [])
         if "DLL load failed" in (etat["err"] or "") + "".join(e.get("erreur", "") for e in etat["rates"] or []):
-            message(VCREDIST, MB_OK | MB_ERR); return False
+            _vcredist(relancer=True); return False
         message("La préparation a échoué" + (f" ({n} fichiers sur {len(recette)} ne correspondent pas)" if n else "") + ".\n\n"
                 "Votre version d'Outer Wilds est peut-être différente de celle attendue, ou incomplète "
                 "(essayez « Vérifier l'intégrité des fichiers » dans Steam).\n\n"

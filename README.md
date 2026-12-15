@@ -10,8 +10,14 @@ sons dont il a besoin. Chaque fichier est contrôlé par une empreinte avant d'�
 ## Installer
 
 1. Télécharger `OuterWildsWallpaper.zip` dans les [versions](../../releases).
-2. Dézipper, lancer `OuterWildsWallpaper.exe`.
-3. Lire `LISEZMOI.txt` pour la souris, l'icône près de l'horloge et la désinstallation.
+2. Dézipper, lancer `OuterWildsWallpaper.exe` : une fenêtre d'installation permet de choisir les écrans
+   (clic sur le schéma) et le lancement avec Windows. Le fond s'installe dans `%LOCALAPPDATA%\Programs`,
+   avec un raccourci dans le menu Démarrer et une désinstallation dans Paramètres > Applications.
+3. Lire `LISEZMOI.txt` pour la souris, l'icône près de l'horloge et le dépannage.
+
+Fonctionne de Windows 10 à Windows 11 26H2, comme Wallpaper Engine : l'image OpenGL est présentée par une
+chaîne d'échange DirectX 11 (`src/affichage_dxgi.py`), seule méthode encore affichée derrière les icônes
+depuis Windows 11 24H2 / 26H2. Cartes NVIDIA, AMD et Intel (partage direct `WGL_NV_DX_interop2`, sinon copie).
 
 La version Xbox / Game Pass n'est pas prise en charge : le programme la reconnaît et le dit clairement.
 
@@ -21,6 +27,9 @@ La version Xbox / Game Pass n'est pas prise en charge : le programme la reconna�
 - `extraction/` : l'outil qui refait les fichiers depuis le jeu (`ow_extract.py`, `recette.json`,
   `preparation_win.py`).
 - `construire-partage.sh` : fabrique le zip sous Wine (PyInstaller).
+- `construire-windows.ps1` : la même chose directement sous Windows
+  (`py -3.12 -m venv .venv`, `.venv\Scripts\pip install -r requirements-windows.txt`,
+  puis `.\construire-windows.ps1 -Donnees <dossier des données chiffrées>`).
 - `test_scenarios.py` : joue le premier lancement dans un bureau virtuel Wine (jeu introuvable, Steam, Epic,
   Game Pass, jeu incomplet, PC sans Visual C++, dossier avec accents) ; `test_interactions.py` : souris, menu, écrans.
   Lancement : `./essais.sh` puis `./essais.sh WINEDLLOVERRIDES=msvcp140=n S11 S12` (rapport dans
