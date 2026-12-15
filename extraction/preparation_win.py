@@ -5,7 +5,7 @@ Rien du jeu n'est livré avec le fond d'écran : seulement la recette (noms, num
 empreintes) et des données chiffrées (positions, orbites, réglages des matériaux) dans « donnees ».
 
 Essais sans fenêtre : OW_PREP_AUTO=1 (pas de questions ; extension = OW_DLC, non par défaut),
-OW_JEU=dossier du jeu.
+OW_JEU=dossier du jeu. OW_TEST_DOSSIER=dossiers présélectionnés dans le sélecteur, séparés par « ; » (pilote de test).
 """
 import ctypes, glob, json, os, re, shutil, sys, threading, time, traceback
 from ctypes import wintypes as W
@@ -48,6 +48,7 @@ class BROWSEINFOW(ctypes.Structure):
 
 
 SHBrowseForFolderW = _fn(sh32, "SHBrowseForFolderW", ctypes.c_void_p, ctypes.POINTER(BROWSEINFOW))
+ILCreateFromPathW = _fn(sh32, "ILCreateFromPathW", ctypes.c_void_p, W.LPCWSTR)
 SHGetPathFromIDListW = _fn(sh32, "SHGetPathFromIDListW", W.BOOL, ctypes.c_void_p, W.LPWSTR)
 CoTaskMemFree = _fn(ole32, "CoTaskMemFree", None, ctypes.c_void_p)
 
@@ -102,6 +103,61 @@ def _epic():
     return out
 
 
+# ------------------------------------------------------------------ version Xbox / Game Pass (non prise en charge)
+def _disques():
+    k32 = ctypes.WinDLL("kernel32")
+    k32.GetDriveTypeW.argtypes = [W.LPCWSTR]
+    bits = k32.GetLogicalDrives()
+    return [f"{chr(65 + i)}:\\" for i in range(26) if bits >> i & 1 and k32.GetDriveTypeW(f"{chr(65 + i)}:\\") == 3]   # disques fixes
+
+
+def _dossier_xbox(racine):
+    """Dossier des jeux Xbox d'un disque : écrit dans le fichier .GamingRoot (« XboxGames » par défaut)."""
+    try:
+        b = open(os.path.join(racine, ".GamingRoot"), "rb").read(600)
+        if b[:4] == b"RGBX":
+            nom = b[8:].decode("utf-16-le", "ignore").split("\0")[0].strip("\\/")
+            if nom: return os.path.join(racine, nom)
+    except OSError: pass
+    return os.path.join(racine, "XboxGames")
+
+
+def game_pass():
+    """Où Outer Wilds est installé en version Xbox / Microsoft Store / Game Pass (None s'il ne l'est pas)."""
+    try:
+        for r in _disques():
+            d = os.path.join(_dossier_xbox(r), "Outer Wilds")
+            if os.path.isdir(d): return d
+        for d in glob.glob(os.path.join(os.environ.get("LOCALAPPDATA", ""), "Packages", "*OuterWilds*")):
+            if os.path.isdir(d): return "Microsoft Store (" + os.path.basename(d).split("_")[0] + ")"
+    except Exception: traceback.print_exc()
+    return None
+
+
+def est_xbox(dossier):
+    """Le dossier choisi est-il une copie Xbox / Game Pass ?"""
+    d = os.path.abspath(dossier); bas = d.lower().replace("/", "\\") + "\\"
+    if "\\windowsapps\\" in bas or "\\xboxgames\\" in bas: return True
+    for _ in range(4):
+        for sous in ("", "Content"):
+            for f in ("MicrosoftGame.config", "appxmanifest.xml"):
+                if os.path.isfile(os.path.join(d, sous, f)): return True
+        d = os.path.dirname(d)
+    return False
+
+
+XBOX = ("Outer Wilds est installé sur ce PC en version Xbox / Game Pass :\n{ou}\n\n"
+        "CETTE VERSION N'EST PAS PRISE EN CHARGE.\n"
+        "Le fond d'écran ne peut se construire qu'à partir de la version Steam ou Epic Games du jeu "
+        "(les fichiers de la version Xbox sont verrouillés).\n\n"
+        "OK : indiquer le dossier d'une copie Steam ou Epic du jeu.\nAnnuler : quitter.")
+XBOX_DOSSIER = ("Ce dossier est une copie Xbox / Game Pass d'Outer Wilds.\n\n"
+                "CETTE VERSION N'EST PAS PRISE EN CHARGE.\n"
+                "Le fond d'écran ne peut se construire qu'à partir de la version Steam ou Epic Games du jeu.")
+VCREDIST = ("Il manque un composant de Windows sur ce PC : « Microsoft Visual C++ Redistributable 2015-2022 (x64) ».\n\n"
+            "Installez-le depuis\nhttps://aka.ms/vs/17/release/vc_redist.x64.exe\npuis relancez le fond d'écran.")
+
+
 def trouver_jeu():
     cands = [os.environ.get("OW_JEU")]
     for f in (_steam, _epic):
@@ -113,10 +169,18 @@ def trouver_jeu():
     return None
 
 
+_DEPARTS = [d for d in os.environ.get("OW_TEST_DOSSIER", "").split(";") if d]     # pilote de test : un dossier par ouverture
+
+
 def choisir_dossier():
     ole32.OleInitialize(None)
     buf = ctypes.create_unicode_buffer(1024)
-    bi = BROWSEINFOW(None, None, buf, "Dossier où Outer Wilds est installé (celui qui contient OuterWilds.exe)", 0x1 | 0x40, None, 0, 0)
+    depart = _DEPARTS.pop(0) if _DEPARTS else None
+    # pilote de test : le sélecteur s'ouvre avec le dossier voulu pour racine (déjà sélectionné, OK le renvoie).
+    # Présélectionner un dossier profond (BFFM_SETSELECTION) ne marche pas sous Wine : il retombe sur le Bureau.
+    racine = ILCreateFromPathW(depart) if depart else None
+    bi = BROWSEINFOW(None, racine, ctypes.cast(buf, W.LPWSTR), "Dossier où Outer Wilds est installé (celui qui contient OuterWilds.exe)", 0x1 | 0x40,
+                     None, 0, 0)
     pidl = SHBrowseForFolderW(ctypes.byref(bi))
     if not pidl: return None
     ok = SHGetPathFromIDListW(pidl, buf); CoTaskMemFree(pidl)
@@ -166,16 +230,26 @@ def pret(assets):
 def preparer(base, assets):
     """Fabrique `assets`. base = dossier de l'exe (recette.json, donnees/). Retourne True si c'est prêt."""
     if pret(assets): return True
+    try: ctypes.WinDLL("msvcp140.dll")          # demandée par les décodeurs de textures ; livrée dans _internal
+    except OSError:
+        print("msvcp140.dll introuvable (Visual C++ Redistributable absent)", flush=True)
+        message(VCREDIST, MB_OK | MB_ERR); return False
     jeu = trouver_jeu()
+    xbox = None if jeu else game_pass()
+    if xbox: print("version Xbox / Game Pass détectée :", xbox, flush=True)
     while jeu is None:
         if AUTO: print("jeu introuvable", flush=True); return False
-        r = message("Ce fond d'écran se construit à partir de votre propre copie d'Outer Wilds, "
+        if xbox: r = message(XBOX.format(ou=xbox), MB_OKCANCEL | MB_ERR); xbox = None
+        else: r = message("Ce fond d'écran se construit à partir de votre propre copie d'Outer Wilds, "
                     "et je ne la trouve pas sur ce PC.\n\n"
                     "OK : indiquer le dossier où le jeu est installé.\nAnnuler : quitter.\n\n"
                     "(La version Xbox / Game Pass ne convient pas : ses fichiers sont verrouillés.)", MB_OKCANCEL | MB_INFO)
         if r != IDOK: return False
         d = choisir_dossier()
+        print("dossier choisi :", d, flush=True)
         if d is None: continue
+        if est_xbox(d):
+            print("dossier Xbox / Game Pass refusé :", d, flush=True); message(XBOX_DOSSIER, MB_OK | MB_ERR); continue
         jeu = donnees_du_jeu(d)
         if jeu is None: message("Ce dossier ne contient pas Outer Wilds (pas de dossier OuterWilds_Data).", MB_OK | MB_ERR)
     print("jeu :", jeu, flush=True)
@@ -184,7 +258,11 @@ def preparer(base, assets):
         dlc = message("Avez-vous l'extension « Echoes of the Eye » ?\n\n"
                       "Non : le fond ne montre que le jeu de base, sans rien dévoiler de l'extension.",
                       MB_YESNO | MB_QUESTION | MB_DEFBUTTON2) == IDYES
-    import ow_extract
+    try: import ow_extract, UnityPy
+    except ImportError as ex:
+        traceback.print_exc()
+        if "DLL" not in str(ex): raise
+        message(VCREDIST, MB_OK | MB_ERR); return False
     recette = json.load(open(os.path.join(base, "recette.json"), encoding="utf-8"))
     etat = dict(i=0, n=len(recette), fini=False, rates=None, err=None)
 
@@ -202,6 +280,8 @@ def preparer(base, assets):
         print(etat["err"] or "", flush=True)
         for e in etat["rates"] or []: print("  raté :", e["out"], e.get("erreur", ""), flush=True)
         n = len(etat["rates"] or [])
+        if "DLL load failed" in (etat["err"] or "") + "".join(e.get("erreur", "") for e in etat["rates"] or []):
+            message(VCREDIST, MB_OK | MB_ERR); return False
         message("La préparation a échoué" + (f" ({n} fichiers sur {len(recette)} ne correspondent pas)" if n else "") + ".\n\n"
                 "Votre version d'Outer Wilds est peut-être différente de celle attendue, ou incomplète "
                 "(essayez « Vérifier l'intégrité des fichiers » dans Steam).\n\n"

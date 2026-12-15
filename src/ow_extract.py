@@ -166,12 +166,12 @@ def extraire(data_dir, out_dir, recette, progres=None, verifier_seulement=False)
     ordre = sorted(recette, key=lambda e: (source(e), e["out"]))
     for i, e in enumerate(ordre):
         if progres: progres(i, len(ordre), e["out"])
-        dest = os.path.join(out_dir, *e["out"].split("/")); ok = False
+        dest = os.path.join(out_dir, *e["out"].split("/")); ok = False; pb = ""
         try:
             jeu.ouvrir(source(e))
             for o in jeu.candidats(e):
                 try: h, ecrire = produire(data_dir, e, o)
-                except Exception: continue
+                except Exception as ex: pb = repr(ex); continue
                 if h == e["sha"]:
                     if not verifier_seulement:
                         os.makedirs(os.path.dirname(dest), exist_ok=True)
@@ -180,6 +180,6 @@ def extraire(data_dir, out_dir, recette, progres=None, verifier_seulement=False)
                     ok = True; break
         except Exception as ex:
             ok = False; e = dict(e, erreur=repr(ex))
-        if not ok: rates.append(e)
+        if not ok: rates.append(e if "erreur" in e or not pb else dict(e, erreur=pb))
     if progres: progres(len(ordre), len(ordre), "")
     return rates

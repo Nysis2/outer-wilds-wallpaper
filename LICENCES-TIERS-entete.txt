@@ -1,0 +1,14 @@
+Fond d'écran animé Outer Wilds : bibliothèques livrées avec le programme
+=========================================================================
+
+Ce programme est un projet de fan, gratuit, sans lien avec Mobius Digital ni Annapurna Interactive.
+This work is unofficial Fan Content created under permission from the Mobius Digital Fan Content Policy.
+It includes materials which are the property of Mobius Digital and it is neither approved nor endorsed by Mobius Digital.
+Outer Wilds, ses modèles, ses textures, ses sons et sa musique appartiennent à leurs auteurs ;
+aucun de ces fichiers n'est livré ici : ils sont lus dans la copie du jeu de la personne.
+
+Lecture des sons : FMOD Studio, de Firelight Technologies Pty Ltd (fmod.dll, bibliothèque
+propriétaire livrée par le paquet « fmod_toolkit » ; conditions : https://www.fmod.com/legal).
+Bibliothèques Microsoft Visual C++ (vcruntime140.dll, msvcp140.dll) : fichiers redistribuables de Microsoft.
+
+Les textes de licence des autres bibliothèques suivent.

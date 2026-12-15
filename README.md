@@ -13,7 +13,7 @@ sons dont il a besoin. Chaque fichier est contrôlé par une empreinte avant d'�
 2. Dézipper, lancer `OuterWildsWallpaper.exe`.
 3. Lire `LISEZMOI.txt` pour la souris, l'icône près de l'horloge et la désinstallation.
 
-La version Xbox / Game Pass ne convient pas (fichiers verrouillés).
+La version Xbox / Game Pass n'est pas prise en charge : le programme la reconnaît et le dit clairement.
 
 ## Contenu
 
@@ -21,5 +21,15 @@ La version Xbox / Game Pass ne convient pas (fichiers verrouillés).
 - `extraction/` : l'outil qui refait les fichiers depuis le jeu (`ow_extract.py`, `recette.json`,
   `preparation_win.py`).
 - `construire-partage.sh` : fabrique le zip sous Wine (PyInstaller).
+- `test_scenarios.py` : joue le premier lancement dans un bureau virtuel Wine (jeu introuvable, Steam, Epic,
+  Game Pass, jeu incomplet, PC sans Visual C++, dossier avec accents) ; `test_interactions.py` : souris, menu, écrans.
+  Lancement : `./essais.sh` puis `./essais.sh WINEDLLOVERRIDES=msvcp140=n S11 S12` (rapport dans
+  `wineprefix/drive_c/essais/sorties/rapport.txt`).
 
-Projet de fan, sans lien avec Mobius Digital ni Annapurna Interactive. Outer Wilds leur appartient.
+Le zip embarque des bibliothèques tierces (Python, numpy, UnityPy, FMOD…) : leurs licences sont dans `LICENCES-TIERS.txt`.
+
+Projet de fan gratuit, non officiel, sans lien avec Mobius Digital ni Annapurna Interactive. Outer Wilds leur appartient.
+« This work is unofficial Fan Content created under permission from the Mobius Digital Fan Content Policy.
+It includes materials which are the property of Mobius Digital and it is neither approved nor endorsed by Mobius Digital. »
+
+Politique de Mobius Digital sur les créations de fans : https://www.mobiusdigitalgames.com/fan-content-policy.html

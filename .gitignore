@@ -7,3 +7,4 @@ dist/
 # version à partager : publiée en « release », pas dans le dépôt
 dist-partage/
 __pycache__/
+essais.log

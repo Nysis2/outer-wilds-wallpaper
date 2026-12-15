@@ -5,7 +5,8 @@ Il faut posséder Outer Wilds, installé sur ce PC (Steam ou Epic Games).
 Ce dossier ne contient aucun fichier du jeu : au premier lancement, le programme lit votre
 propre copie du jeu et en tire les modèles, textures et sons dont il a besoin (une à deux
 minutes, une seule fois, environ 250 Mo dans %LOCALAPPDATA%\OuterWildsWallpaper).
-La version Xbox / Game Pass ne convient pas (fichiers verrouillés).
+La version Xbox / Game Pass n'est pas prise en charge (fichiers verrouillés) : le programme vous le dit
+et s'arrête.
 
 Lancer : double-clic sur OuterWildsWallpaper.exe (garder le dossier entier).
   1. Le jeu est cherché tout seul ; s'il n'est pas trouvé, on vous demande son dossier.
@@ -14,7 +15,7 @@ Lancer : double-clic sur OuterWildsWallpaper.exe (garder le dossier entier).
   3. Une barre de progression, puis le fond démarre.
 Windows peut afficher « Windows a protégé votre ordinateur » (programme non signé) :
 « Informations complémentaires » puis « Exécuter quand même ».
-Si la préparation échoue dès le début : installer « Microsoft Visual C++ Redistributable 2015-2022 (x64) »
+Si un message parle de « Visual C++ » : installer « Microsoft Visual C++ Redistributable 2015-2022 (x64) »
 (https://aka.ms/vs/17/release/vc_redist.x64.exe), puis relancer.
 
 Le fond se place derrière les icônes, sur tous les écrans (un seul panorama, de gauche à droite).
@@ -37,4 +38,7 @@ Refaire la préparation (extension achetée depuis, jeu mis à jour) : quitter l
 le dossier %LOCALAPPDATA%\OuterWildsWallpaper\assets, relancer.
 Tout enlever : quitter le fond, supprimer ce dossier et %LOCALAPPDATA%\OuterWildsWallpaper.
 
-Projet de fan, sans lien avec Mobius Digital ni Annapurna Interactive. Outer Wilds leur appartient.
+Projet de fan gratuit, non officiel, sans lien avec Mobius Digital ni Annapurna Interactive. Outer Wilds leur appartient.
+« This work is unofficial Fan Content created under permission from the Mobius Digital Fan Content Policy.
+It includes materials which are the property of Mobius Digital and it is neither approved nor endorsed by Mobius Digital. »
+Licences des bibliothèques livrées : LICENCES-TIERS.txt.
