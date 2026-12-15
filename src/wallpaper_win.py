@@ -30,7 +30,9 @@ if time.get_clock_info("monotonic").resolution > 0.001:
 
 FROZEN = getattr(sys, "frozen", False)
 BASE = os.path.dirname(sys.executable if FROZEN else os.path.abspath(__file__))
-DATA = os.path.join(os.environ.get("LOCALAPPDATA") or BASE, "OuterWildsWallpaper")
+if not FROZEN:      # depuis les sources : l'outil d'extraction est dans ../extraction, l'icône dans ../packaging
+    sys.path.append(os.path.join(os.path.dirname(BASE), "extraction"))
+DATA =os.path.join(os.environ.get("LOCALAPPDATA") or BASE, "OuterWildsWallpaper")
 os.makedirs(DATA, exist_ok=True)
 LOG = os.path.join(DATA, "journal.txt")
 if FROZEN or sys.stdout is None:            # exe sans console : journal dans un fichier
@@ -419,7 +421,8 @@ _ICON = None
 def app_icon():
     global _ICON
     if _ICON is None:
-        for p in (os.path.join(BASE, "outer-wilds.ico"), os.path.join(getattr(sys, "_MEIPASS", BASE), "outer-wilds.ico")):
+        for p in (os.path.join(BASE, "outer-wilds.ico"), os.path.join(getattr(sys, "_MEIPASS", BASE), "outer-wilds.ico"),
+                  os.path.join(os.path.dirname(BASE), "packaging", "outer-wilds.ico")):
             if os.path.exists(p):
                 _ICON = LoadImageW(None, p, 1, 0, 0, 0x10 | 0x40)   # IMAGE_ICON, LR_LOADFROMFILE | LR_DEFAULTSIZE
                 if _ICON:

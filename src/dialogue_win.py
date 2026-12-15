@@ -135,7 +135,7 @@ def _dpi():
 def _icone(taille):
     base = os.path.dirname(sys.executable if getattr(sys, "frozen", False) else os.path.abspath(__file__))
     for p in (os.path.join(base, "outer-wilds.ico"), os.path.join(getattr(sys, "_MEIPASS", base), "outer-wilds.ico"),
-              os.path.join(os.path.dirname(base), "outer-wilds.ico")):
+              os.path.join(os.path.dirname(base), "packaging", "outer-wilds.ico")):        # depuis les sources
         if os.path.exists(p):
             h = LoadImageW(None, p, 1, taille, taille, 0x10)          # IMAGE_ICON, LR_LOADFROMFILE
             if h:
