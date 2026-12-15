@@ -23,6 +23,9 @@ for f in proxies.json scene_proxies.json eye.json bodies.json sail_anim.json met
   mkdir -p "$D/donnees/$(dirname "$f")" && cp "$ASSETS/$f" "$D/donnees/$f"
 done
 cp outer-wilds.ico "$D/" && cp LISEZMOI-partage.txt "$D/LISEZMOI.txt"
+# numéro de version (Paramètres > Applications, journal) : VERSION=1.3 ./construire-partage.sh, sinon le dernier tag git
+V=${VERSION:-$(git describe --tags 2>/dev/null | sed 's/^v//')}
+printf '{"version": "%s"}\n' "${V:-0}" > "$D/version.json"
 # Visual C++ : UnityPy et astc_encoder demandent msvcp140.dll, absent d'un Windows tout neuf.
 # numpy en livre déjà une copie (renommée) : on la met aussi sous son vrai nom.
 cp "$D"/_internal/numpy.libs/msvcp140-*.dll "$D/_internal/msvcp140.dll"
